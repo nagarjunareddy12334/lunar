@@ -100,15 +100,15 @@ export default function ProductCatalog({
     <section id="catalog" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
       {/* Header Title */}
       <div className="text-center max-w-3xl mx-auto mb-12">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#00e5ff]/10 border border-[#00e5ff]/35 text-[#00e5ff] text-xs font-mono tracking-widest uppercase mb-3">
-          <Sparkles className="w-3.5 h-3.5 text-[#ff2e93]" />
-          <span>SUKIA 2026 ANIME ARCHIVE // アニメコレクション</span>
+        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f5b700]/10 border border-[#f5b700]/40 text-[#f5b700] text-xs font-mono tracking-widest uppercase mb-3">
+          <Sparkles className="w-3.5 h-3.5 text-[#e63946]" />
+          <span>SUKIA 2026 ONE PIECE ARCHIVE // ワンピース特集</span>
         </div>
         <h2 className="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white font-display mb-4">
-          THE SUKIA <span className="shimmer-anime">ANIME CATALOG</span>
+          THE GRAND LINE <span className="shimmer-onepiece">BOUNTY CATALOG</span>
         </h2>
         <p className="text-slate-400 text-sm sm:text-base font-light">
-          Sculpted shonen boxy &amp; oversized silhouettes crafted from 280 to 360 GSM combed cotton. Select any piece to inspect full technical specs, sizing, and multi-angle views.
+          Sculpted Yonko boxy &amp; oversized silhouettes crafted from 280 to 360 GSM combed cotton. Select any piece to inspect full specs, sizing, and multi-angle views.
         </p>
       </div>
 
@@ -147,9 +147,8 @@ export default function ProductCatalog({
             playClick();
             setGridCols(2);
           }}
-          className={`p-1.5 rounded-lg border transition-colors cursor-pointer ${
-            gridCols === 2 ? 'bg-white text-black border-white' : 'bg-slate-900 border-slate-800 text-slate-400 hover:text-white'
-          }`}
+          className={`p-1.5 rounded-lg border transition-colors cursor-pointer ${gridCols === 2 ? 'bg-white text-black border-white' : 'bg-slate-900 border-slate-800 text-slate-400 hover:text-white'
+            }`}
           title="2 Column Grid"
         >
           <Grid2X2 className="w-4 h-4" />
@@ -159,9 +158,8 @@ export default function ProductCatalog({
             playClick();
             setGridCols(3);
           }}
-          className={`p-1.5 rounded-lg border transition-colors cursor-pointer ${
-            gridCols === 3 ? 'bg-white text-black border-white' : 'bg-slate-900 border-slate-800 text-slate-400 hover:text-white'
-          }`}
+          className={`p-1.5 rounded-lg border transition-colors cursor-pointer ${gridCols === 3 ? 'bg-white text-black border-white' : 'bg-slate-900 border-slate-800 text-slate-400 hover:text-white'
+            }`}
           title="3 Column Grid"
         >
           <Grid3X3 className="w-4 h-4" />
@@ -171,9 +169,8 @@ export default function ProductCatalog({
             playClick();
             setGridCols(4);
           }}
-          className={`p-1.5 rounded-lg border transition-colors cursor-pointer ${
-            gridCols === 4 ? 'bg-white text-black border-white' : 'bg-slate-900 border-slate-800 text-slate-400 hover:text-white'
-          }`}
+          className={`p-1.5 rounded-lg border transition-colors cursor-pointer ${gridCols === 4 ? 'bg-white text-black border-white' : 'bg-slate-900 border-slate-800 text-slate-400 hover:text-white'
+            }`}
           title="4 Column Grid"
         >
           <LayoutGrid className="w-4 h-4" />

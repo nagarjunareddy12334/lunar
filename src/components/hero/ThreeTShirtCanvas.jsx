@@ -146,29 +146,29 @@ export default function ThreeTShirtCanvas({
 
     mount.replaceChildren(renderer.domElement);
 
-    // 4. Neo-Tokyo Anime Studio Lighting Rig
+    // 4. Grand Line One Piece Studio Lighting Rig
     // Ambient light
-    const ambientLight = new THREE.AmbientLight(0xf5f3ff, 0.95);
+    const ambientLight = new THREE.AmbientLight(0xfffbeb, 0.95);
     scene.add(ambientLight);
 
-    // Key Light (Sakura Pink / Warm Anime Rim)
-    const keyLight = new THREE.DirectionalLight(0xffb3d9, 2.7);
+    // Key Light (Treasure Gold)
+    const keyLight = new THREE.DirectionalLight(0xffe082, 2.8);
     keyLight.position.set(3, 4, 4);
     keyLight.castShadow = true;
     scene.add(keyLight);
 
-    // Fill Light (Mecha Cyber Cyan)
-    const fillLight = new THREE.DirectionalLight(0x80f2ff, 1.9);
+    // Fill Light (Grand Line Ocean Cyan)
+    const fillLight = new THREE.DirectionalLight(0x7dd3fc, 1.8);
     fillLight.position.set(-3, 2.5, 3.5);
     scene.add(fillLight);
 
-    // Rim / Back Light (Electric Violet & Sakura Silhouette)
-    const rimLight = new THREE.DirectionalLight(0xff2e93, 3.0);
+    // Rim / Back Light (Conqueror's Haki Crimson)
+    const rimLight = new THREE.DirectionalLight(0xe63946, 3.1);
     rimLight.position.set(0, 3, -4);
     scene.add(rimLight);
 
     // Bottom Ambient Bounce Light
-    const bounceLight = new THREE.DirectionalLight(0x1e1b4b, 0.85);
+    const bounceLight = new THREE.DirectionalLight(0x0f172a, 0.85);
     bounceLight.position.set(0, -3, 2);
     scene.add(bounceLight);
 

@@ -3,39 +3,36 @@
 @theme {
   --font-sans: "Outfit", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-display: "Chakra Petch", "Space Grotesk", "Noto Sans JP", sans-serif;
+  --font-pirate: "Pirata One", "Chakra Petch", serif;
   --font-body: "Plus Jakarta Sans", "Noto Sans JP", sans-serif;
   --font-jp: "Noto Sans JP", sans-serif;
 
-  --color-lunar-950: #04040a;
-  --color-lunar-900: #070711;
-  --color-lunar-850: #0d0d1d;
-  --color-lunar-800: #14142b;
-  --color-lunar-700: #212042;
-  --color-lunar-600: #33315e;
-  --color-lunar-400: #7c7aa3;
-  --color-lunar-300: #a8a6cc;
-  --color-lunar-200: #d1cff0;
-  --color-lunar-100: #ebeaff;
-  --color-lunar-50: #f8f7ff;
-  
-  --color-lunar-gold: #ffd600;
-  --color-lunar-gold-light: #ffe866;
+  --color-lunar-950: #04060d;
+  --color-lunar-900: #070a14;
+  --color-lunar-850: #0c1222;
+  --color-lunar-800: #131c33;
+  --color-lunar-700: #1e2947;
+  --color-lunar-600: #2f3f69;
+  --color-lunar-400: #7c8db5;
+  --color-lunar-300: #a5b4d4;
+  --color-lunar-200: #d1dcf0;
+  --color-lunar-100: #ebf1fc;
+  --color-lunar-50: #f8fafc;
+
+  --color-lunar-gold: #f5b700;
+  --color-lunar-gold-light: #ffd60a;
   --color-lunar-chrome: #e2e8f0;
-  --color-lunar-glow: rgba(0, 229, 255, 0.18);
-  --color-anime-sakura: #ff2e93;
-  --color-anime-sakura-soft: #ff85c0;
-  --color-anime-cyan: #00e5ff;
-  --color-anime-gold: #ffd600;
-  --color-anime-violet: #a855f7;
-  --color-funk-lime: #00e5ff;
-  --color-funk-pink: #ff2e93;
-  --color-funk-purple: #a855f7;
-  --color-funk-cyan: #00e5ff;
-  --color-funk-orange: #ff6b00;
+  --color-lunar-glow: rgba(245, 183, 0, 0.22);
+  --color-pirate-crimson: #e63946;
+  --color-pirate-gold: #f5b700;
+  --color-grandline-cyan: #00b4d8;
+  --color-devil-violet: #9333ea;
+  --color-bounty-parchment: #f4e4c1;
 }
 
 /* Custom Base Styles */
-html, body {
+html,
+body {
   overflow-x: hidden;
   max-width: 100vw;
 }
@@ -46,7 +43,12 @@ html {
   color: var(--color-lunar-50);
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-display);
 }
 
@@ -57,44 +59,44 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 ::-webkit-scrollbar-track {
-  background: #070711;
+  background: #070a14;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #ff2e93, #8b5cf6);
+  background: linear-gradient(180deg, #e63946, #f5b700);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #00e5ff;
+  background: #00b4d8;
 }
 
-/* Glassmorphism & Manga Cel Helpers */
+/* Glassmorphism & Wanted Poster Cel Helpers */
 .glass-panel {
-  background: rgba(13, 13, 29, 0.78);
+  background: rgba(12, 18, 34, 0.8);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 46, 147, 0.16);
+  border: 1px solid rgba(245, 183, 0, 0.2);
 }
 
 .glass-panel-light {
   background: rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(0, 229, 255, 0.22);
+  border: 1px solid rgba(0, 180, 216, 0.25);
 }
 
 .glass-nav {
-  background: rgba(7, 7, 17, 0.88);
+  background: rgba(7, 10, 20, 0.9);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 46, 147, 0.18);
+  border-bottom: 1px solid rgba(245, 183, 0, 0.2);
 }
 
-/* Manga Halftone & Cel-Shaded Panels */
+/* Manga Halftone & Wanted Bounty Panels */
 .manga-halftone {
-  background-image: radial-gradient(rgba(255, 46, 147, 0.16) 1px, transparent 1px),
-    radial-gradient(rgba(0, 229, 255, 0.1) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(245, 183, 0, 0.14) 1px, transparent 1px),
+    radial-gradient(rgba(230, 57, 70, 0.12) 1px, transparent 1px);
   background-size: 16px 16px;
   background-position: 0 0, 8px 8px;
 }
@@ -102,40 +104,40 @@ h1, h2, h3, h4, h5, h6 {
 .anime-speedlines {
   background-image: repeating-linear-gradient(
     -15deg,
-    rgba(255, 255, 255, 0.025) 0px,
-    rgba(255, 255, 255, 0.025) 1px,
+    rgba(245, 183, 0, 0.025) 0px,
+    rgba(245, 183, 0, 0.025) 1px,
     transparent 1px,
     transparent 18px
   );
 }
 
 .manga-panel {
-  border: 1.5px solid rgba(255, 46, 147, 0.35);
-  box-shadow: 5px 5px 0px rgba(255, 46, 147, 0.25), 0 20px 45px rgba(0, 0, 0, 0.65);
+  border: 1.5px solid rgba(245, 183, 0, 0.4);
+  box-shadow: 5px 5px 0px rgba(230, 57, 70, 0.35), 0 20px 45px rgba(0, 0, 0, 0.65);
 }
 
 .manga-panel-cyan {
-  border: 1.5px solid rgba(0, 229, 255, 0.35);
-  box-shadow: 5px 5px 0px rgba(0, 229, 255, 0.25), 0 20px 45px rgba(0, 0, 0, 0.65);
+  border: 1.5px solid rgba(0, 180, 216, 0.4);
+  box-shadow: 5px 5px 0px rgba(245, 183, 0, 0.3), 0 20px 45px rgba(0, 0, 0, 0.65);
 }
 
-/* Anime Glow Accents */
+/* One Piece Glow Accents */
 .lunar-glow {
-  box-shadow: 0 0 50px -10px rgba(0, 229, 255, 0.22);
+  box-shadow: 0 0 50px -10px rgba(0, 180, 216, 0.25);
 }
 
 .gold-glow {
-  box-shadow: 0 0 35px -8px rgba(255, 214, 0, 0.3);
+  box-shadow: 0 0 35px -8px rgba(245, 183, 0, 0.35);
 }
 
 .text-gradient-silver {
-  background: linear-gradient(135deg, #ffffff 0%, #c7d2fe 50%, #00e5ff 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #bae6fd 50%, #00b4d8 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-gold {
-  background: linear-gradient(135deg, #fff3b0 0%, #ffd600 50%, #ff85c0 100%);
+  background: linear-gradient(135deg, #fff3b0 0%, #f5b700 50%, #e63946 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -145,9 +147,9 @@ h1, h2, h3, h4, h5, h6 {
   background: linear-gradient(
     110deg,
     #ffffff 20%,
-    #00e5ff 35%,
+    #f5b700 35%,
     #ffffff 50%,
-    #ff2e93 65%,
+    #e63946 65%,
     #ffffff 80%
   );
   background-size: 200% auto;
@@ -156,15 +158,16 @@ h1, h2, h3, h4, h5, h6 {
   animation: textShimmer 5s linear infinite;
 }
 
-/* Vibrant Anime Chromatic Shimmer */
+/* Vibrant One Piece Bounty Shimmer */
 .shimmer-funky,
-.shimmer-anime {
+.shimmer-anime,
+.shimmer-onepiece {
   background: linear-gradient(
     115deg,
     #ffffff 0%,
-    #ff2e93 25%,
-    #ffd600 50%,
-    #00e5ff 75%,
+    #f5b700 28%,
+    #e63946 56%,
+    #38bdf8 82%,
     #ffffff 100%
   );
   background-size: 250% auto;
@@ -181,7 +184,7 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   border-radius: 9999px;
-  box-shadow: 3px 3px 0px rgba(0, 229, 255, 0.65);
+  box-shadow: 3px 3px 0px rgba(245, 183, 0, 0.7);
   transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
@@ -191,24 +194,24 @@ h1, h2, h3, h4, h5, h6 {
 
 .funk-sticker {
   transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.85), 0 8px 20px -4px rgba(255, 46, 147, 0.35);
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.85), 0 8px 20px -4px rgba(245, 183, 0, 0.3);
 }
 
 .funk-sticker:hover {
   transform: scale(1.08) rotate(0deg) !important;
-  box-shadow: 4px 4px 0px #00e5ff, 0 12px 30px -4px rgba(255, 46, 147, 0.4);
+  box-shadow: 4px 4px 0px #f5b700, 0 12px 30px -4px rgba(230, 57, 70, 0.45);
 }
 
 .funk-glow-lime {
-  box-shadow: 0 0 25px -4px rgba(0, 229, 255, 0.45);
+  box-shadow: 0 0 25px -4px rgba(245, 183, 0, 0.5);
 }
 
 .funk-glow-pink {
-  box-shadow: 0 0 25px -4px rgba(255, 46, 147, 0.5);
+  box-shadow: 0 0 25px -4px rgba(230, 57, 70, 0.5);
 }
 
 .funk-glow-cyan {
-  box-shadow: 0 0 25px -4px rgba(0, 229, 255, 0.5);
+  box-shadow: 0 0 25px -4px rgba(0, 180, 216, 0.5);
 }
 
 /* Keyframe Animations */
@@ -222,6 +225,7 @@ h1, h2, h3, h4, h5, h6 {
   0% {
     transform: translateX(0%);
   }
+
   100% {
     transform: translateX(-50%);
   }
@@ -231,6 +235,7 @@ h1, h2, h3, h4, h5, h6 {
   0% {
     transform: translateX(-50%);
   }
+
   100% {
     transform: translateX(0%);
   }
@@ -240,16 +245,20 @@ h1, h2, h3, h4, h5, h6 {
   0% {
     transform: rotate(0deg);
   }
+
   100% {
     transform: rotate(360deg);
   }
 }
 
 @keyframes borderBeam {
-  0%, 100% {
+
+  0%,
+  100% {
     opacity: 0.2;
     transform: rotate(0deg);
   }
+
   50% {
     opacity: 0.8;
     transform: rotate(180deg);
@@ -257,19 +266,25 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @keyframes floatSlow {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0px) rotate(0deg);
   }
+
   50% {
     transform: translateY(-8px) rotate(1deg);
   }
 }
 
 @keyframes pulseGlow {
-  0%, 100% {
+
+  0%,
+  100% {
     opacity: 0.35;
     transform: scale(1);
   }
+
   50% {
     opacity: 0.75;
     transform: scale(1.05);
@@ -281,6 +296,7 @@ h1, h2, h3, h4, h5, h6 {
     opacity: 0;
     transform: translateY(8px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);

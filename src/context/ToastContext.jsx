@@ -27,13 +27,12 @@ export function ToastProvider({ children }) {
         {toasts.map((toast) => (
           <div
             key={toast.id}
-            className={`pointer-events-auto flex items-center justify-between gap-3 p-4 rounded-xl shadow-2xl backdrop-blur-xl border transition-all duration-300 transform translate-y-0 ${
-              toast.type === 'success'
-                ? 'bg-[#0d0d1d]/95 border-[#00e5ff]/50 text-slate-100 shadow-[4px_4px_0px_rgba(0,229,255,0.25)]'
+            className={`pointer-events-auto flex items-center justify-between gap-3 p-4 rounded-xl shadow-2xl backdrop-blur-xl border transition-all duration-300 transform translate-y-0 ${toast.type === 'success'
+                ? 'bg-[#0c1222]/95 border-[#f5b700]/60 text-slate-100 shadow-[4px_4px_0px_rgba(245,183,0,0.3)]'
                 : toast.type === 'error'
-                ? 'bg-[#0d0d1d]/95 border-[#ff2e93]/50 text-slate-100 shadow-[4px_4px_0px_rgba(255,46,147,0.25)]'
-                : 'bg-[#0d0d1d]/95 border-[#a855f7]/40 text-slate-100'
-            }`}
+                  ? 'bg-[#0c1222]/95 border-[#e63946]/60 text-slate-100 shadow-[4px_4px_0px_rgba(230,57,70,0.3)]'
+                  : 'bg-[#0c1222]/95 border-[#38bdf8]/45 text-slate-100'
+              }`}
           >
             <div className="flex items-center gap-3">
               {toast.type === 'success' && <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0" />}
@@ -61,4 +60,5 @@ export function useToast() {
     throw new Error('useToast must be used within a ToastProvider');
   }
   return context;
+}
 }

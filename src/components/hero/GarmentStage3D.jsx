@@ -11,52 +11,52 @@ import {
 import { useSoundFX } from '../../hooks/useSoundFX';
 import ThreeTShirtCanvas from './ThreeTShirtCanvas';
 
-// 3D Anime Garment Colorway Variants
+// 3D One Piece Garment Colorway Variants
 const GARMENT_VARIANTS = [
   {
     id: 'charcoal',
-    name: 'Shinobi Slate',
+    name: 'Straw Hat Slate',
     colorHex: '#3c4048',
     gsm: '360 GSM',
-    tag: '⚔️ SHONEN DROP 01',
+    tag: '🏴‍☠️ STRAW HAT DROP',
     price: '$78.00',
     originalPrice: '$95.00'
   },
   {
     id: 'noir',
-    name: 'Akira Noir',
+    name: 'Blackbeard Noir',
     colorHex: '#0c0d12',
     gsm: '360 GSM',
-    tag: 'NEO-TOKYO 01',
+    tag: 'YONKO EDITION',
     price: '$78.00',
     originalPrice: '$95.00'
   },
   {
     id: 'bone',
-    name: 'Mecha Bone',
+    name: 'Gear 5 Cloud',
     colorHex: '#dedad3',
     gsm: '320 GSM',
-    tag: 'EVA UNIT SPEC',
+    tag: '☁️ GEAR 5 WHITE',
     price: '$72.00',
     originalPrice: '$90.00'
   },
   {
-    id: 'sakura',
-    name: 'Sakura Spirit',
-    colorHex: '#2b1626',
-    accentColor: '#ff2e93',
+    id: 'gomu',
+    name: 'Gomu Gomu Violet',
+    colorHex: '#231333',
+    accentColor: '#a855f7',
     gsm: '340 GSM',
-    tag: '🌸 SAKURA EDITION',
+    tag: '🍇 DEVIL FRUIT',
     price: '$82.00',
     originalPrice: '$98.00'
   },
   {
-    id: 'cyber',
-    name: 'Cyber Shonen',
-    colorHex: '#0d1b2a',
-    accentColor: '#00e5ff',
+    id: 'shanks',
+    name: 'Shanks Crimson',
+    colorHex: '#2a0e14',
+    accentColor: '#e63946',
     gsm: '360 GSM',
-    tag: '⚡ CYBER ANIME',
+    tag: '⚔️ CONQUEROR HAKI',
     price: '$85.00',
     originalPrice: '$105.00'
   }
@@ -65,19 +65,19 @@ const GARMENT_VARIANTS = [
 const HOTSPOT_INFO = {
   collar: {
     label: 'Zero-Sag Collar Armor',
-    spec: '3.2cm Heavy Ribbed Collar with internal herringbone stabilization tape—built for daily anime convention & street wear.'
+    spec: '3.2cm Heavy Ribbed Collar with internal herringbone stabilization tape—built for every Grand Line voyage.'
   },
   print: {
-    label: 'Cel-Shaded HD Artwork',
-    spec: 'Signature front Lunar script & oversized high-density back graphic printed with anti-crack Japanese plastisol ink.'
+    label: 'Wanted Bounty HD Print',
+    spec: 'Signature front chest wordmark & oversized high-density back artwork printed with anti-crack Japanese plastisol ink.'
   },
   shoulder: {
-    label: 'Shonen Drop-Shoulder',
-    spec: 'Engineered 4.5cm dropped armholes creating a bold, manga-inspired oversized boxy drape.'
+    label: 'Yonko Drop-Shoulder',
+    spec: 'Engineered 4.5cm dropped armholes creating an imposing, emperor-grade oversized boxy drape.'
   },
   hem: {
-    label: '360 GSM Combed Cotton',
-    spec: 'Ring-spun long-staple cotton, double-needle blind hemmed for armor-grade structure.'
+    label: '360 GSM Haki Cotton',
+    spec: 'Ring-spun long-staple cotton, double-needle blind hemmed for Armament Haki durability.'
   }
 };
 
@@ -102,17 +102,17 @@ export default function GarmentStage3D({ onExplore }) {
 
   return (
     <div className="relative w-full max-w-xl mx-auto flex flex-col items-center select-none">
-      {/* 3D WebGL Anime Stage Container */}
-      <div className="relative w-full aspect-[4/5] sm:aspect-[1/1] rounded-3xl overflow-hidden bg-gradient-to-b from-[#13112b]/90 via-[#0b0a1c]/95 to-[#070711] manga-panel backdrop-blur-md">
+      {/* 3D WebGL Grand Line Stage Container */}
+      <div className="relative w-full aspect-[4/5] sm:aspect-[1/1] rounded-3xl overflow-hidden bg-gradient-to-b from-[#0e1730]/90 via-[#0a1020]/95 to-[#070a14] manga-panel backdrop-blur-md">
 
         {/* Top Floating Badges */}
         <div className="absolute top-4 left-4 right-4 z-30 flex items-center justify-between pointer-events-none">
           <div className="flex items-center gap-2">
-            <span className="px-3 py-1 rounded-full bg-black/80 backdrop-blur-md text-[10px] font-mono font-bold uppercase tracking-widest text-[#00e5ff] border border-[#00e5ff]/40 shadow-lg flex items-center gap-1.5">
-              <Box className="w-3 h-3 text-[#ff2e93] animate-pulse" />
-              <span>3D ANIME STAGE // モデル</span>
+            <span className="px-3 py-1 rounded-full bg-black/80 backdrop-blur-md text-[10px] font-mono font-bold uppercase tracking-widest text-[#f5b700] border border-[#f5b700]/45 shadow-lg flex items-center gap-1.5">
+              <Box className="w-3 h-3 text-[#e63946] animate-pulse" />
+              <span>3D GRAND LINE STAGE // 新世界</span>
             </span>
-            <span className="hidden sm:inline-block px-2.5 py-1 rounded-full bg-[#ff2e93]/15 backdrop-blur-md text-[10px] font-mono uppercase tracking-wider text-[#ff85c0] border border-[#ff2e93]/35">
+            <span className="hidden sm:inline-block px-2.5 py-1 rounded-full bg-[#e63946]/20 backdrop-blur-md text-[10px] font-mono uppercase tracking-wider text-[#ffd60a] border border-[#e63946]/40">
               {activeVariant.gsm}
             </span>
           </div>
@@ -124,7 +124,7 @@ export default function GarmentStage3D({ onExplore }) {
                 setIsAutoRotating(!isAutoRotating);
               }}
               className={`px-3 py-1.5 rounded-full text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 cursor-pointer border ${isAutoRotating
-                  ? 'bg-[#ff2e93] text-white border-[#ff2e93] font-bold shadow-[0_0_14px_rgba(255,46,147,0.5)]'
+                  ? 'bg-[#f5b700] text-black border-[#f5b700] font-bold shadow-[0_0_14px_rgba(245,183,0,0.5)]'
                   : 'bg-black/60 text-slate-400 hover:text-white border-white/10 hover:border-white/30'
                 }`}
               title="Toggle Auto 360° Rotation"
@@ -135,11 +135,11 @@ export default function GarmentStage3D({ onExplore }) {
           </div>
         </div>
 
-        {/* Ambient Anime Studio Lighting Glow */}
+        {/* Ambient Treasure Gold & Haki Studio Glow */}
         <div
           className="absolute inset-0 pointer-events-none transition-opacity duration-300"
           style={{
-            background: `radial-gradient(circle at ${50 + Math.sin(rotationRad) * 25}% 40%, rgba(255, 46, 147, 0.22) 0%, rgba(0, 229, 255, 0.1) 50%, transparent 80%)`
+            background: `radial-gradient(circle at ${50 + Math.sin(rotationRad) * 25}% 40%, rgba(245, 183, 0, 0.22) 0%, rgba(230, 57, 70, 0.12) 50%, transparent 80%)`
           }}
         />
 
@@ -180,12 +180,12 @@ export default function GarmentStage3D({ onExplore }) {
                   }}
                   onMouseEnter={playHover}
                   className={`group relative flex items-center justify-center w-6 h-6 rounded-full cursor-pointer transition-all duration-300 ${isSelected
-                      ? 'bg-[#00e5ff] text-black scale-125 shadow-[0_0_18px_rgba(0,229,255,0.9)]'
-                      : 'bg-black/80 hover:bg-[#ff2e93] text-[#00e5ff] hover:text-white border border-[#00e5ff]/60 shadow-md'
+                      ? 'bg-[#f5b700] text-black scale-125 shadow-[0_0_18px_rgba(245,183,0,0.9)]'
+                      : 'bg-black/80 hover:bg-[#e63946] text-[#f5b700] hover:text-white border border-[#f5b700]/65 shadow-md'
                     }`}
                   aria-label={info.label}
                 >
-                  <span className="absolute -inset-1 rounded-full bg-[#00e5ff]/30 animate-ping pointer-events-none" />
+                  <span className="absolute -inset-1 rounded-full bg-[#f5b700]/30 animate-ping pointer-events-none" />
                   <span className="w-2 h-2 rounded-full bg-current" />
                 </button>
               </div>
@@ -196,14 +196,14 @@ export default function GarmentStage3D({ onExplore }) {
         {/* Hotspot Info Card */}
         {activeHotspot && (
           <div
-            className="absolute bottom-16 left-4 right-4 z-40 p-4 rounded-2xl bg-[#0d0d1d]/95 border border-[#00e5ff]/50 shadow-2xl backdrop-blur-xl animate-fadeIn"
+            className="absolute bottom-16 left-4 right-4 z-40 p-4 rounded-2xl bg-[#0c1222]/95 border border-[#f5b700]/55 shadow-2xl backdrop-blur-xl animate-fadeIn"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-3">
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-[#ff2e93]" />
-                  <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-[#00e5ff]">
+                  <span className="w-2 h-2 rounded-full bg-[#e63946]" />
+                  <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-[#f5b700]">
                     {activeHotspot.label}
                   </h4>
                 </div>
@@ -223,15 +223,15 @@ export default function GarmentStage3D({ onExplore }) {
 
         {/* Bottom Interactive Drag Hint & Controls */}
         <div className="absolute bottom-4 left-4 right-4 z-30 flex items-center justify-between pointer-events-none">
-          <div className="px-3 py-1.5 rounded-full bg-black/70 backdrop-blur-md border border-[#ff2e93]/30 text-[10px] font-mono text-slate-300 flex items-center gap-2">
-            <Compass className="w-3.5 h-3.5 text-[#00e5ff] animate-spin" />
-            <span>DRAG 3D MODEL 360° ({currentDegrees}°)</span>
+          <div className="px-3 py-1.5 rounded-full bg-black/70 backdrop-blur-md border border-[#f5b700]/35 text-[10px] font-mono text-slate-300 flex items-center gap-2">
+            <Compass className="w-3.5 h-3.5 text-[#f5b700] animate-spin" />
+            <span>LOG POSE 360° ({currentDegrees}°)</span>
           </div>
 
           <div className="flex items-center gap-2 pointer-events-auto">
             <button
               onClick={handleFlip}
-              className="px-3 py-1.5 rounded-full bg-[#ff2e93]/20 hover:bg-[#ff2e93]/35 border border-[#ff2e93]/50 text-white text-[10px] font-mono uppercase tracking-wider backdrop-blur-md transition-all cursor-pointer flex items-center gap-1.5"
+              className="px-3 py-1.5 rounded-full bg-[#e63946]/25 hover:bg-[#e63946]/45 border border-[#f5b700]/45 text-white text-[10px] font-mono uppercase tracking-wider backdrop-blur-md transition-all cursor-pointer flex items-center gap-1.5"
             >
               <span>{isFacingBack ? 'Front' : 'Back'}</span>
               <RotateCw className="w-3 h-3" />
@@ -241,7 +241,7 @@ export default function GarmentStage3D({ onExplore }) {
       </div>
 
       {/* Variant Selector Bar */}
-      <div className="w-full mt-4 p-3 rounded-2xl bg-[#0d0d1d] border border-[#ff2e93]/25 flex items-center justify-between gap-2 flex-wrap shadow-lg">
+      <div className="w-full mt-4 p-3 rounded-2xl bg-[#0c1222] border border-[#f5b700]/25 flex items-center justify-between gap-2 flex-wrap shadow-lg">
         {/* Colorway Pills */}
         <div className="flex items-center gap-2 flex-wrap">
           {GARMENT_VARIANTS.map((variant) => {
@@ -255,8 +255,8 @@ export default function GarmentStage3D({ onExplore }) {
                 }}
                 onMouseEnter={playHover}
                 className={`group relative flex items-center gap-2 px-3 py-1.5 rounded-xl border transition-all cursor-pointer ${isSelected
-                    ? 'bg-[#ff2e93]/15 border-[#ff2e93] text-white shadow-[0_0_14px_rgba(255,46,147,0.3)]'
-                    : 'bg-transparent border-slate-800 text-slate-400 hover:border-[#00e5ff]/50 hover:text-slate-200'
+                    ? 'bg-[#e63946]/20 border-[#f5b700] text-white shadow-[0_0_14px_rgba(245,183,0,0.28)]'
+                    : 'bg-transparent border-slate-800 text-slate-400 hover:border-[#38bdf8]/50 hover:text-slate-200'
                   }`}
               >
                 <span
@@ -277,7 +277,7 @@ export default function GarmentStage3D({ onExplore }) {
             playClick();
             if (onExplore) onExplore();
           }}
-          className="px-4 py-2 bg-[#00e5ff] text-black font-bold text-xs uppercase tracking-widest rounded-xl hover:bg-white transition-all flex items-center gap-2 cursor-pointer shadow-[2px_2px_0px_#ff2e93]"
+          className="px-4 py-2 bg-[#f5b700] text-black font-bold text-xs uppercase tracking-widest rounded-xl hover:bg-[#ffd60a] transition-all flex items-center gap-2 cursor-pointer shadow-[2px_2px_0px_#e63946]"
         >
           <Eye className="w-3.5 h-3.5" />
           <span className="hidden sm:inline">Inspect Fit</span>

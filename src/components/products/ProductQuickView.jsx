@@ -53,7 +53,7 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
       onClick={onClose}
     >
       <div
-        className="bg-[#0d0d1d] w-full max-w-5xl rounded-3xl manga-panel overflow-hidden relative my-auto"
+        className="bg-[#0c1222] w-full max-w-5xl rounded-3xl manga-panel overflow-hidden relative my-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
@@ -62,7 +62,7 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
             playClick();
             onClose();
           }}
-          className="absolute top-4 right-4 z-20 p-2.5 rounded-full bg-[#070711]/85 text-slate-300 hover:text-[#00e5ff] border border-[#ff2e93]/35 transition-colors cursor-pointer"
+          className="absolute top-4 right-4 z-20 p-2.5 rounded-full bg-[#070a14]/85 text-slate-300 hover:text-[#f5b700] border border-[#f5b700]/40 transition-colors cursor-pointer"
           aria-label="Close product view"
         >
           <X className="w-5 h-5" />
@@ -70,7 +70,7 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-0">
           {/* Left Gallery (6 cols) */}
-          <div className="md:col-span-6 bg-[#070711] p-6 flex flex-col justify-between border-b md:border-b-0 md:border-r border-slate-800">
+          <div className="md:col-span-6 bg-[#070a14] p-6 flex flex-col justify-between border-b md:border-b-0 md:border-r border-slate-800">
             {/* Main Active Image */}
             <div className="relative aspect-[3/4] w-full rounded-2xl overflow-hidden bg-slate-950 mb-4 group">
               <img
@@ -80,12 +80,12 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
               />
               <div className="absolute top-3 left-3 flex flex-col gap-1">
                 {product.badge && (
-                  <span className="px-3 py-1 bg-[#ff2e93] text-[10px] font-mono uppercase tracking-wider text-white font-bold border border-white/20 rounded-md shadow-md">
+                  <span className="px-3 py-1 bg-[#e63946] text-[10px] font-mono uppercase tracking-wider text-white font-bold border border-[#f5b700]/45 rounded-md shadow-md">
                     {product.badge}
                   </span>
                 )}
                 {product.gsm && (
-                  <span className="px-2 py-0.5 bg-[#00e5ff]/20 text-[#00e5ff] text-[9px] font-mono uppercase rounded-md border border-[#00e5ff]/40">
+                  <span className="px-2 py-0.5 bg-[#f5b700]/20 text-[#ffd60a] text-[9px] font-mono uppercase rounded-md border border-[#f5b700]/45">
                     {product.gsm} GSM
                   </span>
                 )}
@@ -103,9 +103,8 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
                       setSelectedImage(idx);
                     }}
                     onMouseEnter={playHover}
-                    className={`relative w-16 h-20 rounded-xl overflow-hidden shrink-0 border-2 transition-all cursor-pointer ${
-                      selectedImage === idx ? 'border-white scale-95 ring-2 ring-[#C5A880]' : 'border-transparent opacity-60 hover:opacity-100'
-                    }`}
+                    className={`relative w-16 h-20 rounded-xl overflow-hidden shrink-0 border-2 transition-all cursor-pointer ${selectedImage === idx ? 'border-white scale-95 ring-2 ring-[#C5A880]' : 'border-transparent opacity-60 hover:opacity-100'
+                      }`}
                   >
                     <img src={img} alt="" className="w-full h-full object-cover" />
                   </button>
@@ -162,11 +161,10 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
                       <button
                         key={c.name}
                         onClick={() => handleColorChange(c)}
-                        className={`w-7 h-7 rounded-full border-2 transition-all cursor-pointer ${
-                          activeColor?.name === c.name
-                            ? 'border-white scale-110 ring-2 ring-[#C5A880]'
-                            : 'border-slate-700 opacity-60 hover:opacity-100'
-                        }`}
+                        className={`w-7 h-7 rounded-full border-2 transition-all cursor-pointer ${activeColor?.name === c.name
+                          ? 'border-white scale-110 ring-2 ring-[#C5A880]'
+                          : 'border-slate-700 opacity-60 hover:opacity-100'
+                          }`}
                         style={{ backgroundColor: c.hex }}
                         title={c.name}
                         aria-label={c.name}
@@ -202,11 +200,10 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
                             playClick(1400);
                             setSelectedSize(s);
                           }}
-                          className={`px-4 py-2 text-xs font-mono uppercase rounded-xl border transition-all cursor-pointer ${
-                            isSelected
-                              ? 'bg-white text-black font-bold border-white shadow-lg'
-                              : 'border-slate-800 text-slate-300 hover:border-slate-600 bg-slate-900'
-                          }`}
+                          className={`px-4 py-2 text-xs font-mono uppercase rounded-xl border transition-all cursor-pointer ${isSelected
+                            ? 'bg-white text-black font-bold border-white shadow-lg'
+                            : 'border-slate-800 text-slate-300 hover:border-slate-600 bg-slate-900'
+                            }`}
                         >
                           {s}
                         </button>
@@ -274,11 +271,10 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
                     else playClick();
                     toggleWishlist(product);
                   }}
-                  className={`p-3.5 rounded-xl border transition-all cursor-pointer ${
-                    isSaved
-                      ? 'bg-rose-500 text-white border-rose-500 shadow-md shadow-rose-500/30'
-                      : 'border-slate-800 text-slate-300 hover:text-white hover:border-slate-600 bg-slate-900'
-                  }`}
+                  className={`p-3.5 rounded-xl border transition-all cursor-pointer ${isSaved
+                    ? 'bg-rose-500 text-white border-rose-500 shadow-md shadow-rose-500/30'
+                    : 'border-slate-800 text-slate-300 hover:text-white hover:border-slate-600 bg-slate-900'
+                    }`}
                   aria-label={isSaved ? 'Remove from wishlist' : 'Save to wishlist'}
                 >
                   <Heart className={`w-4 h-4 ${isSaved ? 'fill-white' : ''}`} />

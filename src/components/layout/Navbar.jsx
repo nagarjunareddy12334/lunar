@@ -47,8 +47,8 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
     <header
       className={`sticky top-0 z-40 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#070711]/95 backdrop-blur-xl shadow-2xl py-3 border-b border-[#ff2e93]/30'
-          : 'bg-[#070711]/90 backdrop-blur-md py-4 border-b border-[#00e5ff]/15'
+          ? 'bg-[#070a14]/95 backdrop-blur-xl shadow-2xl py-3 border-b border-[#f5b700]/30'
+          : 'bg-[#070a14]/90 backdrop-blur-md py-4 border-b border-[#e63946]/20'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -57,7 +57,7 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
           <button
             onClick={() => handleLinkClick('catalog', 'all')}
             onMouseEnter={playHover}
-            className="hover:text-[#00e5ff] transition-colors cursor-pointer"
+            className="hover:text-[#f5b700] transition-colors cursor-pointer"
           >
             All Tees
           </button>
@@ -65,34 +65,34 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
           <button
             onClick={() => handleLinkClick('catalog', 'oversized')}
             onMouseEnter={playHover}
-            className="hover:text-[#00e5ff] transition-colors cursor-pointer"
+            className="hover:text-[#f5b700] transition-colors cursor-pointer"
           >
-            Shonen Boxy
+            Yonko Boxy
           </button>
 
           <button
             onClick={() => handleLinkClick('catalog', 'graphic')}
             onMouseEnter={playHover}
-            className="hover:text-[#ff85c0] transition-colors cursor-pointer flex items-center gap-1.5 text-[#ff2e93] font-bold"
+            className="hover:text-[#ffd60a] transition-colors cursor-pointer flex items-center gap-1.5 text-[#f5b700] font-bold"
           >
-            <Sparkles className="w-3.5 h-3.5" />
-            Anime Drops
+            <Sparkles className="w-3.5 h-3.5 text-[#e63946]" />
+            Bounty Drops
           </button>
 
           <button
             onClick={() => handleLinkClick('catalog', 'minimal')}
             onMouseEnter={playHover}
-            className="hover:text-[#00e5ff] transition-colors cursor-pointer"
+            className="hover:text-[#38bdf8] transition-colors cursor-pointer"
           >
-            360 GSM Armor
+            360 GSM Haki
           </button>
 
           <button
             onClick={() => handleLinkClick('craftsmanship')}
             onMouseEnter={playHover}
-            className="hover:text-[#ffd600] transition-colors cursor-pointer text-slate-400"
+            className="hover:text-[#f5b700] transition-colors cursor-pointer text-slate-400"
           >
-            Lore & Craft
+            Grand Line Lore
           </button>
         </nav>
 
@@ -106,18 +106,18 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
             }}
             onMouseEnter={playHover}
             className="group flex items-center gap-2 text-left cursor-pointer transition-transform duration-300 hover:scale-105"
-            aria-label="SUKIA"
+            aria-label="SUKIA ONE PIECE"
           >
             <div className="flex flex-col leading-none">
-              <span className="font-display text-2xl sm:text-3xl md:text-4xl font-black tracking-[0.22em] text-white uppercase transition-all duration-300 group-hover:text-[#00e5ff] drop-shadow-[0_0_18px_rgba(255,46,147,0.45)] select-none">
+              <span className="font-display text-2xl sm:text-3xl md:text-4xl font-black tracking-[0.22em] text-white uppercase transition-all duration-300 group-hover:text-[#f5b700] drop-shadow-[0_0_18px_rgba(245,183,0,0.45)] select-none">
                 SUKIA
               </span>
-              <span className="text-[9px] font-mono tracking-[0.35em] text-[#ff85c0] hidden sm:block">
-                月夜・スキア
+              <span className="text-[9px] font-mono tracking-[0.28em] text-[#f5b700] hidden sm:block">
+                麦わら・新世界
               </span>
             </div>
-            <span className="hidden sm:inline-block px-2 py-0.5 rounded-md bg-[#ff2e93] text-white text-[9px] font-black tracking-wider uppercase transform -rotate-6 group-hover:rotate-0 transition-transform shadow-[2px_2px_0px_#00e5ff] border border-white/20">
-              ANIME
+            <span className="hidden sm:inline-block px-2 py-0.5 rounded-md bg-[#e63946] text-white text-[9px] font-black tracking-wider uppercase transform -rotate-6 group-hover:rotate-0 transition-transform shadow-[2px_2px_0px_#f5b700] border border-[#f5b700]/40">
+              ONE PIECE
             </span>
           </button>
         </div>
@@ -125,7 +125,7 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
 
         {/* Right Actions */}
         <div className="flex items-center gap-1.5 sm:gap-2.5">
-          {/* Anime Synth FX Toggle */}
+          {/* Pirate Synth FX Toggle */}
           <button
             onClick={() => {
               toggleSound();
@@ -134,13 +134,13 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
             onMouseEnter={playHover}
             className={`p-2 sm:p-2.5 rounded-full transition-all cursor-pointer ${
               !isMuted
-                ? 'text-[#00e5ff] bg-[#00e5ff]/10 border border-[#00e5ff]/40 shadow-[0_0_12px_rgba(0,229,255,0.3)]'
+                ? 'text-[#f5b700] bg-[#f5b700]/10 border border-[#f5b700]/45 shadow-[0_0_12px_rgba(245,183,0,0.3)]'
                 : 'text-slate-400 hover:text-white hover:bg-white/5'
             }`}
-            aria-label={!isMuted ? 'Mute anime sound FX' : 'Enable anime synth audio'}
-            title={!isMuted ? 'Anime Synth FX: ON (Click to mute)' : 'Anime Synth FX: OFF (Click to unmute)'}
+            aria-label={!isMuted ? 'Mute One Piece synth FX' : 'Enable One Piece synth audio'}
+            title={!isMuted ? 'Grand Line Audio: ON (Click to mute)' : 'Grand Line Audio: OFF (Click to unmute)'}
           >
-            {!isMuted ? <Volume2 className="w-4 h-4 sm:w-4.5 sm:h-4.5 animate-pulse text-[#00e5ff]" /> : <VolumeX className="w-4 h-4 sm:w-4.5 sm:h-4.5" />}
+            {!isMuted ? <Volume2 className="w-4 h-4 sm:w-4.5 sm:h-4.5 animate-pulse text-[#f5b700]" /> : <VolumeX className="w-4 h-4 sm:w-4.5 sm:h-4.5" />}
           </button>
 
           {/* Search Button */}
@@ -182,7 +182,7 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
             onMouseEnter={playHover}
             className={`p-2 sm:px-3 sm:py-2 rounded-full transition-all relative flex items-center gap-1.5 cursor-pointer border ${
               isAuthenticated && orders?.length > 0
-                ? 'border-[#00e5ff]/40 bg-[#00e5ff]/10 text-slate-200 hover:bg-[#00e5ff]/20 hover:text-white'
+                ? 'border-[#f5b700]/45 bg-[#f5b700]/10 text-slate-200 hover:bg-[#f5b700]/20 hover:text-white'
                 : 'border-transparent text-slate-300 hover:text-white hover:bg-white/5 hover:border-white/10'
             }`}
             aria-label="My Orders"
@@ -191,7 +191,7 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
             <div className="relative flex items-center justify-center">
               <Package className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
               {isAuthenticated && orders?.length > 0 && (
-                <span className="absolute -top-2 -right-2.5 min-w-[15px] h-3.5 px-1 bg-[#00e5ff] text-black font-extrabold text-[9px] rounded-full flex items-center justify-center shadow-md font-mono">
+                <span className="absolute -top-2 -right-2.5 min-w-[15px] h-3.5 px-1 bg-[#f5b700] text-black font-extrabold text-[9px] rounded-full flex items-center justify-center shadow-md font-mono">
                   {orders.length}
                 </span>
               )}
@@ -208,11 +208,10 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
               openAuthModal(isAuthenticated ? 'profile' : 'login');
             }}
             onMouseEnter={playHover}
-            className={`p-2 sm:px-3 sm:py-2 rounded-full transition-all flex items-center gap-2 cursor-pointer ${
-              isAuthenticated
-                ? 'bg-white/10 text-slate-200 border border-white/20 hover:bg-white/15 hover:text-white'
-                : 'text-slate-300 hover:text-white hover:bg-white/5'
-            }`}
+            className={`p-2 sm:px-3 sm:py-2 rounded-full transition-all flex items-center gap-2 cursor-pointer ${isAuthenticated
+              ? 'bg-white/10 text-slate-200 border border-white/20 hover:bg-white/15 hover:text-white'
+              : 'text-slate-300 hover:text-white hover:bg-white/5'
+              }`}
             aria-label="Customer Account"
             title={isAuthenticated ? `Account: ${customer?.fullName || 'Profile'}` : 'Sign In / Register'}
           >
@@ -304,50 +303,50 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
               onClick={() => handleLinkClick('catalog', 'all')}
               className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
             >
-              All Anime Tees
+              All Pirate Tees
             </button>
             <button
               onClick={() => handleLinkClick('catalog', 'oversized')}
               className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
             >
-              Shonen Boxy Fits
+              Yonko Boxy Fits
             </button>
             <button
               onClick={() => handleLinkClick('catalog', 'graphic')}
-              className="text-left py-2 hover:text-[#ff85c0] text-[#ff2e93] flex items-center justify-between border-b border-slate-800/60 cursor-pointer"
+              className="text-left py-2 hover:text-[#ffd60a] text-[#f5b700] flex items-center justify-between border-b border-slate-800/60 cursor-pointer"
             >
-              <span>Anime & Mecha Drops</span>
-              <Sparkles className="w-4 h-4" />
+              <span>Bounty &amp; Haki Drops</span>
+              <Sparkles className="w-4 h-4 text-[#e63946]" />
             </button>
             <button
               onClick={() => handleLinkClick('catalog', 'vintage')}
               className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
             >
-              Retro OVA Acid Washed
+              East Blue Acid Washed
             </button>
             <button
               onClick={() => handleLinkClick('catalog', 'minimal')}
               className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
             >
-              360 GSM Heavyweight Armor
+              360 GSM Armament Armor
             </button>
             <button
               onClick={() => handleLinkClick('craftsmanship')}
               className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
             >
-              Anime Lore & Craft
+              Grand Line Lore &amp; Craft
             </button>
             <button
               onClick={() => handleLinkClick('community')}
               className="text-left py-2 hover:text-white cursor-pointer"
             >
-              Cosplay & Reviews
+              Straw Hat Fleet Lookbook
             </button>
           </div>
 
           <div className="mt-8 pt-6 border-t border-slate-800 flex flex-wrap justify-between items-center gap-2 text-xs text-slate-400 font-mono">
-            <span>SHIPPING: WORLDWIDE OVER $75</span>
-            <span className="text-[#ff2e93]">CODE: ANIME15</span>
+            <span>SHIPPING: GRAND LINE OVER $75</span>
+            <span className="text-[#f5b700]">BOUNTY CODE: ONEPIECE15</span>
           </div>
         </div>
       )}

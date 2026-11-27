@@ -46,13 +46,13 @@ export default function CartDrawer({ onOpenCheckout }) {
       />
 
       <div className="fixed inset-y-0 right-0 max-w-full flex pl-10">
-        <div className="w-screen max-w-md bg-[#070711] border-l border-[#ff2e93]/30 shadow-2xl flex flex-col justify-between">
+        <div className="w-screen max-w-md bg-[#070a14] border-l border-[#f5b700]/35 shadow-2xl flex flex-col justify-between">
           {/* Top Header */}
           <div className="p-6 border-b border-slate-800 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <ShoppingBag className="w-5 h-5 text-[#ff2e93]" />
+              <ShoppingBag className="w-5 h-5 text-[#f5b700]" />
               <h2 className="text-base font-bold uppercase tracking-wider text-white font-mono">
-                ANIME BAG ({totalItemCount})
+                TREASURE BAG ({totalItemCount})
               </h2>
             </div>
             <button
@@ -65,19 +65,19 @@ export default function CartDrawer({ onOpenCheckout }) {
           </div>
 
           {/* Free Shipping Calculator Banner */}
-          <div className="bg-[#0d0d1d] px-6 py-3 border-b border-slate-800/80">
+          <div className="bg-[#0c1222] px-6 py-3 border-b border-slate-800/80">
             <div className="flex items-center justify-between text-[11px] font-mono mb-1.5">
               <span className="text-slate-300 flex items-center gap-1.5">
-                <Truck className="w-3.5 h-3.5 text-[#00e5ff]" />
+                <Truck className="w-3.5 h-3.5 text-[#f5b700]" />
                 {amountUntilFreeShipping === 0
-                  ? 'FREE GLOBAL EXPRESS SHIPPING UNLOCKED!'
+                  ? 'FREE GRAND LINE EXPRESS SHIPPING UNLOCKED!'
                   : `Add ${formatPrice(amountUntilFreeShipping)} for Free Shipping`}
               </span>
-              <span className="text-[#00e5ff] font-bold">{freeShippingProgress}%</span>
+              <span className="text-[#f5b700] font-bold">{freeShippingProgress}%</span>
             </div>
             <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
               <div
-                className="h-full bg-gradient-to-r from-[#ff2e93] to-[#00e5ff] transition-all duration-500 rounded-full"
+                className="h-full bg-gradient-to-r from-[#e63946] to-[#f5b700] transition-all duration-500 rounded-full"
                 style={{ width: `${freeShippingProgress}%` }}
               />
             </div>

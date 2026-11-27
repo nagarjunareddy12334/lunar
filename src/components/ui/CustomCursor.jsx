@@ -105,36 +105,36 @@ export default function CustomCursor() {
 
   return (
     <div className="pointer-events-none fixed inset-0 z-50 overflow-hidden transition-opacity duration-300">
-      {/* Precision Anime Core Dot */}
+      {/* Precision Log Pose Core Dot */}
       <div
         ref={dotRef}
         className={`fixed top-0 left-0 -translate-x-1/2 -translate-y-1/2 rounded-full transition-[width,height,background-color,opacity] duration-150 ease-out z-50 ${
           cursorMode === 'view' || cursorMode === 'orbit'
-            ? 'w-2 h-2 bg-[#00e5ff] opacity-0'
+            ? 'w-2 h-2 bg-[#f5b700] opacity-0'
             : cursorMode === 'hover'
-            ? 'w-2.5 h-2.5 bg-[#ff2e93] shadow-[0_0_12px_#ff2e93]'
-            : 'w-1.5 h-1.5 bg-[#00e5ff] shadow-[0_0_8px_rgba(0,229,255,0.85)]'
+            ? 'w-2.5 h-2.5 bg-[#e63946] shadow-[0_0_12px_#e63946]'
+            : 'w-1.5 h-1.5 bg-[#f5b700] shadow-[0_0_8px_rgba(245,183,0,0.85)]'
         }`}
         style={{ willChange: 'transform' }}
       />
 
-      {/* Fluid Mecha Targeting Ring / Sakura Aura */}
+      {/* Fluid Grand Line Log Pose Ring */}
       <div
         ref={ringRef}
         className={`fixed top-0 left-0 -translate-x-1/2 -translate-y-1/2 rounded-full flex items-center justify-center transition-[width,height,border-color,background-color,transform] duration-200 ease-out backdrop-blur-[1px] ${
           cursorMode === 'view'
-            ? 'w-20 h-20 bg-[#ff2e93]/20 border-2 border-[#ff2e93] shadow-[0_0_30px_rgba(255,46,147,0.45)]'
+            ? 'w-20 h-20 bg-[#e63946]/20 border-2 border-[#e63946] shadow-[0_0_30px_rgba(230,57,70,0.45)]'
             : cursorMode === 'orbit'
-            ? 'w-24 h-24 bg-[#070711]/70 border-2 border-[#00e5ff]/80 shadow-[0_0_25px_rgba(0,229,255,0.35)]'
+            ? 'w-24 h-24 bg-[#070a14]/70 border-2 border-[#f5b700]/85 shadow-[0_0_25px_rgba(245,183,0,0.35)]'
             : cursorMode === 'hover'
-            ? 'w-10 h-10 border-2 border-[#ff2e93] bg-[#ff2e93]/10 shadow-[0_0_18px_rgba(255,46,147,0.4)] scale-110'
-            : 'w-8 h-8 border border-[#00e5ff]/35 bg-[#00e5ff]/[0.03]'
+            ? 'w-10 h-10 border-2 border-[#f5b700] bg-[#f5b700]/10 shadow-[0_0_18px_rgba(245,183,0,0.4)] scale-110'
+            : 'w-8 h-8 border border-[#38bdf8]/40 bg-[#38bdf8]/[0.03]'
         }`}
         style={{ willChange: 'transform' }}
       >
-        {/* Dynamic Context Label (e.g., VIEW / ORBIT / DRAG) */}
+        {/* Dynamic Context Label */}
         {cursorText && (
-          <span className="text-[9px] font-mono font-bold tracking-widest text-[#00e5ff] uppercase animate-fadeIn">
+          <span className="text-[9px] font-mono font-bold tracking-widest text-[#f5b700] uppercase animate-fadeIn">
             {cursorText}
           </span>
         )}

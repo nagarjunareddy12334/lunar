@@ -57,11 +57,11 @@ function Storefront() {
   };
 
   return (
-    <div className="min-h-screen bg-[#070711] text-[#F4F3FF] flex flex-col font-sans selection:bg-[#ff2e93]/35 selection:text-white relative overflow-x-hidden">
-      {/* Anime Mecha Reticle Interactive Cursor */}
+    <div className="min-h-screen bg-[#070a14] text-slate-100 flex flex-col font-sans selection:bg-[#f5b700]/35 selection:text-white relative overflow-x-hidden">
+      {/* Grand Line Log Pose Interactive Cursor */}
       <CustomCursor />
 
-      {/* Dynamic Sakura Petals & Anime Spirit Sparkles Canvas */}
+      {/* Dynamic Grand Line Haki Sparks & Ocean Starlight Canvas */}
       <CelestialCanvas />
 
       {/* Top Rotating Anime Drop Ticker */}
@@ -90,7 +90,7 @@ function Storefront() {
         <DropCountdown />
 
         {/* 2.5. 3D Boutique Anime Garment Rack Showcase */}
-        <GarmentRack3D 
+        <GarmentRack3D
           onExplore={() => handleNavigate('catalog')}
           onQuickView={handleOpenQuickView}
         />
