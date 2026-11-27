@@ -2,28 +2,28 @@ import React from 'react';
 import { Sparkles, Zap, Flame, Radio, Disc } from 'lucide-react';
 
 const MARQUEE_ITEMS = [
-  { text: 'SUKIA FUNK COUTURE // 3D EXHIBITION', icon: Sparkles, color: 'text-[#d4ff00]' },
-  { text: '360 GSM RING-SPUN COMBED GROOVE', icon: Zap, color: 'text-[#ff1f8f]' },
-  { text: 'LIMITED DROP 01 // 150 PCS WORLDWIDE', icon: Disc, color: 'text-[#00f0ff]' },
-  { text: 'ZERO-SAG 3.2CM REINFORCED RIBS', icon: Sparkles, color: 'text-[#d4ff00]' },
-  { text: 'SCULPTURAL BOXY DROP-SHOULDER CUTS', icon: Radio, color: 'text-[#a855f7]' },
-  { text: 'ANTI-CRACK HIGH-DENSITY PLASTISOL', icon: Flame, color: 'text-[#ff6b00]' },
-  { text: 'TOKYO × BERLIN × LA STREETWEAR ATELIER', icon: Zap, color: 'text-[#d4ff00]' },
-  { text: 'NEVER NOT FUNKY // 100% ORGANIC COTTON', icon: Sparkles, color: 'text-[#ff1f8f]' },
+  { text: 'SUKIA 月夜 // ANIME COUTURE 3D EXHIBITION', icon: Sparkles, color: 'text-[#ff2e93]' },
+  { text: '360 GSM SHONEN ARMOR COMBED COTTON', icon: Zap, color: 'text-[#00e5ff]' },
+  { text: 'LIMITED OVA DROP 01 // 150 PCS WORLDWIDE', icon: Disc, color: 'text-[#ffd600]' },
+  { text: 'ZERO-SAG 3.2CM REINFORCED COLLARS', icon: Sparkles, color: 'text-[#ff85c0]' },
+  { text: 'NEO-TOKYO × AKIHABARA × SHIBUYA STREETWEAR', icon: Radio, color: 'text-[#a855f7]' },
+  { text: 'CEL-SHADED HIGH-DENSITY SCREENPRINTS', icon: Flame, color: 'text-[#ff2e93]' },
+  { text: '魂のストリートウェア // OTAKU ATELIER', icon: Zap, color: 'text-[#00e5ff]' },
+  { text: '100% ORGANIC COMBED COTTON // PRE-SHRUNK', icon: Sparkles, color: 'text-[#ffd600]' },
 ];
 
 /**
- * High-Fashion Funky Infinite Runway Typography Ticker
+ * Anime Runway Typography Ticker
  * Seamless scrolling marquee with hover pause and edge gradient masks.
  */
 export default function MarqueeTicker({ reverse = false, speed = 30 }) {
   const content = [...MARQUEE_ITEMS, ...MARQUEE_ITEMS];
 
   return (
-    <div className="relative w-full overflow-hidden py-3 bg-[#06070A] border-y border-slate-800/80 group">
+    <div className="relative w-full overflow-hidden py-3 bg-[#060610] border-y border-[#ff2e93]/25 group">
       {/* Edge Gradient Mask for seamless fade */}
-      <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-[#06070A] to-transparent z-10 pointer-events-none" />
-      <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-[#06070A] to-transparent z-10 pointer-events-none" />
+      <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-[#060610] to-transparent z-10 pointer-events-none" />
+      <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-[#060610] to-transparent z-10 pointer-events-none" />
 
       {/* Marquee Track */}
       <div
@@ -40,7 +40,7 @@ export default function MarqueeTicker({ reverse = false, speed = 30 }) {
             >
               <IconComp className={`w-3.5 h-3.5 ${item.color} shrink-0 animate-pulse`} />
               <span className="font-semibold">{item.text}</span>
-              <span className="text-[#d4ff00]/40 mx-2">★</span>
+              <span className="text-[#ff2e93]/60 mx-2">✦</span>
             </div>
           );
         })}

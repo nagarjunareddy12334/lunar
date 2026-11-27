@@ -7,56 +7,66 @@ export default function HeroSection({ onExplore, onSelectCategory }) {
   const { playClick } = useSoundFX();
 
   return (
-    <section className="relative min-h-[92vh] flex items-center justify-center overflow-hidden border-b border-slate-800/80 bg-[#07080C]">
-      {/* Background Ambience & Lighting */}
+    <section className="relative min-h-[92vh] flex items-center justify-center overflow-hidden border-b border-[#ff2e93]/25 bg-[#070711]">
+      {/* Background Ambience, Manga Halftone & Speedlines */}
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
         <img
           src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=2000&q=85"
-          alt="SUKIA Streetwear T-Shirts"
-          className="w-full h-full object-cover object-top opacity-20 filter grayscale contrast-125 scale-105"
+          alt="SUKIA Anime Streetwear T-Shirts"
+          className="w-full h-full object-cover object-top opacity-15 filter grayscale contrast-125 scale-105"
         />
-        {/* Gradients to blend sleek dark luxury mood with warm amber studio glow */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#090A0F] via-[#090A0F]/85 to-[#090A0F]/90" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#C5A880]/15 via-transparent to-transparent" />
+        <div className="absolute inset-0 manga-halftone opacity-55" />
+        <div className="absolute inset-0 anime-speedlines opacity-60" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#070711] via-[#070711]/85 to-[#070711]/90" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#ff2e93]/20 via-[#8b5cf6]/10 to-transparent" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_var(--tw-gradient-stops))] from-[#00e5ff]/15 via-transparent to-transparent" />
       </div>
 
       {/* Main Grid Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
-          {/* Left Column: Kinetic Typography & CTAs (6 cols) */}
+          {/* Left Column: Anime Typography & CTAs (6 cols) */}
           <div className="lg:col-span-6 text-left">
-            {/* Funky Sticker Badges */}
-            <div className="flex flex-wrap items-center gap-2.5 mb-5">
-              <span className="funk-sticker inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#d4ff00] text-black text-[11px] font-black uppercase tracking-wider -rotate-2 hover:rotate-0 transition-transform shadow-[0_0_16px_rgba(212,255,0,0.35)] select-none">
-                <Sparkles className="w-3.5 h-3.5 text-black" />
-                <span>SUKIA FUNK ATELIER</span>
+            {/* Anime Sticker Badges */}
+            <div className="flex flex-wrap items-center gap-3 mb-5">
+              <span className="funk-sticker inline-flex items-center gap-1.5 px-3.5 py-1 rounded-md bg-[#ff2e93] text-white text-[11px] font-black uppercase tracking-wider -rotate-2 hover:rotate-0 transition-transform select-none border border-white/25">
+                <Sparkles className="w-3.5 h-3.5 text-[#ffd600]" />
+                <span>月夜 SUKIA ANIME ATELIER</span>
               </span>
-              <span className="funk-sticker inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#ff1f8f] text-white text-[11px] font-black uppercase tracking-wider rotate-2 hover:rotate-0 transition-transform shadow-[0_0_16px_rgba(255,31,143,0.35)] select-none">
-                <span>⚡ 360 GSM GROOVE</span>
+              <span className="funk-sticker inline-flex items-center gap-1.5 px-3.5 py-1 rounded-md bg-[#00e5ff] text-black text-[11px] font-black uppercase tracking-wider rotate-2 hover:rotate-0 transition-transform select-none border border-black/20">
+                <span>⚔️ 360 GSM SHONEN ARMOR</span>
               </span>
             </div>
 
-            {/* Live Drop Status Pill */}
-            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-[#d4ff00]/40 text-[#d4ff00] text-xs font-mono tracking-widest uppercase mb-6 shadow-lg animate-fadeIn">
+            {/* Live Anime Episode / Drop Status Pill */}
+            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#0d0d1d]/90 border border-[#00e5ff]/40 text-[#00e5ff] text-xs font-mono tracking-widest uppercase mb-6 shadow-[0_0_20px_rgba(0,229,255,0.15)] animate-fadeIn">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#d4ff00] opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#d4ff00]"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#ff2e93] opacity-85"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#ff2e93]"></span>
               </span>
-              <span>SUKIA DROP 01 // 3D EXHIBITION</span>
+              <span>EPISODE 01 // NEO-TOKYO 3D</span>
               <span className="text-slate-500">•</span>
-              <span className="text-slate-300 font-normal">280–360 GSM</span>
+              <span className="text-slate-200 font-normal">アニメドロップ</span>
             </div>
 
-            {/* Kinetic Shimmer Headline */}
-            <h1 className="text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight leading-[0.95] text-white font-display mb-6">
-              THE FUNKIEST <br />
-              <span className="shimmer-funky">STREETWEAR TEE.</span>
+            {/* Kinetic Anime Shimmer Headline */}
+            <h1 className="text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight leading-[0.95] text-white font-display mb-5">
+              NEXT-GEN ANIME <br />
+              <span className="shimmer-anime">STREETWEAR.</span>
             </h1>
+
+            {/* Japanese Subtitle Accent */}
+            <div className="flex items-center gap-3 mb-5">
+              <span className="h-[2px] w-10 bg-gradient-to-r from-[#ff2e93] to-[#00e5ff]" />
+              <span className="text-xs font-mono tracking-[0.28em] text-[#ff85c0] uppercase">
+                新世代アニメ・ストリートウェア // AKIHABARA TO THE WORLD
+              </span>
+            </div>
 
             {/* Subtitle */}
             <p className="max-w-xl text-base sm:text-lg text-slate-300 font-light leading-relaxed mb-8 text-balance">
-              High-frequency boxy silhouettes crafted with dense 280–360 GSM Portuguese combed cotton. Featuring reinforced zero-sag collars, drop-shoulder architecture, and psychedelic cybernetic graphics.
+              Sculptural shonen boxy silhouettes engineered from heavyweight 280–360 GSM combed cotton. Featuring zero-sag collars, drop-shoulder armor cuts, and cel-shaded mecha &amp; sakura screenprints.
             </p>
 
             {/* Action Buttons */}
@@ -66,47 +76,47 @@ export default function HeroSection({ onExplore, onSelectCategory }) {
                   playClick();
                   onExplore();
                 }}
-                className="px-8 py-4 bg-[#d4ff00] text-black font-extrabold text-xs uppercase tracking-[0.2em] rounded-full hover:bg-white hover:shadow-[0_0_25px_rgba(212,255,0,0.5)] transition-all shadow-xl flex items-center justify-center gap-3 cursor-pointer group transform hover:-translate-y-0.5 active:translate-y-0"
+                className="px-8 py-4 bg-[#ff2e93] text-white font-extrabold text-xs uppercase tracking-[0.2em] rounded-xl border border-white/25 shadow-[4px_4px_0px_#00e5ff] hover:bg-[#ff47a3] hover:shadow-[6px_6px_0px_#00e5ff] transition-all flex items-center justify-center gap-3 cursor-pointer group transform hover:-translate-y-0.5 active:translate-y-0"
               >
-                <span>Shop The Funk Drop</span>
+                <span>Shop Anime Drop</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1.5" />
               </button>
 
               <button
                 onClick={() => {
                   playClick();
-                  if (onSelectCategory) onSelectCategory('oversized');
+                  if (onSelectCategory) onSelectCategory('graphic');
                   onExplore();
                 }}
-                className="px-8 py-4 bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white font-semibold text-xs uppercase tracking-[0.2em] rounded-full border border-white/15 hover:border-[#ff1f8f]/60 hover:shadow-[0_0_20px_rgba(255,31,143,0.3)] transition-all flex items-center justify-center gap-2.5 cursor-pointer group"
+                className="px-8 py-4 bg-[#0d0d1d]/90 hover:bg-[#14142b] text-slate-100 hover:text-white font-semibold text-xs uppercase tracking-[0.2em] rounded-xl border border-[#00e5ff]/45 shadow-[4px_4px_0px_rgba(255,46,147,0.45)] hover:border-[#00e5ff] transition-all flex items-center justify-center gap-2.5 cursor-pointer group"
               >
-                <Layers className="w-4 h-4 text-[#ff1f8f]" />
-                <span>Oversized Fits</span>
+                <Layers className="w-4 h-4 text-[#00e5ff]" />
+                <span>Mecha &amp; Graphic Fits</span>
               </button>
             </div>
 
             {/* Feature Highlights Spec Bar */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-xl pt-6 border-t border-slate-800/80">
-              <div className="p-3 rounded-xl bg-white/5 border border-slate-800/80 hover:border-[#d4ff00]/40 transition-colors">
-                <span className="block text-[10px] font-mono text-slate-400 uppercase tracking-wider">COTTON DENSITY</span>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-xl pt-6 border-t border-[#ff2e93]/20">
+              <div className="p-3 rounded-xl bg-[#0d0d1d]/80 border border-slate-800 hover:border-[#ff2e93]/60 transition-colors">
+                <span className="block text-[10px] font-mono text-slate-400 uppercase tracking-wider">COTTON POWER</span>
                 <span className="text-xs font-semibold text-white">280–360 GSM</span>
               </div>
-              <div className="p-3 rounded-xl bg-white/5 border border-slate-800/80 hover:border-[#ff1f8f]/40 transition-colors">
-                <span className="block text-[10px] font-mono text-slate-400 uppercase tracking-wider">COLLAR GAUGE</span>
+              <div className="p-3 rounded-xl bg-[#0d0d1d]/80 border border-slate-800 hover:border-[#00e5ff]/60 transition-colors">
+                <span className="block text-[10px] font-mono text-slate-400 uppercase tracking-wider">COLLAR ARMOR</span>
                 <span className="text-xs font-semibold text-white">3.2cm Zero-Sag</span>
               </div>
-              <div className="p-3 rounded-xl bg-white/5 border border-slate-800/80 hover:border-slate-600 transition-colors">
+              <div className="p-3 rounded-xl bg-[#0d0d1d]/80 border border-slate-800 hover:border-[#ffd600]/60 transition-colors">
                 <span className="block text-[10px] font-mono text-slate-400 uppercase tracking-wider">SILHOUETTE</span>
-                <span className="text-xs font-semibold text-[#d4ff00]">Drop-Shoulder</span>
+                <span className="text-xs font-semibold text-[#ffd600]">Shonen Boxy</span>
               </div>
-              <div className="p-3 rounded-xl bg-white/5 border border-slate-800/80 hover:border-[#00f0ff]/40 transition-colors">
-                <span className="block text-[10px] font-mono text-slate-400 uppercase tracking-wider">VIBE CHECK</span>
-                <span className="text-xs font-semibold text-[#00f0ff]">100% Funky</span>
+              <div className="p-3 rounded-xl bg-[#0d0d1d]/80 border border-slate-800 hover:border-[#ff2e93]/60 transition-colors">
+                <span className="block text-[10px] font-mono text-slate-400 uppercase tracking-wider">EDITION</span>
+                <span className="text-xs font-semibold text-[#00e5ff]">Neo-Tokyo OVA</span>
               </div>
             </div>
           </div>
 
-          {/* Right Column: Interactive 3D Garment Stage (6 cols) */}
+          {/* Right Column: Interactive 3D Anime Garment Stage (6 cols) */}
           <div className="lg:col-span-6 flex flex-col items-center justify-center">
             <GarmentStage3D onExplore={onExplore} />
           </div>
@@ -117,13 +127,13 @@ export default function HeroSection({ onExplore, onSelectCategory }) {
       {/* Scroll Down Indicator */}
       <button
         onClick={onExplore}
-        className="absolute bottom-4 left-1/2 -translate-x-1/2 text-slate-500 hover:text-slate-300 transition-colors flex flex-col items-center gap-1 cursor-pointer z-20 group"
+        className="absolute bottom-4 left-1/2 -translate-x-1/2 text-slate-400 hover:text-[#00e5ff] transition-colors flex flex-col items-center gap-1 cursor-pointer z-20 group"
         aria-label="Scroll down to collection"
       >
-        <span className="text-[9px] font-mono tracking-widest uppercase text-slate-400 group-hover:text-white transition-colors">
-          EXPLORE 3D COLLECTION
+        <span className="text-[9px] font-mono tracking-widest uppercase text-slate-400 group-hover:text-[#00e5ff] transition-colors">
+          ENTER ANIME ARCHIVE
         </span>
-        <ChevronDown className="w-4 h-4 animate-bounce text-slate-400 group-hover:text-white transition-colors" />
+        <ChevronDown className="w-4 h-4 animate-bounce text-[#ff2e93] group-hover:text-[#00e5ff] transition-colors" />
       </button>
     </section>
   );

@@ -92,30 +92,30 @@ class SoundEngine {
     }
   }
 
-  // Luxurious celestial harmonic chime (e.g. Add to Cart / Wishlist)
+  // Anime JRPG Power-Up Chime (e.g. Add to Cart / Wishlist)
   playSuccessChime() {
     if (this.isMuted) return;
     this.init();
     if (!this.ctx) return;
 
     try {
-      const notes = [440, 554.37, 659.25, 830.61, 987.77]; // Funky Maj9 Groovy Arpeggio
+      const notes = [523.25, 659.25, 783.99, 1046.5, 1318.51]; // Bright Anime Synth Arpeggio (C5-E5-G5-C6-E6)
       notes.forEach((freq, idx) => {
         const osc = this.ctx.createOscillator();
         const gain = this.ctx.createGain();
 
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(freq, this.ctx.currentTime + idx * 0.06);
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, this.ctx.currentTime + idx * 0.055);
 
-        gain.gain.setValueAtTime(0.0001, this.ctx.currentTime + idx * 0.06);
-        gain.gain.linearRampToValueAtTime(0.04, this.ctx.currentTime + idx * 0.06 + 0.03);
-        gain.gain.exponentialRampToValueAtTime(0.0001, this.ctx.currentTime + idx * 0.06 + 0.45);
+        gain.gain.setValueAtTime(0.0001, this.ctx.currentTime + idx * 0.055);
+        gain.gain.linearRampToValueAtTime(0.045, this.ctx.currentTime + idx * 0.055 + 0.025);
+        gain.gain.exponentialRampToValueAtTime(0.0001, this.ctx.currentTime + idx * 0.055 + 0.4);
 
         osc.connect(gain);
         gain.connect(this.ctx.destination);
 
-        osc.start(this.ctx.currentTime + idx * 0.06);
-        osc.stop(this.ctx.currentTime + idx * 0.06 + 0.45);
+        osc.start(this.ctx.currentTime + idx * 0.055);
+        osc.stop(this.ctx.currentTime + idx * 0.055 + 0.4);
       });
     } catch {
       // ignore

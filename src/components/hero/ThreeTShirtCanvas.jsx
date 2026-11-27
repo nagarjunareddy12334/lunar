@@ -146,29 +146,29 @@ export default function ThreeTShirtCanvas({
 
     mount.replaceChildren(renderer.domElement);
 
-    // 4. Studio Lighting Rig
+    // 4. Neo-Tokyo Anime Studio Lighting Rig
     // Ambient light
-    const ambientLight = new THREE.AmbientLight(0xffffff, 0.9);
+    const ambientLight = new THREE.AmbientLight(0xf5f3ff, 0.95);
     scene.add(ambientLight);
 
-    // Key Light (Warm Amber)
-    const keyLight = new THREE.DirectionalLight(0xfff7ed, 2.8);
+    // Key Light (Sakura Pink / Warm Anime Rim)
+    const keyLight = new THREE.DirectionalLight(0xffb3d9, 2.7);
     keyLight.position.set(3, 4, 4);
     keyLight.castShadow = true;
     scene.add(keyLight);
 
-    // Fill Light (Cool Soft Sky)
-    const fillLight = new THREE.DirectionalLight(0xe0e7ff, 1.6);
+    // Fill Light (Mecha Cyber Cyan)
+    const fillLight = new THREE.DirectionalLight(0x80f2ff, 1.9);
     fillLight.position.set(-3, 2.5, 3.5);
     scene.add(fillLight);
 
-    // Rim / Back Light (Crisp Silhouette Definition)
-    const rimLight = new THREE.DirectionalLight(0xffedd5, 3.2);
+    // Rim / Back Light (Electric Violet & Sakura Silhouette)
+    const rimLight = new THREE.DirectionalLight(0xff2e93, 3.0);
     rimLight.position.set(0, 3, -4);
     scene.add(rimLight);
 
     // Bottom Ambient Bounce Light
-    const bounceLight = new THREE.DirectionalLight(0x1e293b, 0.7);
+    const bounceLight = new THREE.DirectionalLight(0x1e1b4b, 0.85);
     bounceLight.position.set(0, -3, 2);
     scene.add(bounceLight);
 

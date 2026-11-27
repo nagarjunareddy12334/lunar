@@ -53,7 +53,7 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
       onClick={onClose}
     >
       <div
-        className="bg-[#10121A] w-full max-w-5xl rounded-3xl border border-slate-700/80 shadow-2xl overflow-hidden relative my-auto"
+        className="bg-[#0d0d1d] w-full max-w-5xl rounded-3xl manga-panel overflow-hidden relative my-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
@@ -62,7 +62,7 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
             playClick();
             onClose();
           }}
-          className="absolute top-4 right-4 z-20 p-2.5 rounded-full bg-[#090A0F]/80 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
+          className="absolute top-4 right-4 z-20 p-2.5 rounded-full bg-[#070711]/85 text-slate-300 hover:text-[#00e5ff] border border-[#ff2e93]/35 transition-colors cursor-pointer"
           aria-label="Close product view"
         >
           <X className="w-5 h-5" />
@@ -70,7 +70,7 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-0">
           {/* Left Gallery (6 cols) */}
-          <div className="md:col-span-6 bg-[#0D0E14] p-6 flex flex-col justify-between border-b md:border-b-0 md:border-r border-slate-800">
+          <div className="md:col-span-6 bg-[#070711] p-6 flex flex-col justify-between border-b md:border-b-0 md:border-r border-slate-800">
             {/* Main Active Image */}
             <div className="relative aspect-[3/4] w-full rounded-2xl overflow-hidden bg-slate-950 mb-4 group">
               <img
@@ -80,12 +80,12 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
               />
               <div className="absolute top-3 left-3 flex flex-col gap-1">
                 {product.badge && (
-                  <span className="px-3 py-1 bg-black/80 backdrop-blur-md text-[10px] font-mono uppercase tracking-wider text-slate-200 border border-white/10 rounded-md">
+                  <span className="px-3 py-1 bg-[#ff2e93] text-[10px] font-mono uppercase tracking-wider text-white font-bold border border-white/20 rounded-md shadow-md">
                     {product.badge}
                   </span>
                 )}
                 {product.gsm && (
-                  <span className="px-2 py-0.5 bg-[#C5A880]/20 text-[#C5A880] text-[9px] font-mono uppercase rounded-md border border-[#C5A880]/30">
+                  <span className="px-2 py-0.5 bg-[#00e5ff]/20 text-[#00e5ff] text-[9px] font-mono uppercase rounded-md border border-[#00e5ff]/40">
                     {product.gsm} GSM
                   </span>
                 )}

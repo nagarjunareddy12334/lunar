@@ -82,7 +82,7 @@ export function CartProvider({ children }) {
       addToast(`Promo code "${cleanCode}" applied: ${VALID_PROMO_CODES[cleanCode].discountPercent}% off!`, 'success');
       return { success: true };
     } else {
-      addToast('Invalid promo code. Try "LUNAR15" or "ECLIPSE20"', 'error');
+      addToast('Invalid promo code. Try "ANIME15" or "OTAKU20"', 'error');
       return { success: false, message: 'Invalid promo code' };
     }
   };

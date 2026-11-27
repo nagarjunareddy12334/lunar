@@ -51,7 +51,7 @@ export default function ProductCard({ product, onQuickView, onSelectProduct }) {
 
   return (
     <div
-      className="group relative flex flex-col h-full rounded-2xl overflow-hidden bg-[#10121A] border border-slate-800/80 hover:border-[#d4ff00]/50 transition-all duration-300 hover:shadow-2xl hover:shadow-[#d4ff00]/10 cursor-pointer"
+      className="group relative flex flex-col h-full rounded-2xl overflow-hidden bg-[#0d0d1d] border border-slate-800/90 hover:border-[#ff2e93]/75 transition-all duration-300 hover:shadow-[5px_5px_0px_rgba(0,229,255,0.35),0_20px_40px_rgba(255,46,147,0.12)] cursor-pointer"
       onMouseEnter={() => {
         setIsHovered(true);
         playHover();
@@ -63,7 +63,7 @@ export default function ProductCard({ product, onQuickView, onSelectProduct }) {
       onClick={handleCardClick}
     >
       {/* 2-Image Showcase Container with Smooth Crossfade */}
-      <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#0D0E14]">
+      <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#070711]">
         {/* Layer 1: Front / Primary Image */}
         <img
           src={activeImage}
@@ -85,12 +85,12 @@ export default function ProductCard({ product, onQuickView, onSelectProduct }) {
         {/* Top Floating Badges */}
         <div className="absolute top-3 left-3 flex flex-col gap-1.5 z-10 pointer-events-none">
           {product.badge && (
-            <span className="funk-sticker px-2.5 py-1 rounded-full bg-[#d4ff00] text-black text-[10px] font-mono uppercase tracking-wider font-extrabold border border-black/20 shadow-lg -rotate-2 hover:rotate-0">
+            <span className="funk-sticker px-2.5 py-1 rounded-md bg-[#ff2e93] text-white text-[10px] font-mono uppercase tracking-wider font-extrabold border border-white/25 shadow-lg -rotate-2 hover:rotate-0">
               {product.badge}
             </span>
           )}
           {product.gsm && (
-            <span className="px-2 py-0.5 rounded-md bg-white/10 backdrop-blur-md text-[9px] font-mono uppercase tracking-wider text-slate-300 border border-white/10">
+            <span className="px-2 py-0.5 rounded-md bg-[#070711]/85 backdrop-blur-md text-[9px] font-mono uppercase tracking-wider text-[#00e5ff] border border-[#00e5ff]/40">
               {product.gsm} GSM
             </span>
           )}
@@ -188,9 +188,9 @@ export default function ProductCard({ product, onQuickView, onSelectProduct }) {
         <div>
           {/* Fit & Rating Header */}
           <div className="flex items-center justify-between text-[11px] font-mono text-slate-400 uppercase tracking-wider mb-1.5">
-            <span className="text-[#C5A880] font-semibold">{product.fit || 'Oversized'}</span>
+            <span className="text-[#00e5ff] font-semibold">{product.fit || 'Shonen Boxy'}</span>
             <div className="flex items-center gap-1 text-slate-300">
-              <Star className="w-3 h-3 text-[#C5A880] fill-[#C5A880]" />
+              <Star className="w-3 h-3 text-[#ffd600] fill-[#ffd600]" />
               <span>{product.rating}</span>
               <span className="text-slate-500">({product.reviewsCount})</span>
             </div>

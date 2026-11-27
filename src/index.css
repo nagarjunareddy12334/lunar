@@ -1,30 +1,36 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-display: "Space Grotesk", sans-serif;
-  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Outfit", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Chakra Petch", "Space Grotesk", "Noto Sans JP", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Noto Sans JP", sans-serif;
+  --font-jp: "Noto Sans JP", sans-serif;
 
-  --color-lunar-950: #050608;
-  --color-lunar-900: #090a0f;
-  --color-lunar-850: #10121a;
-  --color-lunar-800: #171924;
-  --color-lunar-700: #232738;
-  --color-lunar-600: #33384f;
-  --color-lunar-400: #64748b;
-  --color-lunar-300: #94a3b8;
-  --color-lunar-200: #cbd5e1;
-  --color-lunar-100: #e2e8f0;
-  --color-lunar-50: #f8fafc;
+  --color-lunar-950: #04040a;
+  --color-lunar-900: #070711;
+  --color-lunar-850: #0d0d1d;
+  --color-lunar-800: #14142b;
+  --color-lunar-700: #212042;
+  --color-lunar-600: #33315e;
+  --color-lunar-400: #7c7aa3;
+  --color-lunar-300: #a8a6cc;
+  --color-lunar-200: #d1cff0;
+  --color-lunar-100: #ebeaff;
+  --color-lunar-50: #f8f7ff;
   
-  --color-lunar-gold: #c5a880;
-  --color-lunar-gold-light: #dfc8a8;
+  --color-lunar-gold: #ffd600;
+  --color-lunar-gold-light: #ffe866;
   --color-lunar-chrome: #e2e8f0;
-  --color-lunar-glow: rgba(226, 232, 240, 0.15);
-  --color-funk-lime: #d4ff00;
-  --color-funk-pink: #ff1f8f;
+  --color-lunar-glow: rgba(0, 229, 255, 0.18);
+  --color-anime-sakura: #ff2e93;
+  --color-anime-sakura-soft: #ff85c0;
+  --color-anime-cyan: #00e5ff;
+  --color-anime-gold: #ffd600;
+  --color-anime-violet: #a855f7;
+  --color-funk-lime: #00e5ff;
+  --color-funk-pink: #ff2e93;
   --color-funk-purple: #a855f7;
-  --color-funk-cyan: #00f0ff;
+  --color-funk-cyan: #00e5ff;
   --color-funk-orange: #ff6b00;
 }
 
@@ -41,7 +47,7 @@ html {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-sans);
+  font-family: var(--font-display);
 }
 
 /* Custom Scrollbar */
@@ -51,57 +57,85 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 ::-webkit-scrollbar-track {
-  background: #090a0f;
+  background: #070711;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #232738;
+  background: linear-gradient(180deg, #ff2e93, #8b5cf6);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #33384f;
+  background: #00e5ff;
 }
 
-/* Glassmorphism helpers */
+/* Glassmorphism & Manga Cel Helpers */
 .glass-panel {
-  background: rgba(16, 18, 26, 0.75);
+  background: rgba(13, 13, 29, 0.78);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 46, 147, 0.16);
 }
 
 .glass-panel-light {
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.22);
 }
 
 .glass-nav {
-  background: rgba(9, 10, 15, 0.85);
+  background: rgba(7, 7, 17, 0.88);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 46, 147, 0.18);
 }
 
-/* Lunar Glow Accents */
+/* Manga Halftone & Cel-Shaded Panels */
+.manga-halftone {
+  background-image: radial-gradient(rgba(255, 46, 147, 0.16) 1px, transparent 1px),
+    radial-gradient(rgba(0, 229, 255, 0.1) 1px, transparent 1px);
+  background-size: 16px 16px;
+  background-position: 0 0, 8px 8px;
+}
+
+.anime-speedlines {
+  background-image: repeating-linear-gradient(
+    -15deg,
+    rgba(255, 255, 255, 0.025) 0px,
+    rgba(255, 255, 255, 0.025) 1px,
+    transparent 1px,
+    transparent 18px
+  );
+}
+
+.manga-panel {
+  border: 1.5px solid rgba(255, 46, 147, 0.35);
+  box-shadow: 5px 5px 0px rgba(255, 46, 147, 0.25), 0 20px 45px rgba(0, 0, 0, 0.65);
+}
+
+.manga-panel-cyan {
+  border: 1.5px solid rgba(0, 229, 255, 0.35);
+  box-shadow: 5px 5px 0px rgba(0, 229, 255, 0.25), 0 20px 45px rgba(0, 0, 0, 0.65);
+}
+
+/* Anime Glow Accents */
 .lunar-glow {
-  box-shadow: 0 0 50px -10px rgba(226, 232, 240, 0.12);
+  box-shadow: 0 0 50px -10px rgba(0, 229, 255, 0.22);
 }
 
 .gold-glow {
-  box-shadow: 0 0 35px -8px rgba(197, 168, 128, 0.25);
+  box-shadow: 0 0 35px -8px rgba(255, 214, 0, 0.3);
 }
 
 .text-gradient-silver {
-  background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 50%, #94a3b8 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #c7d2fe 50%, #00e5ff 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-gold {
-  background: linear-gradient(135deg, #f3e7d3 0%, #c5a880 50%, #997b53 100%);
+  background: linear-gradient(135deg, #fff3b0 0%, #ffd600 50%, #ff85c0 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -111,25 +145,26 @@ h1, h2, h3, h4, h5, h6 {
   background: linear-gradient(
     110deg,
     #ffffff 20%,
-    #cbd5e1 35%,
+    #00e5ff 35%,
     #ffffff 50%,
-    #94a3b8 65%,
+    #ff2e93 65%,
     #ffffff 80%
   );
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: textShimmer 6s linear infinite;
+  animation: textShimmer 5s linear infinite;
 }
 
-/* Vibrant Funky Chromatic Shimmer */
-.shimmer-funky {
+/* Vibrant Anime Chromatic Shimmer */
+.shimmer-funky,
+.shimmer-anime {
   background: linear-gradient(
     115deg,
     #ffffff 0%,
-    #d4ff00 25%,
-    #ff1f8f 50%,
-    #00f0ff 75%,
+    #ff2e93 25%,
+    #ffd600 50%,
+    #00e5ff 75%,
     #ffffff 100%
   );
   background-size: 250% auto;
@@ -146,7 +181,7 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   border-radius: 9999px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  box-shadow: 3px 3px 0px rgba(0, 229, 255, 0.65);
   transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
@@ -156,24 +191,24 @@ h1, h2, h3, h4, h5, h6 {
 
 .funk-sticker {
   transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.5);
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.85), 0 8px 20px -4px rgba(255, 46, 147, 0.35);
 }
 
 .funk-sticker:hover {
   transform: scale(1.08) rotate(0deg) !important;
-  box-shadow: 0 12px 30px -4px rgba(212, 255, 0, 0.25);
+  box-shadow: 4px 4px 0px #00e5ff, 0 12px 30px -4px rgba(255, 46, 147, 0.4);
 }
 
 .funk-glow-lime {
-  box-shadow: 0 0 25px -4px rgba(212, 255, 0, 0.45);
+  box-shadow: 0 0 25px -4px rgba(0, 229, 255, 0.45);
 }
 
 .funk-glow-pink {
-  box-shadow: 0 0 25px -4px rgba(255, 31, 143, 0.45);
+  box-shadow: 0 0 25px -4px rgba(255, 46, 147, 0.5);
 }
 
 .funk-glow-cyan {
-  box-shadow: 0 0 25px -4px rgba(0, 240, 255, 0.45);
+  box-shadow: 0 0 25px -4px rgba(0, 229, 255, 0.5);
 }
 
 /* Keyframe Animations */

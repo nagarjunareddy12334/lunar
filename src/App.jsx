@@ -39,6 +39,7 @@ function Storefront() {
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
+  const [activeCategory, setActiveCategory] = useState('all');
 
   const handleNavigate = (sectionId) => {
     const el = document.getElementById(sectionId);
@@ -56,60 +57,68 @@ function Storefront() {
   };
 
   return (
-    <div className="min-h-screen bg-[#090A0F] text-slate-100 flex flex-col font-sans selection:bg-[#C5A880]/30 selection:text-white relative overflow-x-hidden">
-      {/* Avant-Garde Interactive Cursor Follower */}
+    <div className="min-h-screen bg-[#070711] text-[#F4F3FF] flex flex-col font-sans selection:bg-[#ff2e93]/35 selection:text-white relative overflow-x-hidden">
+      {/* Anime Mecha Reticle Interactive Cursor */}
       <CustomCursor />
 
-      {/* Dynamic Stardust & Constellation Celestial Background */}
+      {/* Dynamic Sakura Petals & Anime Spirit Sparkles Canvas */}
       <CelestialCanvas />
 
-      {/* Top Rotating Announcement Ticker */}
+      {/* Top Rotating Anime Drop Ticker */}
       <AnnouncementBar />
 
       {/* Navigation */}
       <Navbar
         onOpenSearch={() => setIsSearchOpen(true)}
         onNavigate={handleNavigate}
+        onSelectCategory={setActiveCategory}
       />
 
       {/* Main Content Sections */}
       <main className="flex-1 relative z-10">
-        {/* 1. Hero with Interactive 3D Lunar Orb */}
+        {/* 1. Hero with Interactive 3D Anime Streetwear Stage */}
         <HeroSection
           onExplore={() => handleNavigate('catalog')}
-          onOpenLookbook={() => handleNavigate('lookbook')}
+          onSelectCategory={setActiveCategory}
+          onOpenLookbook={() => handleNavigate('community')}
         />
 
-        {/* Infinite Runway Typography Ticker (Phase 1) */}
+        {/* Infinite Anime Runway Typography Ticker */}
         <MarqueeTicker speed={35} />
 
-        {/* 2. Drop Countdown with Radar Scan */}
+        {/* 2. Next Anime Drop Countdown */}
         <DropCountdown />
 
-        {/* 2.5. 3D Boutique Garment Rack Showcase */}
+        {/* 2.5. 3D Boutique Anime Garment Rack Showcase */}
         <GarmentRack3D 
           onExplore={() => handleNavigate('catalog')}
           onQuickView={handleOpenQuickView}
         />
 
-        {/* 3. Product Catalog with 3D Tilt Cards & Specular Sheen */}
+        {/* 3. Product Catalog with Anime Cel-Shaded Cards */}
         <ProductCatalog
           searchQuery={searchQuery}
+          activeCategory={activeCategory}
+          onCategoryChange={setActiveCategory}
           onQuickView={handleOpenQuickView}
         />
 
-        {/* Infinite Runway Typography Ticker (Reverse Flow) */}
+        {/* Infinite Anime Runway Typography Ticker (Reverse Flow) */}
         <MarqueeTicker reverse speed={40} />
 
-        {/* 5. Brand Story & Craftsmanship */}
+        {/* 5. Anime Craftsmanship & Lore */}
         <BrandStory />
 
-        {/* 6. Community & Customer Reviews */}
+        {/* 6. Community Cosplay & Streetwear Lookbook */}
         <CommunityOrbit />
       </main>
 
       {/* Footer */}
-      <Footer onNavigate={handleNavigate} />
+      <Footer
+        onNavigate={handleNavigate}
+        onSelectCategory={setActiveCategory}
+        onOpenSizeGuide={() => setIsSizeGuideOpen(true)}
+      />
 
       {/* Modals and Drawers */}
       <ProductQuickView

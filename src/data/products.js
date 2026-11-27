@@ -1,10 +1,10 @@
 export const CATEGORIES = [
-  { id: 'all', name: 'All Tees', count: 10, desc: 'Complete SUKIA Funky Streetwear Collection' },
-  { id: 'oversized', name: 'Oversized & Boxy', count: 4, desc: 'Heavyweight Drop-Shoulder Silhouettes' },
-  { id: 'graphic', name: 'Graphic & Cyberpunk', count: 3, desc: 'High-Density Screenprinted Artwork' },
-  { id: 'vintage', name: 'Acid Wash & Vintage', count: 2, desc: 'Sun-Faded Distressed Mineral Washes' },
-  { id: 'minimal', name: 'Minimal Heavyweight', count: 3, desc: '360 GSM Luxury Blank Essentials' },
-  { id: 'limited', name: 'Limited Drops', count: 2, desc: 'Numbered 1-of-150 Batch Pieces' },
+  { id: 'all', name: 'All Anime Tees', count: 10, desc: 'Complete SUKIA Neo-Tokyo Anime Collection' },
+  { id: 'oversized', name: 'Shonen Boxy', count: 4, desc: 'Heavyweight Drop-Shoulder Silhouettes' },
+  { id: 'graphic', name: 'Anime & Mecha', count: 3, desc: 'Cel-Shaded High-Density Screenprinted Artwork' },
+  { id: 'vintage', name: 'Retro OVA Wash', count: 2, desc: '90s Anime Sun-Faded Mineral Washes' },
+  { id: 'minimal', name: 'Heavyweight Armor', count: 3, desc: '360 GSM Luxury Blank Essentials' },
+  { id: 'limited', name: 'Collector Drops', count: 2, desc: 'Numbered 1-of-150 Batch Pieces' },
 ];
 
 export const GSM_WEIGHTS = [
@@ -19,18 +19,18 @@ export const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
 export const PRODUCTS = [
   {
     id: 'lunar-tee-01',
-    name: 'Cyber Astral Oversized Graphic Tee',
-    tagline: '320 GSM Heavyweight Combed Cotton • Drop-Shoulder',
+    name: 'Astral Ronin Oversized Anime Tee',
+    tagline: '320 GSM Heavyweight Combed Cotton • Shonen Drop-Shoulder',
     price: 68,
     originalPrice: 85,
     category: 'graphic',
-    fit: 'Oversized Boxy',
+    fit: 'Shonen Boxy',
     gsm: 320,
     rating: 4.9,
     reviewsCount: 84,
     isNew: true,
     isLimited: false,
-    badge: '⚡ ULTRA FUNK',
+    badge: '⚔️ SHONEN DROP',
     stock: 12,
     images: [
       // Front View
@@ -41,33 +41,33 @@ export const PRODUCTS = [
       'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=1200&q=85'
     ],
     colors: [
-      { name: 'Obsidian Black', hex: '#0B0C10', image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Vintage Washed Grey', hex: '#475569', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Starlight Off-White', hex: '#F1F5F9', image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Akira Noir', hex: '#0B0C10', image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Shinobi Slate', hex: '#475569', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Sakura Mist White', hex: '#F1F5F9', image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=1200&q=85' },
     ],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
-    description: 'Constructed from custom 320 GSM high-density combed cotton with an ultra-soft peached handfeel. Features high-definition cybernetic lunar coordinate graphics on both chest and full back with anti-cracking plastisol ink.',
+    description: 'Constructed from custom 320 GSM high-density combed cotton with an ultra-soft peached handfeel. Features cel-shaded Astral Ronin anime linework and katakana coordinates across chest and full back.',
     specs: {
       fabric: '100% Organic Combed Long-Staple Cotton',
       weight: '320 GSM Heavyweight Jersey',
       collar: '3.2cm High-Rib Seamless Neck (Zero Sag Guarantee)',
       finish: 'Pre-shrunk enzyme wash with silicone finish',
-      fitType: 'Exaggerated Drop-Shoulder Oversized Silhouette',
+      fitType: 'Exaggerated Drop-Shoulder Shonen Silhouette',
       origin: 'Milled & Crafted in Portugal'
     },
     details: [
       '320 GSM single-jersey combed Portuguese cotton',
-      'High-density plastisol screenprint on chest and back',
+      'High-density cel-shaded plastisol screenprint on chest and back',
       '3.2cm tight crew collar with reinforced double-needle binding',
       'Pre-shrunk fabric ensuring zero wash shrinkage',
-      'Signature tonal embroidered SUKIA funk insignia on left sleeve'
+      'Signature embroidered SUKIA katakana insignia on left sleeve'
     ],
-    modelInfo: 'Model is 6\'1" (185cm), 76kg wearing Size Large for an oversized streetwear drape.'
+    modelInfo: 'Model is 6\'1" (185cm), 76kg wearing Size Large for an oversized anime streetwear drape.'
   },
   {
     id: 'lunar-tee-02',
-    name: 'Void Architecture Boxy Heavy Tee',
-    tagline: '340 GSM Ultra-Heavy Loopback Cotton • Minimalist',
+    name: 'Kuroi Kage Boxy Heavyweight Tee',
+    tagline: '340 GSM Ultra-Heavy Loopback Cotton • Neo-Tokyo Essential',
     price: 74,
     originalPrice: null,
     category: 'minimal',
@@ -77,7 +77,7 @@ export const PRODUCTS = [
     reviewsCount: 112,
     isNew: true,
     isLimited: false,
-    badge: 'BESTSELLER',
+    badge: '★ BESTSELLER',
     stock: 22,
     images: [
       'https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=85',
@@ -86,17 +86,17 @@ export const PRODUCTS = [
     ],
     colors: [
       { name: 'Pitch Obsidian', hex: '#0D0E12', image: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Alabaster Chalk', hex: '#F8FAFC', image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Mecha Chalk', hex: '#F8FAFC', image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85' },
       { name: 'Basalt Slate', hex: '#334155', image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
-    description: 'The definitive architectural blank tee. Ultra-dense 340 GSM cotton creates a crisp structured silhouette that holds its boxy form throughout the day without clinging to the body.',
+    description: 'The definitive Neo-Tokyo architectural blank tee. Ultra-dense 340 GSM cotton creates a crisp structured silhouette inspired by minimalist anime uniform tailoring.',
     specs: {
       fabric: '100% Heavy Combed Ring-Spun Cotton',
       weight: '340 GSM Ultra-Heavy Jersey',
       collar: '3.5cm Heavyweight 1x1 Rib Collar',
       finish: 'Carbon-brushed velvet handfeel',
-      fitType: 'Boxy streetwear cut with wide chest and cropped body',
+      fitType: 'Boxy anime streetwear cut with wide chest and cropped body',
       origin: 'Milled in Kyoto, Japan'
     },
     details: [
@@ -104,14 +104,14 @@ export const PRODUCTS = [
       'Structured boxy profile that does not crease easily',
       'Thick 3.5cm ribbed neckline designed to stay flush against the neck',
       'Blind hem stitch on sleeves and bottom for a razor-clean look',
-      'Blind tonal embossed logo on lower left hip'
+      'Blind tonal embossed katakana seal on lower left hip'
     ],
     modelInfo: 'Model is 5\'11" (180cm), 72kg wearing Size Medium for a clean boxy fit.'
   },
   {
     id: 'lunar-tee-03',
-    name: 'Acid Supermoon Vintage Distressed Tee',
-    tagline: '290 GSM Mineral Washed • Sun-Faded Retro Patina',
+    name: '90s OVA Acid Wash Vintage Tee',
+    tagline: '290 GSM Mineral Washed • Retro Anime Sun-Faded Patina',
     price: 72,
     originalPrice: 90,
     category: 'vintage',
@@ -121,7 +121,7 @@ export const PRODUCTS = [
     reviewsCount: 67,
     isNew: false,
     isLimited: false,
-    badge: '🌀 ACID TRIP',
+    badge: '📼 RETRO OVA',
     stock: 9,
     images: [
       'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85',
@@ -129,11 +129,11 @@ export const PRODUCTS = [
       'https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&fit=crop&w=1200&q=85'
     ],
     colors: [
-      { name: 'Acid Mineral Charcoal', hex: '#262930', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Sun-Faded Vintage Slate', hex: '#4B5563', image: 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=1200&q=85' }
+      { name: 'Acid VHS Charcoal', hex: '#262930', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Faded Indigo Slate', hex: '#4B5563', image: 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'Each piece undergoes a rigorous 4-stage artisanal stone and mineral acid wash, resulting in a 1-of-1 vintage faded patina with micro-distressed hems and a lived-in drape.',
+    description: 'Inspired by golden-era 90s OVA bootleg tees. Each piece undergoes a 4-stage artisanal stone and mineral acid wash, resulting in a 1-of-1 vintage anime patina.',
     specs: {
       fabric: '100% Washed Vintage Ring-Spun Cotton',
       weight: '290 GSM Mid-Heavy Washed Jersey',
@@ -145,7 +145,7 @@ export const PRODUCTS = [
     details: [
       '290 GSM soft-washed ring-spun cotton',
       'Unique wash pattern on every single tee (no two are identical)',
-      'Cracked-vintage screenprint texture for authentic 90s aesthetic',
+      'Cracked-vintage cel screenprint texture for authentic 90s anime look',
       'Subtly distressed collar and cuff ribbing',
       'Super-soft handfeel from multi-stage garment tumbling'
     ],
@@ -153,18 +153,18 @@ export const PRODUCTS = [
   },
   {
     id: 'lunar-tee-04',
-    name: 'Neo-Tokyo Kanji Backprint Oversized Tee',
-    tagline: '300 GSM Heavyweight • High-Density Cyber Screenprint',
+    name: 'Neo-Tokyo Mecha Unit-01 Backprint Tee',
+    tagline: '300 GSM Heavyweight • High-Density Mecha Blueprint Print',
     price: 69,
     originalPrice: 82,
     category: 'graphic',
-    fit: 'Oversized Boxy',
+    fit: 'Shonen Boxy',
     gsm: 300,
     rating: 4.9,
     reviewsCount: 95,
     isNew: true,
     isLimited: false,
-    badge: 'GRAPHIC DROP',
+    badge: '🤖 MECHA DROP',
     stock: 14,
     images: [
       'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85',
@@ -196,8 +196,8 @@ export const PRODUCTS = [
   },
   {
     id: 'lunar-tee-05',
-    name: 'Monolith 360 GSM Ultra-Heavy Blank Tee',
-    tagline: '360 GSM Pure Luxury Interlock • The Ultimate Heavyweight',
+    name: 'Titan Armor 360 GSM Heavy Blank Tee',
+    tagline: '360 GSM Pure Luxury Interlock • Armor-Grade Heavyweight',
     price: 78,
     originalPrice: null,
     category: 'minimal',
@@ -207,7 +207,7 @@ export const PRODUCTS = [
     reviewsCount: 142,
     isNew: false,
     isLimited: false,
-    badge: '360 GSM HEAVY',
+    badge: '360 GSM ARMOR',
     stock: 18,
     images: [
       'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85',
@@ -240,18 +240,18 @@ export const PRODUCTS = [
   },
   {
     id: 'lunar-tee-06',
-    name: 'Solar Eclipse Holographic Limited Tee',
-    tagline: '310 GSM Combed Cotton • Foil Transfer Print',
+    name: 'Sakura Eclipse Holographic Collector Tee',
+    tagline: '310 GSM Combed Cotton • Foil Transfer Anime Print',
     price: 88,
     originalPrice: 110,
     category: 'limited',
-    fit: 'Oversized Boxy',
+    fit: 'Shonen Boxy',
     gsm: 310,
     rating: 5.0,
     reviewsCount: 38,
     isNew: true,
     isLimited: true,
-    badge: 'LIMITED 150 PCS',
+    badge: '🌸 LIMITED 150 PCS',
     stock: 4,
     images: [
       'https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&fit=crop&w=1200&q=85',
@@ -282,7 +282,7 @@ export const PRODUCTS = [
   },
   {
     id: 'lunar-tee-07',
-    name: 'Raw-Hem Distressed Streetwear Tee',
+    name: 'Shibuya Ghost Raw-Hem Street Tee',
     tagline: '300 GSM Heavy Cotton • Raw Edge Sleeves & Hem',
     price: 66,
     originalPrice: 78,
@@ -326,18 +326,18 @@ export const PRODUCTS = [
   },
   {
     id: 'lunar-tee-08',
-    name: 'Celestial Orbit Backprint Heavy Tee',
-    tagline: '320 GSM French Terry Cotton • Cosmic Typography',
+    name: 'Celestial Kitsune Spirit Backprint Tee',
+    tagline: '320 GSM French Terry Cotton • Mythic Anime Typography',
     price: 70,
     originalPrice: 85,
     category: 'graphic',
-    fit: 'Oversized Boxy',
+    fit: 'Shonen Boxy',
     gsm: 320,
     rating: 4.9,
     reviewsCount: 79,
     isNew: false,
     isLimited: false,
-    badge: 'COMMUNITY FAVORITE',
+    badge: '🦊 FAN FAVORITE',
     stock: 11,
     images: [
       'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=1200&q=85',
@@ -369,8 +369,8 @@ export const PRODUCTS = [
   },
   {
     id: 'lunar-tee-09',
-    name: 'Faded Pastel Mineral Acid Tee',
-    tagline: '280 GSM Sun-Drenched Cotton • Soft Pastels',
+    name: 'Pastel Sakura Mineral Acid Tee',
+    tagline: '280 GSM Sun-Drenched Cotton • Soft Anime Pastels',
     price: 65,
     originalPrice: null,
     category: 'vintage',
@@ -380,7 +380,7 @@ export const PRODUCTS = [
     reviewsCount: 43,
     isNew: true,
     isLimited: false,
-    badge: 'SUMMER WASH',
+    badge: '🌸 SAKURA WASH',
     stock: 16,
     images: [
       'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85',
@@ -412,12 +412,12 @@ export const PRODUCTS = [
   },
   {
     id: 'lunar-tee-10',
-    name: 'Phantom Void Boxy Minimalist Tee',
+    name: 'Shinobi Void Boxy Minimalist Tee',
     tagline: '330 GSM Mercerized Combed Cotton • Drop Shoulder',
     price: 70,
     originalPrice: 85,
     category: 'oversized',
-    fit: 'Oversized Boxy',
+    fit: 'Shonen Boxy',
     gsm: 330,
     rating: 4.9,
     reviewsCount: 88,
@@ -480,43 +480,43 @@ export const TEE_BUNDLES = [
 export const REVIEWS = [
   {
     id: 1,
-    author: 'Marcus K.',
-    city: 'Los Angeles, USA',
-    item: 'Cyber Astral Oversized Graphic Tee',
+    author: 'Ren T.',
+    city: 'Tokyo, JP',
+    item: 'Astral Ronin Oversized Anime Tee',
     rating: 5,
     verified: true,
     date: '2 days ago',
-    comment: 'Best 320 GSM tee I have ever touched. The collar is nice and tight so it doesn’t sag or bacon-neck after washing, and the boxy drop-shoulder cut falls perfectly over denim or cargos.',
+    comment: 'Best 320 GSM anime tee I have ever owned. The cel-shaded backprint looks straight out of a studio OVA and the collar stays locked tight with zero sag.',
   },
   {
     id: 2,
     author: 'Elena R.',
-    city: 'Tokyo, JP',
-    item: 'Void Architecture Boxy Heavy Tee',
+    city: 'Osaka, JP',
+    item: 'Kuroi Kage Boxy Heavyweight Tee',
     rating: 5,
     verified: true,
     date: '5 days ago',
-    comment: 'The 340 GSM weight has this structured, sculptural drape that keeps its shape all day. Zero transparency in the white colorway. Pure luxury quality!',
+    comment: 'The 340 GSM weight has this structured, sculptural drape that keeps its shape all day at conventions. Zero transparency in the chalk colorway.',
   },
   {
     id: 3,
     author: 'Alexander V.',
     city: 'Berlin, DE',
-    item: 'Acid Supermoon Vintage Distressed Tee',
+    item: '90s OVA Acid Wash Vintage Tee',
     rating: 5,
     verified: true,
     date: '1 week ago',
-    comment: 'The mineral wash is incredible in person—looks like an authentic 90s band tour tee with modern luxury cotton softness. Ordered 2 more colors immediately.',
+    comment: 'The mineral wash looks like a genuine 1995 anime tour tee with luxury combed cotton softness. Ordered 2 more colorways immediately.',
   },
   {
     id: 4,
     author: 'Liam T.',
     city: 'London, UK',
-    item: 'Monolith 360 GSM Ultra-Heavy Blank Tee',
+    item: 'Titan Armor 360 GSM Heavy Blank Tee',
     rating: 5,
     verified: true,
     date: '2 weeks ago',
-    comment: 'Heavyweight t-shirt perfection. The 360 GSM double-knit feels substantial and premium. It’s thick without being stiff, and the collar stays flush against the neck.',
+    comment: 'Heavyweight perfection. The 360 GSM double-knit feels substantial like wearable anime armor—thick without being stiff.',
   },
 ];
 

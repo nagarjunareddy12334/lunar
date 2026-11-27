@@ -27,13 +27,13 @@ export default function WishlistDrawer({ onQuickView }) {
       />
 
       <div className="fixed inset-y-0 right-0 max-w-full flex pl-10">
-        <div className="w-screen max-w-md bg-[#090A0F] border-l border-slate-800 shadow-2xl flex flex-col justify-between">
+        <div className="w-screen max-w-md bg-[#070711] border-l border-[#ff2e93]/30 shadow-2xl flex flex-col justify-between">
           {/* Header */}
           <div className="p-6 border-b border-slate-800 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <Heart className="w-5 h-5 text-rose-400 fill-rose-400" />
+              <Heart className="w-5 h-5 text-[#ff2e93] fill-[#ff2e93]" />
               <h2 className="text-base font-bold uppercase tracking-wider text-white font-mono">
-                WISHLIST ({wishlistItems.length})
+                ANIME WISHLIST ({wishlistItems.length})
               </h2>
             </div>
             <button

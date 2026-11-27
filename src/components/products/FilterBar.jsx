@@ -28,16 +28,16 @@ export default function FilterBar({
             <button
               key={cat.id}
               onClick={() => onSelectCategory(cat.id)}
-              className={`px-4 py-2 rounded-full text-xs font-mono uppercase tracking-wider whitespace-nowrap transition-all cursor-pointer flex items-center gap-2 ${
+              className={`px-4 py-2 rounded-xl text-xs font-mono uppercase tracking-wider whitespace-nowrap transition-all cursor-pointer flex items-center gap-2 ${
                 isSelected
-                  ? 'bg-[#d4ff00] text-black font-extrabold shadow-[0_0_15px_rgba(212,255,0,0.35)] scale-105'
-                  : 'bg-[#10121A] text-slate-300 hover:text-white hover:bg-slate-800 border border-slate-800/80'
+                  ? 'bg-[#ff2e93] text-white font-extrabold shadow-[3px_3px_0px_#00e5ff] scale-105 border border-white/25'
+                  : 'bg-[#0d0d1d] text-slate-300 hover:text-white hover:bg-[#14142b] border border-slate-800/80 hover:border-[#00e5ff]/40'
               }`}
             >
               <span>{cat.name}</span>
               <span
                 className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${
-                  isSelected ? 'bg-black text-white' : 'bg-slate-800 text-slate-400'
+                  isSelected ? 'bg-black/60 text-[#00e5ff]' : 'bg-slate-800 text-slate-400'
                 }`}
               >
                 {cat.count}
@@ -48,7 +48,7 @@ export default function FilterBar({
       </div>
 
       {/* Secondary Filter & Sort Controls Bar */}
-      <div className="p-3 sm:p-4 rounded-2xl bg-[#10121A] border border-slate-800/80 flex flex-wrap items-center justify-between gap-3 text-xs font-mono overflow-hidden">
+      <div className="p-3 sm:p-4 rounded-2xl bg-[#0d0d1d] border border-[#ff2e93]/20 flex flex-wrap items-center justify-between gap-3 text-xs font-mono overflow-hidden">
         
         {/* Left: Size Selector Pills & GSM filter */}
         <div className="flex flex-wrap items-center gap-3">

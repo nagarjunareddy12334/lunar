@@ -1,9 +1,9 @@
 import React, { useEffect, useRef } from 'react';
 
 /**
- * Interactive Celestial Background Canvas
- * Renders drifting stardust particles and subtle constellation lines
- * that softly react to mouse movements without heavy CPU usage.
+ * Interactive Anime Sakura & Spirit Sparks Canvas
+ * Renders drifting cherry blossom (sakura) petals, anime spirit orbs,
+ * and subtle cyber-starlight sparks that gently react to mouse movements.
  */
 export default function CelestialCanvas() {
   const canvasRef = useRef(null);
@@ -19,9 +19,10 @@ export default function CelestialCanvas() {
     let width = (canvas.width = window.innerWidth);
     let height = (canvas.height = window.innerHeight);
 
-    // Particle pool
-    const particleCount = Math.min(Math.floor((width * height) / 18000), 75);
-    const particles = [];
+    const petalCount = Math.min(Math.floor((width * height) / 38000), 34);
+    const sparkCount = Math.min(Math.floor((width * height) / 28000), 45);
+    const petals = [];
+    const sparks = [];
 
     const mouse = {
       x: width / 2,
@@ -31,7 +32,82 @@ export default function CelestialCanvas() {
       active: false,
     };
 
-    class Particle {
+    class SakuraPetal {
+      constructor() {
+        this.reset(true);
+      }
+
+      reset(initial = false) {
+        this.x = Math.random() * width;
+        this.y = initial ? Math.random() * height : -20;
+        this.size = Math.random() * 6 + 4.5;
+        this.vx = Math.random() * 0.65 - 0.15;
+        this.vy = Math.random() * 0.75 + 0.35;
+        this.angle = Math.random() * Math.PI * 2;
+        this.spin = (Math.random() - 0.5) * 0.025;
+        this.swayAmp = Math.random() * 0.6 + 0.2;
+        this.swayFreq = Math.random() * 0.02 + 0.01;
+        this.swayOffset = Math.random() * Math.PI * 2;
+        this.alpha = Math.random() * 0.45 + 0.25;
+        this.isNeon = Math.random() < 0.35;
+      }
+
+      update(time) {
+        this.x += this.vx + Math.sin(time * this.swayFreq + this.swayOffset) * this.swayAmp;
+        this.y += this.vy;
+        this.angle += this.spin;
+
+        if (mouse.active) {
+          const dx = this.x - mouse.x;
+          const dy = this.y - mouse.y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 160 && dist > 1) {
+            const push = (1 - dist / 160) * 1.1;
+            this.x += (dx / dist) * push;
+            this.y += (dy / dist) * push;
+          }
+        }
+
+        if (this.y > height + 24 || this.x > width + 30 || this.x < -30) {
+          this.reset(false);
+        }
+      }
+
+      draw() {
+        ctx.save();
+        ctx.translate(this.x, this.y);
+        ctx.rotate(this.angle);
+
+        ctx.beginPath();
+        // Classic anime sakura petal silhouette with notched tip
+        ctx.moveTo(0, -this.size);
+        ctx.bezierCurveTo(
+          this.size * 0.9, -this.size * 0.4,
+          this.size * 0.85, this.size * 0.75,
+          0, this.size
+        );
+        ctx.bezierCurveTo(
+          -this.size * 0.85, this.size * 0.75,
+          -this.size * 0.9, -this.size * 0.4,
+          0, -this.size
+        );
+        ctx.closePath();
+
+        if (this.isNeon) {
+          ctx.fillStyle = `rgba(255, 46, 147, ${this.alpha})`;
+          ctx.shadowColor = 'rgba(255, 46, 147, 0.55)';
+          ctx.shadowBlur = 8;
+        } else {
+          ctx.fillStyle = `rgba(255, 173, 214, ${this.alpha})`;
+          ctx.shadowColor = 'rgba(255, 133, 192, 0.35)';
+          ctx.shadowBlur = 5;
+        }
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    class SpiritSpark {
       constructor() {
         this.reset();
       }
@@ -39,77 +115,64 @@ export default function CelestialCanvas() {
       reset() {
         this.x = Math.random() * width;
         this.y = Math.random() * height;
-        this.baseSize = Math.random() * 1.6 + 0.4;
-        this.size = this.baseSize;
+        this.size = Math.random() * 1.7 + 0.5;
         this.vx = (Math.random() - 0.5) * 0.25;
-        this.vy = (Math.random() - 0.5) * 0.25;
-        this.alpha = Math.random() * 0.6 + 0.15;
-        this.baseAlpha = this.alpha;
-        this.twinkleSpeed = Math.random() * 0.02 + 0.005;
+        this.vy = -Math.random() * 0.35 - 0.08;
+        this.baseAlpha = Math.random() * 0.55 + 0.15;
+        this.alpha = this.baseAlpha;
+        this.twinkleSpeed = Math.random() * 0.03 + 0.01;
         this.twinkleOffset = Math.random() * Math.PI * 2;
-        // Funky chromatic stardust palette
-        this.colorType = Math.random();
+        this.palette = Math.random();
       }
 
       update(time) {
         this.x += this.vx;
         this.y += this.vy;
 
-        // Wrap around bounds
         if (this.x < 0) this.x = width;
         if (this.x > width) this.x = 0;
         if (this.y < 0) this.y = height;
         if (this.y > height) this.y = 0;
 
-        // Twinkle
         this.alpha = this.baseAlpha + Math.sin(time * this.twinkleSpeed + this.twinkleOffset) * 0.25;
         if (this.alpha < 0.05) this.alpha = 0.05;
-
-        // Subtle reaction to mouse
-        if (mouse.active) {
-          const dx = mouse.x - this.x;
-          const dy = mouse.y - this.y;
-          const dist = Math.sqrt(dx * dx + dy * dy);
-          const maxDist = 180;
-
-          if (dist < maxDist) {
-            const force = (1 - dist / maxDist) * 0.8;
-            this.x -= (dx / dist) * force;
-            this.y -= (dy / dist) * force;
-            this.alpha = Math.min(1, this.alpha + force * 0.5);
-          }
-        }
       }
 
       draw() {
+        ctx.save();
         ctx.beginPath();
-        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        if (this.colorType < 0.15) {
-          ctx.fillStyle = `rgba(212, 255, 0, ${this.alpha * 0.95})`;
-          ctx.shadowColor = 'rgba(212, 255, 0, 0.6)';
-          ctx.shadowBlur = 4;
-        } else if (this.colorType < 0.28) {
-          ctx.fillStyle = `rgba(255, 31, 143, ${this.alpha * 0.95})`;
-          ctx.shadowColor = 'rgba(255, 31, 143, 0.6)';
-          ctx.shadowBlur = 4;
-        } else if (this.colorType < 0.40) {
-          ctx.fillStyle = `rgba(0, 240, 255, ${this.alpha * 0.9})`;
-          ctx.shadowColor = 'rgba(0, 240, 255, 0.5)';
-          ctx.shadowBlur = 4;
+        if (this.palette < 0.35) {
+          // Cyber cyan 4-point anime star spark
+          const s = this.size * 2.2;
+          ctx.moveTo(this.x, this.y - s);
+          ctx.lineTo(this.x + s * 0.3, this.y - s * 0.3);
+          ctx.lineTo(this.x + s, this.y);
+          ctx.lineTo(this.x + s * 0.3, this.y + s * 0.3);
+          ctx.lineTo(this.x, this.y + s);
+          ctx.lineTo(this.x - s * 0.3, this.y + s * 0.3);
+          ctx.lineTo(this.x - s, this.y);
+          ctx.lineTo(this.x - s * 0.3, this.y - s * 0.3);
+          ctx.closePath();
+          ctx.fillStyle = `rgba(0, 229, 255, ${this.alpha})`;
+          ctx.shadowColor = 'rgba(0, 229, 255, 0.7)';
+          ctx.shadowBlur = 6;
+        } else if (this.palette < 0.6) {
+          ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 214, 0, ${this.alpha * 0.85})`;
+          ctx.shadowColor = 'rgba(255, 214, 0, 0.5)';
+          ctx.shadowBlur = 5;
         } else {
-          ctx.fillStyle = `rgba(226, 232, 240, ${this.alpha * 0.75})`;
-          ctx.shadowColor = 'rgba(255, 255, 255, 0.3)';
+          ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(199, 210, 254, ${this.alpha * 0.7})`;
           ctx.shadowBlur = 2;
         }
         ctx.fill();
-        ctx.shadowBlur = 0;
+        ctx.restore();
       }
     }
 
-    // Initialize particles
-    for (let i = 0; i < particleCount; i++) {
-      particles.push(new Particle());
-    }
+    for (let i = 0; i < petalCount; i++) petals.push(new SakuraPetal());
+    for (let i = 0; i < sparkCount; i++) sparks.push(new SpiritSpark());
 
     const handleResize = () => {
       width = canvas.width = window.innerWidth;
@@ -134,36 +197,19 @@ export default function CelestialCanvas() {
 
     const render = () => {
       time += 1;
-
-      // Mouse smooth interpolation
-      mouse.x += (mouse.targetX - mouse.x) * 0.1;
-      mouse.y += (mouse.targetY - mouse.y) * 0.1;
+      mouse.x += (mouse.targetX - mouse.x) * 0.12;
+      mouse.y += (mouse.targetY - mouse.y) * 0.12;
 
       ctx.clearRect(0, 0, width, height);
 
-      // Draw faint constellation links between nearby particles
-      for (let i = 0; i < particles.length; i++) {
-        for (let j = i + 1; j < particles.length; j++) {
-          const dx = particles[i].x - particles[j].x;
-          const dy = particles[i].y - particles[j].y;
-          const dist = Math.sqrt(dx * dx + dy * dy);
-
-          if (dist < 85) {
-            const lineAlpha = (1 - dist / 85) * 0.08;
-            ctx.beginPath();
-            ctx.moveTo(particles[i].x, particles[i].y);
-            ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `rgba(203, 213, 225, ${lineAlpha})`;
-            ctx.lineWidth = 0.5;
-            ctx.stroke();
-          }
-        }
+      for (let i = 0; i < sparks.length; i++) {
+        sparks[i].update(time);
+        sparks[i].draw();
       }
 
-      // Update & render individual particles
-      for (let i = 0; i < particles.length; i++) {
-        particles[i].update(time);
-        particles[i].draw();
+      for (let i = 0; i < petals.length; i++) {
+        petals[i].update(time);
+        petals[i].draw();
       }
 
       animationFrameId = requestAnimationFrame(render);
@@ -182,7 +228,7 @@ export default function CelestialCanvas() {
   return (
     <canvas
       ref={canvasRef}
-      className="fixed inset-0 pointer-events-none z-0 opacity-70"
+      className="fixed inset-0 pointer-events-none z-0 opacity-80"
       style={{ willChange: 'transform' }}
     />
   );

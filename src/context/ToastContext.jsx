@@ -29,10 +29,10 @@ export function ToastProvider({ children }) {
             key={toast.id}
             className={`pointer-events-auto flex items-center justify-between gap-3 p-4 rounded-xl shadow-2xl backdrop-blur-xl border transition-all duration-300 transform translate-y-0 ${
               toast.type === 'success'
-                ? 'bg-[#10121A]/95 border-emerald-500/30 text-slate-100'
+                ? 'bg-[#0d0d1d]/95 border-[#00e5ff]/50 text-slate-100 shadow-[4px_4px_0px_rgba(0,229,255,0.25)]'
                 : toast.type === 'error'
-                ? 'bg-[#10121A]/95 border-rose-500/30 text-slate-100'
-                : 'bg-[#10121A]/95 border-slate-700/60 text-slate-100'
+                ? 'bg-[#0d0d1d]/95 border-[#ff2e93]/50 text-slate-100 shadow-[4px_4px_0px_rgba(255,46,147,0.25)]'
+                : 'bg-[#0d0d1d]/95 border-[#a855f7]/40 text-slate-100'
             }`}
           >
             <div className="flex items-center gap-3">

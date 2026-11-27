@@ -4,7 +4,7 @@ import { useProducts } from '../../context/ProductContext';
 import { formatPrice } from '../../utils/formatters';
 import { useScrollLock } from '../../hooks/useScrollLock';
 
-const TRENDING_TAGS = ['Oversized', 'Graphic Tees', '360 GSM', 'Acid Wash', 'Boxy Fit', 'Vintage Washed'];
+const TRENDING_TAGS = ['Shonen Boxy', 'Mecha', 'Sakura', '360 GSM', 'Retro OVA', 'Kitsune'];
 
 export default function SearchModal({ isOpen, onClose, onSelectProduct }) {
   const { products } = useProducts();

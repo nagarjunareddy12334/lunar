@@ -100,15 +100,15 @@ export default function ProductCatalog({
     <section id="catalog" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
       {/* Header Title */}
       <div className="text-center max-w-3xl mx-auto mb-12">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#d4ff00]/10 border border-[#d4ff00]/30 text-[#d4ff00] text-xs font-mono tracking-widest uppercase mb-3">
-          <Sparkles className="w-3.5 h-3.5 text-[#d4ff00]" />
-          <span>SUKIA 2026 PSYCHEDELIC HEAVYWEIGHT DROP</span>
+        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#00e5ff]/10 border border-[#00e5ff]/35 text-[#00e5ff] text-xs font-mono tracking-widest uppercase mb-3">
+          <Sparkles className="w-3.5 h-3.5 text-[#ff2e93]" />
+          <span>SUKIA 2026 ANIME ARCHIVE // アニメコレクション</span>
         </div>
         <h2 className="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white font-display mb-4">
-          THE SUKIA <span className="shimmer-funky">STREETWEAR CATALOG</span>
+          THE SUKIA <span className="shimmer-anime">ANIME CATALOG</span>
         </h2>
         <p className="text-slate-400 text-sm sm:text-base font-light">
-          Sculpted boxy & oversized silhouettes crafted from 280 to 360 GSM combed cotton. Click on any tee to view full technical specifications, sizing breakdown, and angle galleries.
+          Sculpted shonen boxy &amp; oversized silhouettes crafted from 280 to 360 GSM combed cotton. Select any piece to inspect full technical specs, sizing, and multi-angle views.
         </p>
       </div>
 
