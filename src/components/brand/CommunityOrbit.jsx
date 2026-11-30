@@ -44,7 +44,7 @@ export default function CommunityOrbit() {
         <div className="text-center max-w-3xl mx-auto mb-14">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#c8a97e] text-[11px] font-mono tracking-widest uppercase mb-3">
             <Camera className="w-3.5 h-3.5 text-[#c8a97e]" />
-            <span>09 // EDITORIAL LOOKBOOK • #SUKIAATELIER</span>
+            <span>08 // EDITORIAL LOOKBOOK • #SUKIAATELIER</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#f3efe6] font-display mb-4">
             WORN BY{' '}

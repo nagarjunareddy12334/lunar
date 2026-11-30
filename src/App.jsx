@@ -18,7 +18,6 @@ import ProductDetailPage from './components/products/ProductDetailPage';
 import FabricGuideSection from './components/brand/FabricGuideSection';
 import LookbookBuilder from './components/lookbook/LookbookBuilder';
 import DropCountdown from './components/hero/DropCountdown';
-import BrandStory from './components/brand/BrandStory';
 import CommunityOrbit from './components/brand/CommunityOrbit';
 import Footer from './components/layout/Footer';
 
@@ -135,10 +134,7 @@ function Storefront() {
           {/* Reverse Runway Ticker */}
           <MarqueeTicker reverse speed={40} />
 
-          {/* 08 // Atelier Craftsmanship & Click-to-Reveal Editorial */}
-          <BrandStory />
-
-          {/* 09 // Community Lookbook & Client Feedback */}
+          {/* 08 // Community Lookbook & Client Feedback */}
           <CommunityOrbit />
         </main>
       )}
