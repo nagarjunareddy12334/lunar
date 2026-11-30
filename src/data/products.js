@@ -1,10 +1,10 @@
 export const CATEGORIES = [
-  { id: 'all', name: 'All Pirate Tees', count: 10, desc: 'Complete SUKIA One Piece Grand Line Collection' },
-  { id: 'oversized', name: 'Yonko Boxy', count: 4, desc: 'Heavyweight Drop-Shoulder Silhouettes' },
-  { id: 'graphic', name: 'Bounty & Haki', count: 3, desc: 'Gear 5, Jolly Roger & Emperor Screenprinted Artwork' },
-  { id: 'vintage', name: 'East Blue Vintage', count: 2, desc: '1999 East Blue Sun-Faded Mineral Washes' },
-  { id: 'minimal', name: 'Armament 360 GSM', count: 3, desc: '360 GSM Haki-Grade Blank Essentials' },
-  { id: 'limited', name: 'Emperor Drops', count: 2, desc: 'Numbered 1-of-150 Collector Bounty Pieces' },
+  { id: 'all', name: 'All Pieces', count: 10, desc: 'Complete SUKIA Contemporary Collection' },
+  { id: 'oversized', name: 'Oversized & Boxy', count: 4, desc: 'Heavyweight Drop-Shoulder Silhouettes' },
+  { id: 'graphic', name: 'Atelier Graphics', count: 3, desc: 'High-Density Screenprinted Artwork' },
+  { id: 'vintage', name: 'Mineral Wash', count: 2, desc: 'Sun-Faded Stone & Enzyme Washes' },
+  { id: 'minimal', name: '360 GSM Blanks', count: 3, desc: 'Heavyweight Essential Tees' },
+  { id: 'limited', name: 'Limited Capsules', count: 2, desc: 'Numbered 1-of-150 Batch Releases' },
 ];
 
 export const GSM_WEIGHTS = [
@@ -19,55 +19,52 @@ export const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
 export const PRODUCTS = [
   {
     id: 'lunar-tee-01',
-    name: 'Gear 5 Sun God Oversized Graphic Tee',
-    tagline: '320 GSM Heavyweight Combed Cotton • Straw Hat Drop-Shoulder',
+    name: 'Atelier Archive Graphic Boxy Tee',
+    tagline: '320 GSM Heavyweight Combed Cotton • Drop-Shoulder',
     price: 68,
     originalPrice: 85,
     category: 'graphic',
-    fit: 'Yonko Boxy',
+    fit: 'Oversized Boxy',
     gsm: 320,
     rating: 4.9,
     reviewsCount: 84,
     isNew: true,
     isLimited: false,
-    badge: '☀️ GEAR 5 DROP',
+    badge: 'NEW SEASON',
     stock: 12,
     images: [
-      // Front View
       'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85',
-      // Back / Lifestyle View
       'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85',
-      // Detail View
       'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=1200&q=85'
     ],
     colors: [
-      { name: 'Blackbeard Noir', hex: '#0B0C10', image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Straw Hat Slate', hex: '#475569', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Gear 5 Cloud White', hex: '#F1F5F9', image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Obsidian Black', hex: '#0B0C10', image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Washed Slate', hex: '#475569', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Raw Ecru', hex: '#F1F5F9', image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=1200&q=85' },
     ],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
-    description: 'Constructed from custom 320 GSM high-density combed cotton with an ultra-soft peached handfeel. Features Sun God Nika Gear 5 liberation artwork and Grand Line coordinates across chest and full back.',
+    description: 'Constructed from custom 320 GSM high-density combed cotton with an ultra-soft peached handfeel. Features tonal architectural typography across the chest and back cured with anti-cracking plastisol ink.',
     specs: {
       fabric: '100% Organic Combed Long-Staple Cotton',
       weight: '320 GSM Heavyweight Jersey',
       collar: '3.2cm High-Rib Seamless Neck (Zero Sag Guarantee)',
       finish: 'Pre-shrunk enzyme wash with silicone finish',
-      fitType: 'Exaggerated Drop-Shoulder Yonko Silhouette',
+      fitType: 'Exaggerated Drop-Shoulder Oversized Silhouette',
       origin: 'Milled & Crafted in Portugal'
     },
     details: [
       '320 GSM single-jersey combed Portuguese cotton',
-      'High-density cel-shaded plastisol screenprint on chest and back',
+      'High-density plastisol screenprint on chest and back',
       '3.2cm tight crew collar with reinforced double-needle binding',
       'Pre-shrunk fabric ensuring zero wash shrinkage',
-      'Signature embroidered Straw Hat Jolly Roger mark on left sleeve'
+      'Subtle tonal embroidered SUKIA emblem on left sleeve'
     ],
-    modelInfo: 'Model is 6\'1" (185cm), 76kg wearing Size Large for an oversized Yonko drape.'
+    modelInfo: 'Model is 6\'1" (185cm), 76kg wearing Size Large for a relaxed boxy drape.'
   },
   {
     id: 'lunar-tee-02',
-    name: 'Roronoa Enma Boxy Heavyweight Tee',
-    tagline: '340 GSM Ultra-Heavy Loopback Cotton • Wano Essential',
+    name: 'Architectural Boxy Heavyweight Tee',
+    tagline: '340 GSM Ultra-Heavy Loopback Cotton • Minimalist',
     price: 74,
     originalPrice: null,
     category: 'minimal',
@@ -77,7 +74,7 @@ export const PRODUCTS = [
     reviewsCount: 112,
     isNew: true,
     isLimited: false,
-    badge: '⚔️ BESTSELLER',
+    badge: 'BESTSELLER',
     stock: 22,
     images: [
       'https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=85',
@@ -85,33 +82,33 @@ export const PRODUCTS = [
       'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85'
     ],
     colors: [
-      { name: 'Enma Obsidian', hex: '#0D0E12', image: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Wado Ichimonji Chalk', hex: '#F8FAFC', image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Santoryu Moss Slate', hex: '#334155', image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85' }
+      { name: 'Pitch Obsidian', hex: '#0D0E12', image: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Alabaster Chalk', hex: '#F8FAFC', image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Basalt Slate', hex: '#334155', image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
-    description: 'The definitive Wano swordsman architectural blank tee. Ultra-dense 340 GSM cotton creates a razor-sharp structured silhouette built for Three-Sword Style movement.',
+    description: 'The definitive architectural blank tee. Ultra-dense 340 GSM cotton creates a crisp structured silhouette that holds its boxy form throughout the day without clinging to the body.',
     specs: {
       fabric: '100% Heavy Combed Ring-Spun Cotton',
       weight: '340 GSM Ultra-Heavy Jersey',
       collar: '3.5cm Heavyweight 1x1 Rib Collar',
       finish: 'Carbon-brushed velvet handfeel',
-      fitType: 'Boxy streetwear cut with wide chest and cropped body',
+      fitType: 'Boxy cut with wide chest and slightly cropped length',
       origin: 'Milled in Kyoto, Japan'
     },
     details: [
       '340 GSM luxury Japanese combed cotton',
-      'Structured boxy profile that does not crease easily',
+      'Structured boxy profile that resists creasing',
       'Thick 3.5cm ribbed neckline designed to stay flush against the neck',
-      'Blind hem stitch on sleeves and bottom for a razor-clean look',
-      'Blind tonal embossed 3-sword emblem on lower left hip'
+      'Blind hem stitch on sleeves and bottom for a razor-clean finish',
+      'Minimal tonal woven SUKIA label on lower left hip'
     ],
     modelInfo: 'Model is 5\'11" (180cm), 72kg wearing Size Medium for a clean boxy fit.'
   },
   {
     id: 'lunar-tee-03',
-    name: 'East Blue 1999 Acid Wash Vintage Tee',
-    tagline: '290 GSM Mineral Washed • Classic Pirate Sun-Faded Patina',
+    name: 'Mineral Stone Wash Vintage Tee',
+    tagline: '290 GSM Mineral Washed • Sun-Faded Patina',
     price: 72,
     originalPrice: 90,
     category: 'vintage',
@@ -121,7 +118,7 @@ export const PRODUCTS = [
     reviewsCount: 67,
     isNew: false,
     isLimited: false,
-    badge: '🏴‍☠️ EAST BLUE',
+    badge: 'MINERAL WASH',
     stock: 9,
     images: [
       'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85',
@@ -129,42 +126,42 @@ export const PRODUCTS = [
       'https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&fit=crop&w=1200&q=85'
     ],
     colors: [
-      { name: 'Acid Sea Charcoal', hex: '#262930', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Loguetown Slate', hex: '#4B5563', image: 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=1200&q=85' }
+      { name: 'Mineral Charcoal', hex: '#262930', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Sun-Faded Slate', hex: '#4B5563', image: 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'Tribute to the 1999 East Blue Saga. Each piece undergoes a 4-stage artisanal stone and mineral acid wash, resulting in a 1-of-1 sea-weathered vintage patina.',
+    description: 'Each piece undergoes a 4-stage artisanal stone and mineral pigment wash, resulting in a one-of-one sun-faded patina with micro-distressed hems and a broken-in drape.',
     specs: {
       fabric: '100% Washed Vintage Ring-Spun Cotton',
       weight: '290 GSM Mid-Heavy Washed Jersey',
-      collar: 'Slightly distressed vintage crewneck',
-      finish: 'Individual enzyme stone acid wash treatment',
+      collar: 'Lightly distressed vintage crewneck',
+      finish: 'Individual enzyme stone wash treatment',
       fitType: 'Relaxed vintage drape with dropped armholes',
       origin: 'Finished in Los Angeles, USA'
     },
     details: [
       '290 GSM soft-washed ring-spun cotton',
-      'Unique wash pattern on every single tee (no two are identical)',
-      'Cracked-vintage cel screenprint texture for authentic 1999 One Piece feel',
+      'Unique wash pattern on every single tee',
+      'Matte pigment print texture for authentic vintage character',
       'Subtly distressed collar and cuff ribbing',
-      'Super-soft handfeel from multi-stage garment tumbling'
+      'Soft handfeel from multi-stage garment tumbling'
     ],
     modelInfo: 'Model is 6\'2" (188cm) wearing Size Large.'
   },
   {
     id: 'lunar-tee-04',
-    name: 'Thousand Sunny Blueprint Backprint Tee',
-    tagline: '300 GSM Heavyweight • High-Density Shipwright Blueprint Print',
+    name: 'Studio Blueprint Backprint Tee',
+    tagline: '300 GSM Heavyweight • Tonal Back Screenprint',
     price: 69,
     originalPrice: 82,
     category: 'graphic',
-    fit: 'Yonko Boxy',
+    fit: 'Oversized Boxy',
     gsm: 300,
     rating: 4.9,
     reviewsCount: 95,
     isNew: true,
     isLimited: false,
-    badge: '⚓ SUNNY DROP',
+    badge: 'GRAPHIC EDITION',
     stock: 14,
     images: [
       'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85',
@@ -176,7 +173,7 @@ export const PRODUCTS = [
       { name: 'Stealth Black', hex: '#111217', image: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
-    description: 'Showcasing a cyberpunk Tokyo psychedelic observatory blueprint screenprinted across the full back in high-density reflective ink. Minimalist Japanese typography on front left chest.',
+    description: 'Features a minimalist architectural blueprint graphic screenprinted across the full back with crisp tonal chest typography.',
     specs: {
       fabric: '100% Combed Compact Cotton',
       weight: '300 GSM Heavyweight',
@@ -187,17 +184,17 @@ export const PRODUCTS = [
     },
     details: [
       '300 GSM ultra-clean combed cotton jersey',
-      'Multi-color silk screenprint with 3M reflective accents',
-      'Wide drop shoulders with elongated sleeves',
-      'Side split hem for effortless layering over hoodies or undershirts',
+      'Multi-layer silk screenprint with subtle reflective accents',
+      'Wide drop shoulders with elongated half-sleeves',
+      'Side split hem for effortless layering',
       'Reinforced shoulder-to-shoulder herringbone tape'
     ],
     modelInfo: 'Model is 5\'10" (178cm) wearing Size Medium.'
   },
   {
     id: 'lunar-tee-05',
-    name: 'Armament Haki 360 GSM Heavy Blank Tee',
-    tagline: '360 GSM Pure Luxury Interlock • Haki-Grade Heavyweight',
+    name: 'Monolith 360 GSM Ultra-Heavy Blank Tee',
+    tagline: '360 GSM Double-Knit Interlock • Signature Heavyweight',
     price: 78,
     originalPrice: null,
     category: 'minimal',
@@ -207,7 +204,7 @@ export const PRODUCTS = [
     reviewsCount: 142,
     isNew: false,
     isLimited: false,
-    badge: '360 GSM HAKI',
+    badge: '360 GSM HEAVY',
     stock: 18,
     images: [
       'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85',
@@ -220,10 +217,10 @@ export const PRODUCTS = [
       { name: 'Earthy Sand', hex: '#D4C5B9', image: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
-    description: 'Engineered for those who demand maximum density. At 360 GSM, this is our heaviest t-shirt ever created—offering a completely opaque, sculpted silhouette that feels like wearable armor.',
+    description: 'Engineered for maximum structure and density. At 360 GSM, our heaviest double-knit interlock tee delivers a completely opaque, tailored drape that holds its shape all day.',
     specs: {
       fabric: '100% Organic Double-Knit Cotton Interlock',
-      weight: '360 GSM Armor-Grade Heavyweight',
+      weight: '360 GSM Heavyweight Interlock',
       collar: '3.5cm Chunky Tubular Collar',
       finish: 'Peached organic biowash',
       fitType: 'Structured Boxy Cut',
@@ -234,24 +231,24 @@ export const PRODUCTS = [
       'Completely opaque fabric (zero transparency in white)',
       'Substantial drape that holds shape in all climates',
       'Pre-shrunk to less than 1% variance',
-      'Custom woven SUKIA funk hem label in gold thread'
+      'Woven SUKIA atelier hem label'
     ],
     modelInfo: 'Model is 6\'0" (183cm), 80kg wearing Size Large.'
   },
   {
     id: 'lunar-tee-06',
-    name: 'Wanted 3 Billion Foil Collector Tee',
-    tagline: '310 GSM Combed Cotton • Gold Foil Wanted Poster Print',
+    name: 'Atelier Numbered Foil Edition Tee',
+    tagline: '310 GSM Mercerized Cotton • Numbered Collector Run',
     price: 88,
     originalPrice: 110,
     category: 'limited',
-    fit: 'Yonko Boxy',
+    fit: 'Oversized Boxy',
     gsm: 310,
     rating: 5.0,
     reviewsCount: 38,
     isNew: true,
     isLimited: true,
-    badge: '💰 LIMITED 150 PCS',
+    badge: 'LIMITED 150 PCS',
     stock: 4,
     images: [
       'https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&fit=crop&w=1200&q=85',
@@ -259,30 +256,30 @@ export const PRODUCTS = [
       'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85'
     ],
     colors: [
-      { name: 'Eclipse Chrome Black', hex: '#0B0C10', image: 'https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&fit=crop&w=1200&q=85' }
+      { name: 'Charcoal Obsidian', hex: '#0B0C10', image: 'https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'Limited edition serialized release (strictly 150 units worldwide). Features an iridescent holographic solar corona graphic that shifts colors between gold, cyan, and violet under direct lighting.',
+    description: 'Limited numbered release (strictly 150 units worldwide). Crafted from mercerized combed cotton with subtle metallic foil chest & back detailing and an individually numbered hem tag.',
     specs: {
       fabric: '100% Mercerized Combed Long-Staple Cotton',
       weight: '310 GSM Luxury Mercerized Jersey',
       collar: '3.2cm Seamless Ribbed Collar',
-      finish: 'Lustrous mercerization with liquid-soft drape',
+      finish: 'Lustrous mercerization with fluid drape',
       fitType: 'Oversized Runway Fit',
       origin: 'Numbered Atelier Production'
     },
     details: [
-      '310 GSM mercerized cotton with cool-touch silk-like softness',
-      'Individually laser-engraved serialized titanium badge on hem (e.g. 042/150)',
-      'Prismatic holographic transfer artwork on chest and spinal axis',
-      'Includes custom metallic matte collector box and authenticity card',
-      'One-time drop — strictly will never be restocked'
+      '310 GSM mercerized cotton with cool-touch softness',
+      'Individually numbered metal badge on hem (e.g. 042/150)',
+      'Refined metallic foil transfer artwork',
+      'Includes custom matte collector box',
+      'One-time release — will not be restocked'
     ],
     modelInfo: 'Model is 6\'1" (186cm) wearing Size Large.'
   },
   {
     id: 'lunar-tee-07',
-    name: 'Wano Kuni Raw-Hem Streetwear Tee',
+    name: 'Raw-Hem Studio Streetwear Tee',
     tagline: '300 GSM Heavy Cotton • Raw Edge Sleeves & Hem',
     price: 66,
     originalPrice: 78,
@@ -306,7 +303,7 @@ export const PRODUCTS = [
       { name: 'Charcoal Black', hex: '#1E2026', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
-    description: 'Designed for a deconstructed brutalist aesthetic. Features unhemmed raw edges on the sleeves and bottom hem that naturally curl into a subtle micro-roll after the first wash.',
+    description: 'Designed with a clean deconstructed aesthetic. Features unhemmed raw edges on the sleeves and waist that naturally curl into a subtle micro-roll after washing.',
     specs: {
       fabric: '100% Combed Heavy Cotton',
       weight: '300 GSM Heavyweight Jersey',
@@ -317,27 +314,27 @@ export const PRODUCTS = [
     },
     details: [
       '300 GSM combed cotton with raw-cut sleeve and waist hems',
-      'Reinforced side stay stitches prevent excessive fraying past 3mm',
+      'Reinforced side stay stitches prevent excessive fraying',
       'Slightly widened neckline for effortless drape',
-      'Garment enzyme washed to prevent any post-purchase shrinkage',
-      'Micro-tonal SUKIA branding across center chest'
+      'Garment enzyme washed to prevent post-purchase shrinkage',
+      'Subtle tonal SUKIA embroidery across center chest'
     ],
     modelInfo: 'Model is 5\'11" (180cm) wearing Size Medium.'
   },
   {
     id: 'lunar-tee-08',
-    name: 'Red-Haired Emperor Backprint Heavy Tee',
-    tagline: '320 GSM French Terry Cotton • Conqueror Haki Typography',
+    name: 'Tactile Puff-Print Atelier Tee',
+    tagline: '320 GSM French Terry Cotton • Embossed Typography',
     price: 70,
     originalPrice: 85,
     category: 'graphic',
-    fit: 'Yonko Boxy',
+    fit: 'Oversized Boxy',
     gsm: 320,
     rating: 4.9,
     reviewsCount: 79,
     isNew: false,
     isLimited: false,
-    badge: '🔥 YONKO FAVORITE',
+    badge: 'CLIENT FAVORITE',
     stock: 11,
     images: [
       'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=1200&q=85',
@@ -345,11 +342,11 @@ export const PRODUCTS = [
       'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85'
     ],
     colors: [
-      { name: 'Cosmic Cobalt Blue', hex: '#1E3A8A', image: 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Deep Navy', hex: '#1E3A8A', image: 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&fit=crop&w=1200&q=85' },
       { name: 'Obsidian Black', hex: '#0B0C10', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'Embossed puff-print celestial charts across the back shoulder span with ultra-sharp coordinates and astrological typography. Clean minimalist chest typography.',
+    description: 'Embossed 3D puff-print typography across the back shoulder span paired with a clean minimalist chest mark and breathable micro-loop French terry interior.',
     specs: {
       fabric: '100% Lightweight Micro French Terry Cotton',
       weight: '320 GSM Looped Back Jersey',
@@ -361,7 +358,7 @@ export const PRODUCTS = [
     details: [
       '320 GSM micro loopback French terry jersey',
       'Tactile 3D puff-print lettering on reverse',
-      'Ultra-breathable textured interior loop fabric',
+      'Breathable textured interior loop fabric',
       'Heavy ribbed collar that retains tension wash after wash',
       'Dropped shoulder seam with reinforced topstitching'
     ],
@@ -369,8 +366,8 @@ export const PRODUCTS = [
   },
   {
     id: 'lunar-tee-09',
-    name: 'Chopper Sakura Drum Island Acid Tee',
-    tagline: '280 GSM Sun-Drenched Cotton • Drum Kingdom Pastels',
+    name: 'Botanical Pigment Pastel Tee',
+    tagline: '280 GSM Sun-Drenched Cotton • Muted Earth Pastels',
     price: 65,
     originalPrice: null,
     category: 'vintage',
@@ -380,7 +377,7 @@ export const PRODUCTS = [
     reviewsCount: 43,
     isNew: true,
     isLimited: false,
-    badge: '🌸 DRUM ISLAND',
+    badge: 'BOTANICAL DYE',
     stock: 16,
     images: [
       'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85',
@@ -388,11 +385,11 @@ export const PRODUCTS = [
       'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85'
     ],
     colors: [
-      { name: 'Mineral Lilac Mist', hex: '#9488A0', image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Faded Matcha Sage', hex: '#6A7D6D', image: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=85' }
+      { name: 'Dusty Lilac', hex: '#9488A0', image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=85' },
+      { name: 'Matcha Sage', hex: '#6A7D6D', image: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
-    description: 'An airy 280 GSM relaxed tee dyed with organic botanical pigments and finished with a mild acid wash, creating subtle dusty hues and supreme breathability.',
+    description: 'An airy 280 GSM relaxed tee dyed with organic botanical pigments and finished with a gentle enzyme wash for muted depth and everyday breathability.',
     specs: {
       fabric: '100% Organic Combed Ring-Spun Cotton',
       weight: '280 GSM Mid-Weight Washed Jersey',
@@ -404,20 +401,20 @@ export const PRODUCTS = [
     details: [
       '280 GSM feather-soft combed cotton',
       'Garment dyed using non-toxic earth pigments',
-      'Featherlight drape that is ideal for warm seasons or layering',
-      'Pre-washed to give an immediate broken-in softness',
-      'Subtle monochrome embroidered moon icon on chest'
+      'Breathable drape ideal for warm seasons or layering',
+      'Pre-washed for immediate broken-in softness',
+      'Subtle monochrome embroidered mark on chest'
     ],
     modelInfo: 'Model is 5\'9" (175cm) wearing Size Small.'
   },
   {
     id: 'lunar-tee-10',
-    name: 'Trafalgar Room Boxy Minimalist Tee',
+    name: 'Studio Boxy Essential Tee',
     tagline: '330 GSM Mercerized Combed Cotton • Drop Shoulder',
     price: 70,
     originalPrice: 85,
     category: 'oversized',
-    fit: 'Yonko Boxy',
+    fit: 'Oversized Boxy',
     gsm: 330,
     rating: 4.9,
     reviewsCount: 88,
@@ -432,23 +429,23 @@ export const PRODUCTS = [
     ],
     colors: [
       { name: 'Carbon Basalt', hex: '#1C1D24', image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=85' },
-      { name: 'Off-White Starlight', hex: '#F1F5F9', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' }
+      { name: 'Off-White Ecru', hex: '#F1F5F9', image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85' }
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
-    description: 'The archetype of streetwear silhouette. Designed with a wide chest circumference, wide half-length sleeves, and high-density 330 GSM weave that never clings.',
+    description: 'Our signature everyday silhouette featuring a widened chest, half-length dropped sleeves, and a dense 330 GSM weave that drapes cleanly without clinging.',
     specs: {
       fabric: '100% Combed Ring-Spun Cotton',
       weight: '330 GSM Heavyweight Jersey',
       collar: '3.2cm Heavy Rib Crew Collar',
       finish: 'Bio-polished silk finish',
-      fitType: 'Oversized Boxy Streetwear Cut',
+      fitType: 'Oversized Boxy Cut',
       origin: 'Crafted in Portugal'
     },
     details: [
       '330 GSM ultra-dense combed cotton',
-      'Oversized boxy streetwear drape with dropped shoulder seams',
-      'Thick neckline collar that never curls or stretches out',
-      'Pre-shrunk and color-locked for permanent vibrancy',
+      'Oversized boxy drape with dropped shoulder seams',
+      'Thick neckline collar that resists curling or stretching',
+      'Pre-shrunk and color-locked for lasting vibrancy',
       'Signature minimalist SUKIA studio label'
     ],
     modelInfo: 'Model is 6\'1" (185cm) wearing Size Large.'
@@ -458,12 +455,12 @@ export const PRODUCTS = [
 export const TEE_BUNDLES = [
   {
     id: 'bundle-1',
-    name: 'Dual Essential Duo (2-Tee Pack)',
-    desc: 'Pick any Graphic Tee + Minimal Heavyweight Blank and save 15%',
+    name: 'Dual Essential Duo (2-Tee Set)',
+    desc: 'Pair any Graphic Tee + Minimal Heavyweight Blank and save 15%',
     tee1Id: 'lunar-tee-01',
     tee2Id: 'lunar-tee-02',
     discountPercent: 15,
-    tag: 'Popular Bundle'
+    tag: 'Popular Set'
   },
   {
     id: 'bundle-2',
@@ -480,43 +477,43 @@ export const TEE_BUNDLES = [
 export const REVIEWS = [
   {
     id: 1,
-    author: 'Luffy D.',
-    city: 'Tokyo, JP',
-    item: 'Gear 5 Sun God Oversized Graphic Tee',
+    author: 'Marcus K.',
+    city: 'Los Angeles, USA',
+    item: 'Atelier Archive Graphic Boxy Tee',
     rating: 5,
     verified: true,
     date: '2 days ago',
-    comment: 'Best 320 GSM One Piece tee I have ever worn. The Gear 5 backprint looks straight out of Wano Act 3 and the collar stays locked tight with zero sag.',
+    comment: 'Best 320 GSM tee I have ever worn. The collar sits tight with zero sagging after washing, and the boxy drop-shoulder cut drapes effortlessly.',
   },
   {
     id: 2,
-    author: 'Nami S.',
-    city: 'Osaka, JP',
-    item: 'Roronoa Enma Boxy Heavyweight Tee',
+    author: 'Elena R.',
+    city: 'Tokyo, JP',
+    item: 'Architectural Boxy Heavyweight Tee',
     rating: 5,
     verified: true,
     date: '5 days ago',
-    comment: 'The 340 GSM weight has this structured, sculptural drape that holds its shape all day. Zero transparency in the chalk colorway—worth every berry!',
+    comment: 'The 340 GSM fabric has a clean, structured drape that keeps its shape all day. Zero transparency in the chalk colorway.',
   },
   {
     id: 3,
-    author: 'Law T.',
+    author: 'Alexander V.',
     city: 'Berlin, DE',
-    item: 'East Blue 1999 Acid Wash Vintage Tee',
+    item: 'Mineral Stone Wash Vintage Tee',
     rating: 5,
     verified: true,
     date: '1 week ago',
-    comment: 'The mineral wash looks like an authentic 1999 East Blue tour tee with luxury combed cotton softness. Ordered 2 more colorways immediately.',
+    comment: 'The mineral wash looks incredible in person—authentic sun-faded texture paired with luxury combed cotton softness.',
   },
   {
     id: 4,
-    author: 'Zoro R.',
+    author: 'Liam T.',
     city: 'London, UK',
-    item: 'Armament Haki 360 GSM Heavy Blank Tee',
+    item: 'Monolith 360 GSM Ultra-Heavy Blank Tee',
     rating: 5,
     verified: true,
     date: '2 weeks ago',
-    comment: 'Heavyweight perfection. The 360 GSM double-knit feels like wearable Armament Haki—thick without being stiff.',
+    comment: 'The 360 GSM double-knit feels substantial and tailored without being stiff, and the neckline stays flush against the neck.',
   },
 ];
 
@@ -524,21 +521,21 @@ export const BRAND_VALUES = [
   {
     icon: 'Layers',
     title: '280 – 360 GSM Heavyweight',
-    desc: 'Ultra-dense combed ring-spun cotton that holds a crisp structured streetwear drape.'
+    desc: 'Dense combed ring-spun cotton that holds a crisp, structured silhouette.'
   },
   {
-    icon: 'ShieldCheck',
+    icon: 'Shield',
     title: 'Zero-Sag Collar Guarantee',
-    desc: 'Reinforced 3.2cm high-rib tight necklines with double-needle stitch that never bacon-neck.'
+    desc: 'Reinforced 3.2cm high-rib tight necklines with double-needle stitch.'
   },
   {
     icon: 'Sparkles',
     title: 'Pre-Shrunk & Colorfast',
-    desc: 'Enzyme bio-washed to eliminate post-wash shrinkage and preserve rich saturated color.'
+    desc: 'Enzyme bio-washed to eliminate shrinkage and preserve rich pigment depth.'
   },
   {
     icon: 'Truck',
-    title: 'Fast Global Delivery',
-    desc: 'Free worldwide express shipping on all orders over $75 with easy 30-day exchanges.'
+    title: 'Complimentary Global Shipping',
+    desc: 'Free worldwide express shipping on all orders over $75 with 30-day exchanges.'
   }
 ];

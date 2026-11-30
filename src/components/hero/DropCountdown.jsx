@@ -1,16 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import { Clock, Send, CheckCircle2, Flame, Sparkles } from 'lucide-react';
+import { Clock, Send, CheckCircle2 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { useToast } from '../../context/ToastContext';
-import { useSoundFX } from '../../hooks/useSoundFX';
 
 export default function DropCountdown() {
   const { addToast } = useToast();
-  const { playSuccessChime, playClick } = useSoundFX();
   const [email, setEmail] = useState('');
   const [isSubscribed, setIsSubscribed] = useState(false);
 
-  // Countdown State
   const [timeLeft, setTimeLeft] = useState({
     days: 3,
     hours: 14,
@@ -44,47 +41,46 @@ export default function DropCountdown() {
     }
 
     setIsSubscribed(true);
-    playSuccessChime();
 
-    // Trigger celebratory One Piece treasure confetti
     confetti({
-      particleCount: 90,
-      spread: 70,
+      particleCount: 80,
+      spread: 65,
       origin: { y: 0.65 },
-      colors: ['#f5b700', '#e63946', '#38bdf8', '#ffffff'],
+      colors: ['#c8a97e', '#f3efe6', '#ffffff'],
     });
 
-    addToast('Straw Hat VIP Bounty Confirmed! Use code "ONEPIECE15" for 15% off.', 'success');
+    addToast('Private Archive Access Confirmed. Use code "SUKIA15" for 15% off.', 'success');
   };
 
   return (
-    <section id="drop-countdown" className="py-20 bg-[#070a14] border-b border-[#f5b700]/20 relative overflow-hidden">
+    <section id="drop-countdown" className="py-20 bg-[#0a0a0c] border-b border-white/10 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="p-8 sm:p-12 lg:p-14 rounded-3xl bg-[#0c1222] manga-panel relative overflow-hidden">
-          <div className="absolute inset-0 manga-halftone opacity-25 pointer-events-none" />
-          
+        <div className="p-8 sm:p-12 lg:p-14 rounded-3xl atelier-card-accent relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
             {/* Left Content */}
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#e63946]/15 border border-[#e63946]/45 text-[#ffd60a] text-xs font-mono tracking-widest uppercase mb-4">
-                <span className="w-2 h-2 rounded-full bg-[#e63946] animate-ping"></span>
-                <span>NEXT GRAND LINE BOUNTY DROP</span>
+              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#c8a97e]/10 border border-[#c8a97e]/35 text-[#c8a97e] text-[11px] font-mono tracking-widest uppercase mb-4">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#c8a97e] animate-ping"></span>
+                <span>07 // UPCOMING CAPSULE RELEASE</span>
               </div>
-              <h2 className="text-3xl sm:text-4xl font-extrabold uppercase tracking-tight text-white font-display mb-3">
-                ARC 02: <span className="shimmer-onepiece">GEAR 5 &amp; WANO KUNI</span>
+              <h2 className="text-3xl sm:text-4xl font-bold uppercase tracking-tight text-[#f3efe6] font-display mb-3">
+                CAPSULE 05:{' '}
+                <span className="font-editorial italic font-semibold normal-case text-4xl sm:text-5xl shimmer-atelier">
+                  Mineral &amp; Earth
+                </span>
               </h2>
-              <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl mb-6 font-light">
-                Strictly limited to 150 serialized 340 GSM Wanted Bounty graphic tees. Hand-finished with gold foil transfers and numbered Straw Hat collector tags. Claim 15-minute priority access before public release.
+              <p className="text-stone-300 text-sm sm:text-base leading-relaxed max-w-xl mb-6 font-light">
+                Strictly limited to 150 numbered 340 GSM garments finished with botanical pigment dyes and tonal embroidered atelier labels. Reserve priority access 15 minutes before public release.
               </p>
 
               {/* VIP Subscription Form */}
               {isSubscribed ? (
-                <div className="flex items-center gap-3 p-4 rounded-2xl bg-[#f5b700]/10 border border-[#f5b700]/45 text-[#ffd60a] animate-fadeIn">
-                  <CheckCircle2 className="w-5 h-5 shrink-0 text-[#f5b700]" />
-                  <div className="text-xs sm:text-sm font-medium text-slate-100">
-                    You joined the Grand Line Fleet. Your bounty unlock code is{' '}
-                    <span className="font-mono font-bold text-black bg-[#f5b700] px-2 py-0.5 rounded">
-                      ONEPIECE15
+                <div className="flex items-center gap-3 p-4 rounded-2xl bg-[#c8a97e]/10 border border-[#c8a97e]/35 text-[#f3efe6] animate-fadeIn">
+                  <CheckCircle2 className="w-5 h-5 shrink-0 text-[#c8a97e]" />
+                  <div className="text-xs sm:text-sm font-medium">
+                    Priority access confirmed. Your private code is{' '}
+                    <span className="font-mono font-bold text-black bg-[#c8a97e] px-2 py-0.5 rounded">
+                      SUKIA15
                     </span>
                     .
                   </div>
@@ -93,16 +89,16 @@ export default function DropCountdown() {
                 <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row gap-3 max-w-md">
                   <input
                     type="email"
-                    placeholder="Enter email for Gear 5 bounty alert..."
+                    placeholder="Enter email for private preview..."
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    className="flex-1 bg-[#070a14] border border-slate-700 focus:border-[#f5b700] text-white placeholder-slate-500 px-4 py-3.5 rounded-xl text-sm outline-none transition-all"
+                    className="flex-1 bg-[#0a0a0c] border border-white/15 focus:border-[#c8a97e] text-[#f3efe6] placeholder-stone-500 px-4 py-3.5 rounded-xl text-sm outline-none transition-all"
                   />
                   <button
                     type="submit"
-                    className="px-6 py-3.5 bg-[#f5b700] text-black hover:bg-[#ffd60a] font-bold text-xs uppercase tracking-widest rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer shrink-0 shadow-[3px_3px_0px_#e63946]"
+                    className="px-6 py-3.5 bg-[#f3efe6] text-[#0a0a0c] hover:bg-[#c8a97e] font-bold text-xs uppercase tracking-widest rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer shrink-0 shadow-lg"
                   >
-                    <span>Join Crew</span>
+                    <span>Notify Me</span>
                     <Send className="w-3.5 h-3.5" />
                   </button>
                 </form>
@@ -112,43 +108,43 @@ export default function DropCountdown() {
             {/* Right Countdown Boxes */}
             <div className="lg:col-span-5 flex flex-col items-center justify-center">
               <div className="grid grid-cols-4 gap-3 sm:gap-4 w-full">
-                <div className="bg-[#070a14] border border-[#e63946]/35 p-4 sm:p-5 rounded-2xl text-center shadow-[3px_3px_0px_rgba(230,57,70,0.35)]">
-                  <span className="block text-2xl sm:text-4xl font-extrabold font-display text-white">
+                <div className="bg-[#0a0a0c] border border-white/10 p-4 sm:p-5 rounded-2xl text-center">
+                  <span className="block text-2xl sm:text-4xl font-bold font-display text-[#f3efe6]">
                     {String(timeLeft.days).padStart(2, '0')}
                   </span>
-                  <span className="block text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider mt-1">
+                  <span className="block text-[10px] sm:text-xs font-mono text-stone-500 uppercase tracking-wider mt-1">
                     DAYS
                   </span>
                 </div>
-                <div className="bg-[#070a14] border border-[#e63946]/35 p-4 sm:p-5 rounded-2xl text-center shadow-[3px_3px_0px_rgba(230,57,70,0.35)]">
-                  <span className="block text-2xl sm:text-4xl font-extrabold font-display text-white">
+                <div className="bg-[#0a0a0c] border border-white/10 p-4 sm:p-5 rounded-2xl text-center">
+                  <span className="block text-2xl sm:text-4xl font-bold font-display text-[#f3efe6]">
                     {String(timeLeft.hours).padStart(2, '0')}
                   </span>
-                  <span className="block text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider mt-1">
+                  <span className="block text-[10px] sm:text-xs font-mono text-stone-500 uppercase tracking-wider mt-1">
                     HOURS
                   </span>
                 </div>
-                <div className="bg-[#070a14] border border-[#38bdf8]/40 p-4 sm:p-5 rounded-2xl text-center shadow-[3px_3px_0px_rgba(56,189,248,0.3)]">
-                  <span className="block text-2xl sm:text-4xl font-extrabold font-display text-white">
+                <div className="bg-[#0a0a0c] border border-white/10 p-4 sm:p-5 rounded-2xl text-center">
+                  <span className="block text-2xl sm:text-4xl font-bold font-display text-[#f3efe6]">
                     {String(timeLeft.minutes).padStart(2, '0')}
                   </span>
-                  <span className="block text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider mt-1">
+                  <span className="block text-[10px] sm:text-xs font-mono text-stone-500 uppercase tracking-wider mt-1">
                     MINS
                   </span>
                 </div>
-                <div className="bg-[#070a14] border border-[#f5b700]/60 p-4 sm:p-5 rounded-2xl text-center shadow-[3px_3px_0px_rgba(245,183,0,0.4)]">
-                  <span className="block text-2xl sm:text-4xl font-extrabold font-display text-[#f5b700]">
+                <div className="bg-[#0a0a0c] border border-[#c8a97e]/45 p-4 sm:p-5 rounded-2xl text-center">
+                  <span className="block text-2xl sm:text-4xl font-bold font-display text-[#c8a97e]">
                     {String(timeLeft.seconds).padStart(2, '0')}
                   </span>
-                  <span className="block text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider mt-1">
+                  <span className="block text-[10px] sm:text-xs font-mono text-stone-500 uppercase tracking-wider mt-1">
                     SECS
                   </span>
                 </div>
               </div>
 
-              <div className="mt-6 flex items-center gap-2 text-slate-400 text-xs font-mono">
-                <Clock className="w-3.5 h-3.5 text-[#f5b700]" />
-                <span>GRAND LINE LAUNCH: 00:00 JST</span>
+              <div className="mt-6 flex items-center gap-2 text-stone-400 text-xs font-mono">
+                <Clock className="w-3.5 h-3.5 text-[#c8a97e]" />
+                <span>GLOBAL RELEASE: 18:00 CET</span>
               </div>
             </div>
           </div>

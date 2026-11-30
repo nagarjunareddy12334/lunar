@@ -58,20 +58,23 @@ export default function LookbookBuilder() {
   };
 
   return (
-    <section id="bundle-builder" className="py-20 bg-[#08090D] border-b border-slate-800/80 relative overflow-hidden">
+    <section id="bundle-builder" className="py-24 bg-[#0a0a0c] border-b border-white/10 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#C5A880] text-xs font-mono tracking-widest uppercase mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#c8a97e] text-[11px] font-mono tracking-widest uppercase mb-3">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>CUSTOM 2-TEE ROTATION BUILDER</span>
+              <span>06 // CUSTOM 2-TEE ROTATION STUDIO</span>
             </div>
-            <h2 className="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white font-display">
-              BUILD YOUR <span className="shimmer-text">TEE ROTATION</span>
+            <h2 className="text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#f3efe6] font-display">
+              CURATE YOUR{' '}
+              <span className="font-editorial italic font-semibold normal-case text-4xl sm:text-5xl shimmer-atelier">
+                Two-Piece Set
+              </span>
             </h2>
-            <p className="text-slate-400 text-sm sm:text-base font-light mt-2 max-w-xl">
-              Pair any Statement Graphic Tee with an Architectural Blank and instantly save 15% with free global express shipping.
+            <p className="text-stone-400 text-sm sm:text-base font-light mt-2 max-w-xl">
+              Pair any Graphic or Mineral Washed piece with a 340–360 GSM Core Blank and save 15% automatically.
             </p>
           </div>
         </div>
@@ -79,14 +82,14 @@ export default function LookbookBuilder() {
         {/* Studio Workspace Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left: 2-Tee Visual Showcase (7 cols) */}
-          <div className="lg:col-span-7 bg-[#10121A] p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-2xl relative">
-            <div className="flex items-center justify-between pb-4 mb-6 border-b border-slate-800">
-              <div className="flex items-center gap-2 text-xs font-mono text-slate-300 uppercase">
-                <Layers className="w-4 h-4 text-[#C5A880]" />
-                <span>ACTIVE 2-TEE BUNDLE DUO</span>
+          <div className="lg:col-span-7 bg-[#111115] p-6 sm:p-8 rounded-3xl border border-white/10 shadow-2xl relative">
+            <div className="flex items-center justify-between pb-4 mb-6 border-b border-white/10">
+              <div className="flex items-center gap-2 text-xs font-mono text-stone-300 uppercase">
+                <Layers className="w-4 h-4 text-[#c8a97e]" />
+                <span>ACTIVE 2-PIECE SET</span>
               </div>
-              <span className="text-xs font-mono text-emerald-400 bg-emerald-950/60 px-2.5 py-1 rounded border border-emerald-500/30">
-                15% BUNDLE APPLIED
+              <span className="text-xs font-mono text-[#c8a97e] bg-[#c8a97e]/10 px-2.5 py-1 rounded-full border border-[#c8a97e]/30">
+                15% SET SAVINGS
               </span>
             </div>
 
@@ -213,25 +216,25 @@ export default function LookbookBuilder() {
             </div>
 
             {/* Pricing & Add to Bag */}
-            <div className="p-6 sm:p-8 rounded-3xl border border-[#C5A880]/30 shadow-2xl bg-gradient-to-b from-[#141622] to-[#0A0B10]">
-              <div className="space-y-2.5 pb-5 border-b border-slate-800">
-                <div className="flex items-center justify-between text-xs font-mono text-slate-400">
+            <div className="p-6 sm:p-8 rounded-3xl border border-[#c8a97e]/30 shadow-2xl bg-gradient-to-b from-[#16161b] to-[#0c0c0f]">
+              <div className="space-y-2.5 pb-5 border-b border-white/10">
+                <div className="flex items-center justify-between text-xs font-mono text-stone-400">
                   <span>Standard 2-Tee Total</span>
                   <span className="line-through">{formatPrice(rawTotal)}</span>
                 </div>
-                <div className="flex items-center justify-between text-xs font-mono text-emerald-400">
-                  <span>Duo Rotation Discount (15%)</span>
+                <div className="flex items-center justify-between text-xs font-mono text-[#c8a97e]">
+                  <span>Set Rotation Discount (15%)</span>
                   <span>-{formatPrice(savings)}</span>
                 </div>
                 <div className="flex items-baseline justify-between pt-2">
-                  <span className="text-sm font-bold uppercase tracking-wider text-white font-mono">
-                    Bundle Total
+                  <span className="text-sm font-bold uppercase tracking-wider text-[#f3efe6] font-mono">
+                    Set Total
                   </span>
                   <div className="text-right">
-                    <span className="text-2xl sm:text-3xl font-extrabold font-mono text-white">
+                    <span className="text-2xl sm:text-3xl font-bold font-mono text-[#f3efe6]">
                       {formatPrice(bundlePrice)}
                     </span>
-                    <span className="block text-[10px] font-mono text-[#C5A880]">
+                    <span className="block text-[10px] font-mono text-[#c8a97e]">
                       Includes Free Global Shipping
                     </span>
                   </div>
@@ -242,10 +245,10 @@ export default function LookbookBuilder() {
               <div className="mt-5">
                 <button
                   onClick={handleAddBundleToCart}
-                  className="w-full py-4 px-6 bg-white text-black hover:bg-slate-200 font-bold text-xs uppercase tracking-[0.2em] rounded-2xl transition-all shadow-xl flex items-center justify-center gap-3 cursor-pointer group"
+                  className="w-full py-4 px-6 bg-[#f3efe6] text-[#0a0a0c] hover:bg-[#c8a97e] font-bold text-xs uppercase tracking-[0.2em] rounded-2xl transition-all shadow-xl flex items-center justify-center gap-3 cursor-pointer group"
                 >
                   <ShoppingBag className="w-4 h-4 transition-transform group-hover:scale-110" />
-                  <span>Add Duo Pack to Bag</span>
+                  <span>Add 2-Tee Set to Bag</span>
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </button>
               </div>

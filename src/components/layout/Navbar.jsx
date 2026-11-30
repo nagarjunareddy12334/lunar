@@ -45,54 +45,53 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
 
   return (
     <header
-      className={`sticky top-0 z-40 transition-all duration-300 ${
-        isScrolled
-          ? 'bg-[#070a14]/95 backdrop-blur-xl shadow-2xl py-3 border-b border-[#f5b700]/30'
-          : 'bg-[#070a14]/90 backdrop-blur-md py-4 border-b border-[#e63946]/20'
-      }`}
+      className={`sticky top-0 z-40 transition-all duration-300 ${isScrolled
+        ? 'bg-[#0a0a0c]/95 backdrop-blur-xl shadow-2xl py-3 border-b border-white/10'
+        : 'bg-[#0a0a0c]/88 backdrop-blur-md py-4 border-b border-white/5'
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Left Links (Desktop) */}
-        <nav className="hidden lg:flex items-center gap-7 text-xs tracking-[0.18em] uppercase font-medium text-slate-300">
+        <nav className="hidden lg:flex items-center gap-7 text-xs tracking-[0.18em] uppercase font-medium text-stone-300">
           <button
             onClick={() => handleLinkClick('catalog', 'all')}
             onMouseEnter={playHover}
-            className="hover:text-[#f5b700] transition-colors cursor-pointer"
+            className="hover:text-[#f3efe6] transition-colors cursor-pointer"
           >
-            All Tees
+            Collection
           </button>
 
           <button
             onClick={() => handleLinkClick('catalog', 'oversized')}
             onMouseEnter={playHover}
-            className="hover:text-[#f5b700] transition-colors cursor-pointer"
+            className="hover:text-[#f3efe6] transition-colors cursor-pointer"
           >
-            Yonko Boxy
+            Boxy Fits
           </button>
 
           <button
             onClick={() => handleLinkClick('catalog', 'graphic')}
             onMouseEnter={playHover}
-            className="hover:text-[#ffd60a] transition-colors cursor-pointer flex items-center gap-1.5 text-[#f5b700] font-bold"
+            className="hover:text-[#e2caa6] transition-colors cursor-pointer flex items-center gap-1.5 text-[#c8a97e]"
           >
-            <Sparkles className="w-3.5 h-3.5 text-[#e63946]" />
-            Bounty Drops
+            <Sparkles className="w-3.5 h-3.5" />
+            Atelier Graphics
           </button>
 
           <button
-            onClick={() => handleLinkClick('catalog', 'minimal')}
+            onClick={() => handleLinkClick('fabric-guide')}
             onMouseEnter={playHover}
-            className="hover:text-[#38bdf8] transition-colors cursor-pointer"
+            className="hover:text-[#f3efe6] transition-colors cursor-pointer"
           >
-            360 GSM Haki
+            Textile Lab
           </button>
 
           <button
-            onClick={() => handleLinkClick('craftsmanship')}
+            onClick={() => handleLinkClick('bundle-builder')}
             onMouseEnter={playHover}
-            className="hover:text-[#f5b700] transition-colors cursor-pointer text-slate-400"
+            className="hover:text-[#c8a97e] transition-colors cursor-pointer text-stone-400"
           >
-            Grand Line Lore
+            2-Tee Studio
           </button>
         </nav>
 
@@ -105,42 +104,38 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
             onMouseEnter={playHover}
-            className="group flex items-center gap-2 text-left cursor-pointer transition-transform duration-300 hover:scale-105"
-            aria-label="SUKIA ONE PIECE"
+            className="group flex items-center gap-2.5 text-left cursor-pointer transition-transform duration-300 hover:scale-[1.02]"
+            aria-label="SUKIA"
           >
-            <div className="flex flex-col leading-none">
-              <span className="font-display text-2xl sm:text-3xl md:text-4xl font-black tracking-[0.22em] text-white uppercase transition-all duration-300 group-hover:text-[#f5b700] drop-shadow-[0_0_18px_rgba(245,183,0,0.45)] select-none">
+            <div className="flex flex-col items-center leading-none">
+              <span className="font-display text-2xl sm:text-3xl md:text-4xl font-bold tracking-[0.28em] text-[#f3efe6] uppercase transition-colors duration-300 group-hover:text-[#c8a97e] select-none">
                 SUKIA
               </span>
-              <span className="text-[9px] font-mono tracking-[0.28em] text-[#f5b700] hidden sm:block">
-                麦わら・新世界
+              <span className="text-[8px] font-mono tracking-[0.4em] text-stone-500 hidden sm:block mt-1">
+                ATELIER // EST. 2026
               </span>
             </div>
-            <span className="hidden sm:inline-block px-2 py-0.5 rounded-md bg-[#e63946] text-white text-[9px] font-black tracking-wider uppercase transform -rotate-6 group-hover:rotate-0 transition-transform shadow-[2px_2px_0px_#f5b700] border border-[#f5b700]/40">
-              ONE PIECE
-            </span>
           </button>
         </div>
 
 
         {/* Right Actions */}
         <div className="flex items-center gap-1.5 sm:gap-2.5">
-          {/* Pirate Synth FX Toggle */}
+          {/* Ambient Audio Toggle */}
           <button
             onClick={() => {
               toggleSound();
               playClick();
             }}
             onMouseEnter={playHover}
-            className={`p-2 sm:p-2.5 rounded-full transition-all cursor-pointer ${
-              !isMuted
-                ? 'text-[#f5b700] bg-[#f5b700]/10 border border-[#f5b700]/45 shadow-[0_0_12px_rgba(245,183,0,0.3)]'
-                : 'text-slate-400 hover:text-white hover:bg-white/5'
-            }`}
-            aria-label={!isMuted ? 'Mute One Piece synth FX' : 'Enable One Piece synth audio'}
-            title={!isMuted ? 'Grand Line Audio: ON (Click to mute)' : 'Grand Line Audio: OFF (Click to unmute)'}
+            className={`p-2 sm:p-2.5 rounded-full transition-all cursor-pointer ${!isMuted
+              ? 'text-[#c8a97e] bg-[#c8a97e]/10 border border-[#c8a97e]/35'
+              : 'text-stone-400 hover:text-[#f3efe6] hover:bg-white/5'
+              }`}
+            aria-label={!isMuted ? 'Mute ambient sound FX' : 'Enable atelier sound FX'}
+            title={!isMuted ? 'Sound FX: ON (Click to mute)' : 'Sound FX: OFF (Click to unmute)'}
           >
-            {!isMuted ? <Volume2 className="w-4 h-4 sm:w-4.5 sm:h-4.5 animate-pulse text-[#f5b700]" /> : <VolumeX className="w-4 h-4 sm:w-4.5 sm:h-4.5" />}
+            {!isMuted ? <Volume2 className="w-4 h-4 sm:w-4.5 sm:h-4.5 text-[#c8a97e]" /> : <VolumeX className="w-4 h-4 sm:w-4.5 sm:h-4.5" />}
           </button>
 
           {/* Search Button */}
@@ -180,18 +175,17 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
           <button
             onClick={handleOpenOrders}
             onMouseEnter={playHover}
-            className={`p-2 sm:px-3 sm:py-2 rounded-full transition-all relative flex items-center gap-1.5 cursor-pointer border ${
-              isAuthenticated && orders?.length > 0
-                ? 'border-[#f5b700]/45 bg-[#f5b700]/10 text-slate-200 hover:bg-[#f5b700]/20 hover:text-white'
-                : 'border-transparent text-slate-300 hover:text-white hover:bg-white/5 hover:border-white/10'
-            }`}
+            className={`p-2 sm:px-3 sm:py-2 rounded-full transition-all relative flex items-center gap-1.5 cursor-pointer border ${isAuthenticated && orders?.length > 0
+              ? 'border-[#c8a97e]/40 bg-[#c8a97e]/10 text-[#f3efe6] hover:bg-[#c8a97e]/20'
+              : 'border-transparent text-stone-300 hover:text-[#f3efe6] hover:bg-white/5 hover:border-white/10'
+              }`}
             aria-label="My Orders"
             title={isAuthenticated ? `My Orders (${orders?.length || 0})` : 'My Orders (Sign in to view)'}
           >
             <div className="relative flex items-center justify-center">
               <Package className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
               {isAuthenticated && orders?.length > 0 && (
-                <span className="absolute -top-2 -right-2.5 min-w-[15px] h-3.5 px-1 bg-[#f5b700] text-black font-extrabold text-[9px] rounded-full flex items-center justify-center shadow-md font-mono">
+                <span className="absolute -top-2 -right-2.5 min-w-[15px] h-3.5 px-1 bg-[#c8a97e] text-black font-extrabold text-[9px] rounded-full flex items-center justify-center shadow-md font-mono">
                   {orders.length}
                 </span>
               )}
@@ -298,55 +292,61 @@ export default function Navbar({ onOpenSearch, onNavigate, onSelectCategory, onG
             </button>
           </div>
 
-          <div className="flex flex-col gap-4 text-sm tracking-[0.2em] uppercase font-medium text-slate-300">
+          <div className="flex flex-col gap-4 text-sm tracking-[0.2em] uppercase font-medium text-stone-300">
             <button
               onClick={() => handleLinkClick('catalog', 'all')}
-              className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
+              className="text-left py-2 hover:text-white border-b border-white/10 cursor-pointer"
             >
-              All Pirate Tees
+              All Collection
             </button>
             <button
               onClick={() => handleLinkClick('catalog', 'oversized')}
-              className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
+              className="text-left py-2 hover:text-white border-b border-white/10 cursor-pointer"
             >
-              Yonko Boxy Fits
+              Boxy &amp; Drop-Shoulder
             </button>
             <button
               onClick={() => handleLinkClick('catalog', 'graphic')}
-              className="text-left py-2 hover:text-[#ffd60a] text-[#f5b700] flex items-center justify-between border-b border-slate-800/60 cursor-pointer"
+              className="text-left py-2 hover:text-[#e2caa6] text-[#c8a97e] flex items-center justify-between border-b border-white/10 cursor-pointer"
             >
-              <span>Bounty &amp; Haki Drops</span>
-              <Sparkles className="w-4 h-4 text-[#e63946]" />
+              <span>Atelier Graphics</span>
+              <Sparkles className="w-4 h-4" />
             </button>
             <button
               onClick={() => handleLinkClick('catalog', 'vintage')}
-              className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
+              className="text-left py-2 hover:text-white border-b border-white/10 cursor-pointer"
             >
-              East Blue Acid Washed
+              Mineral &amp; Stone Wash
             </button>
             <button
               onClick={() => handleLinkClick('catalog', 'minimal')}
-              className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
+              className="text-left py-2 hover:text-white border-b border-white/10 cursor-pointer"
             >
-              360 GSM Armament Armor
+              360 GSM Core Blanks
             </button>
             <button
-              onClick={() => handleLinkClick('craftsmanship')}
-              className="text-left py-2 hover:text-white border-b border-slate-800/60 cursor-pointer"
+              onClick={() => handleLinkClick('fabric-guide')}
+              className="text-left py-2 hover:text-white border-b border-white/10 cursor-pointer"
             >
-              Grand Line Lore &amp; Craft
+              GSM Textile Lab
+            </button>
+            <button
+              onClick={() => handleLinkClick('bundle-builder')}
+              className="text-left py-2 hover:text-white border-b border-white/10 cursor-pointer"
+            >
+              2-Tee Rotation Studio
             </button>
             <button
               onClick={() => handleLinkClick('community')}
               className="text-left py-2 hover:text-white cursor-pointer"
             >
-              Straw Hat Fleet Lookbook
+              Community Lookbook
             </button>
           </div>
 
-          <div className="mt-8 pt-6 border-t border-slate-800 flex flex-wrap justify-between items-center gap-2 text-xs text-slate-400 font-mono">
-            <span>SHIPPING: GRAND LINE OVER $75</span>
-            <span className="text-[#f5b700]">BOUNTY CODE: ONEPIECE15</span>
+          <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap justify-between items-center gap-2 text-xs text-stone-400 font-mono">
+            <span>FREE SHIPPING OVER $75</span>
+            <span className="text-[#c8a97e]">CODE: SUKIA15</span>
           </div>
         </div>
       )}

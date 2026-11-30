@@ -53,7 +53,7 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
       onClick={onClose}
     >
       <div
-        className="bg-[#0c1222] w-full max-w-5xl rounded-3xl manga-panel overflow-hidden relative my-auto"
+        className="bg-[#111115] w-full max-w-5xl rounded-3xl border border-white/15 shadow-2xl overflow-hidden relative my-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
@@ -62,7 +62,7 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
             playClick();
             onClose();
           }}
-          className="absolute top-4 right-4 z-20 p-2.5 rounded-full bg-[#070a14]/85 text-slate-300 hover:text-[#f5b700] border border-[#f5b700]/40 transition-colors cursor-pointer"
+          className="absolute top-4 right-4 z-20 p-2.5 rounded-full bg-[#0a0a0c]/85 text-stone-300 hover:text-white border border-white/15 transition-colors cursor-pointer"
           aria-label="Close product view"
         >
           <X className="w-5 h-5" />
@@ -70,9 +70,9 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-0">
           {/* Left Gallery (6 cols) */}
-          <div className="md:col-span-6 bg-[#070a14] p-6 flex flex-col justify-between border-b md:border-b-0 md:border-r border-slate-800">
+          <div className="md:col-span-6 bg-[#0a0a0c] p-6 flex flex-col justify-between border-b md:border-b-0 md:border-r border-white/10">
             {/* Main Active Image */}
-            <div className="relative aspect-[3/4] w-full rounded-2xl overflow-hidden bg-slate-950 mb-4 group">
+            <div className="relative aspect-[3/4] w-full rounded-2xl overflow-hidden bg-[#0a0a0c] mb-4 group">
               <img
                 src={currentImages[selectedImage] || product.images[0]}
                 alt={product.name}
@@ -80,12 +80,12 @@ export default function ProductQuickView({ product, isOpen, onClose, onOpenSizeG
               />
               <div className="absolute top-3 left-3 flex flex-col gap-1">
                 {product.badge && (
-                  <span className="px-3 py-1 bg-[#e63946] text-[10px] font-mono uppercase tracking-wider text-white font-bold border border-[#f5b700]/45 rounded-md shadow-md">
+                  <span className="px-3 py-1 bg-black/80 backdrop-blur-md text-[10px] font-mono uppercase tracking-wider text-[#f3efe6] border border-white/15 rounded-full">
                     {product.badge}
                   </span>
                 )}
                 {product.gsm && (
-                  <span className="px-2 py-0.5 bg-[#f5b700]/20 text-[#ffd60a] text-[9px] font-mono uppercase rounded-md border border-[#f5b700]/45">
+                  <span className="px-2 py-0.5 bg-[#c8a97e]/20 text-[#c8a97e] text-[9px] font-mono uppercase rounded-md border border-[#c8a97e]/35 w-fit">
                     {product.gsm} GSM
                   </span>
                 )}

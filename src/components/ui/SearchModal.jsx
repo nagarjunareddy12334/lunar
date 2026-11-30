@@ -4,7 +4,7 @@ import { useProducts } from '../../context/ProductContext';
 import { formatPrice } from '../../utils/formatters';
 import { useScrollLock } from '../../hooks/useScrollLock';
 
-const TRENDING_TAGS = ['Gear 5', 'Zoro', 'Wanted', '360 GSM', 'East Blue', 'Yonko'];
+const TRENDING_TAGS = ['Boxy Fit', '360 GSM', 'Mineral Wash', 'Graphic Tee', 'Raw Hem', 'Interlock'];
 
 export default function SearchModal({ isOpen, onClose, onSelectProduct }) {
   const { products } = useProducts();

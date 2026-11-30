@@ -30,13 +30,13 @@ export default function SizeGuideModal({ isOpen, onClose }) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md animate-fadeIn">
       <div
-        className="bg-[#0c1222] w-full max-w-2xl rounded-3xl p-6 sm:p-8 manga-panel relative max-h-[90vh] overflow-y-auto"
+        className="bg-[#111115] w-full max-w-2xl rounded-3xl p-6 sm:p-8 border border-white/15 shadow-2xl relative max-h-[90vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-center justify-between pb-4 border-b border-slate-800">
+        <div className="flex items-center justify-between pb-4 border-b border-white/10">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-[#f5b700]/15 border border-[#f5b700]/45 text-[#f5b700]">
+            <div className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-[#c8a97e]">
               <Ruler className="w-5 h-5" />
             </div>
             <div>

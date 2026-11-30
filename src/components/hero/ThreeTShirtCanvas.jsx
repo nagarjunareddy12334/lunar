@@ -146,29 +146,29 @@ export default function ThreeTShirtCanvas({
 
     mount.replaceChildren(renderer.domElement);
 
-    // 4. Grand Line One Piece Studio Lighting Rig
+    // 4. Museum Gallery Studio Lighting Rig
     // Ambient light
-    const ambientLight = new THREE.AmbientLight(0xfffbeb, 0.95);
+    const ambientLight = new THREE.AmbientLight(0xfdfaf3, 0.95);
     scene.add(ambientLight);
 
-    // Key Light (Treasure Gold)
-    const keyLight = new THREE.DirectionalLight(0xffe082, 2.8);
+    // Key Light (Warm Gallery Daylight)
+    const keyLight = new THREE.DirectionalLight(0xfff4e0, 2.7);
     keyLight.position.set(3, 4, 4);
     keyLight.castShadow = true;
     scene.add(keyLight);
 
-    // Fill Light (Grand Line Ocean Cyan)
-    const fillLight = new THREE.DirectionalLight(0x7dd3fc, 1.8);
+    // Fill Light (Soft Neutral Cool)
+    const fillLight = new THREE.DirectionalLight(0xe2e8f0, 1.5);
     fillLight.position.set(-3, 2.5, 3.5);
     scene.add(fillLight);
 
-    // Rim / Back Light (Conqueror's Haki Crimson)
-    const rimLight = new THREE.DirectionalLight(0xe63946, 3.1);
+    // Rim / Back Light (Champagne Bronze Silhouette)
+    const rimLight = new THREE.DirectionalLight(0xd9b98b, 2.8);
     rimLight.position.set(0, 3, -4);
     scene.add(rimLight);
 
     // Bottom Ambient Bounce Light
-    const bounceLight = new THREE.DirectionalLight(0x0f172a, 0.85);
+    const bounceLight = new THREE.DirectionalLight(0x18181d, 0.75);
     bounceLight.position.set(0, -3, 2);
     scene.add(bounceLight);
 

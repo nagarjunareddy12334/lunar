@@ -27,22 +27,23 @@ export function ToastProvider({ children }) {
         {toasts.map((toast) => (
           <div
             key={toast.id}
-            className={`pointer-events-auto flex items-center justify-between gap-3 p-4 rounded-xl shadow-2xl backdrop-blur-xl border transition-all duration-300 transform translate-y-0 ${toast.type === 'success'
-                ? 'bg-[#0c1222]/95 border-[#f5b700]/60 text-slate-100 shadow-[4px_4px_0px_rgba(245,183,0,0.3)]'
+            className={`pointer-events-auto flex items-center justify-between gap-3 p-4 rounded-xl shadow-2xl backdrop-blur-xl border transition-all duration-300 transform translate-y-0 ${
+              toast.type === 'success'
+                ? 'bg-[#111115]/95 border-[#c8a97e]/45 text-[#f3efe6]'
                 : toast.type === 'error'
-                  ? 'bg-[#0c1222]/95 border-[#e63946]/60 text-slate-100 shadow-[4px_4px_0px_rgba(230,57,70,0.3)]'
-                  : 'bg-[#0c1222]/95 border-[#38bdf8]/45 text-slate-100'
-              }`}
+                ? 'bg-[#111115]/95 border-rose-500/40 text-[#f3efe6]'
+                : 'bg-[#111115]/95 border-white/15 text-[#f3efe6]'
+            }`}
           >
             <div className="flex items-center gap-3">
-              {toast.type === 'success' && <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0" />}
+              {toast.type === 'success' && <CheckCircle2 className="w-5 h-5 text-[#c8a97e] shrink-0" />}
               {toast.type === 'error' && <AlertCircle className="w-5 h-5 text-rose-400 shrink-0" />}
-              {toast.type === 'info' && <Info className="w-5 h-5 text-slate-300 shrink-0" />}
+              {toast.type === 'info' && <Info className="w-5 h-5 text-stone-300 shrink-0" />}
               <span className="text-sm font-medium tracking-wide leading-tight">{toast.message}</span>
             </div>
             <button
               onClick={() => removeToast(toast.id)}
-              className="text-slate-400 hover:text-white transition-colors p-1"
+              className="text-stone-400 hover:text-white transition-colors p-1"
               aria-label="Dismiss toast"
             >
               <X className="w-4 h-4" />
@@ -60,5 +61,4 @@ export function useToast() {
     throw new Error('useToast must be used within a ToastProvider');
   }
   return context;
-}
 }

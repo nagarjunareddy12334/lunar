@@ -92,14 +92,14 @@ class SoundEngine {
     }
   }
 
-  // Anime JRPG Power-Up Chime (e.g. Add to Cart / Wishlist)
+  // Warm Atelier Harmonic Chime (e.g. Add to Cart / Wishlist)
   playSuccessChime() {
     if (this.isMuted) return;
     this.init();
     if (!this.ctx) return;
 
     try {
-      const notes = [523.25, 659.25, 783.99, 1046.5, 1318.51]; // Bright Anime Synth Arpeggio (C5-E5-G5-C6-E6)
+      const notes = [523.25, 659.25, 783.99, 1046.5, 1318.51]; // Warm Harmonic Arpeggio (C5-E5-G5-C6-E6)
       notes.forEach((freq, idx) => {
         const osc = this.ctx.createOscillator();
         const gain = this.ctx.createGain();

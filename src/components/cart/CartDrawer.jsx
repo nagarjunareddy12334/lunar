@@ -46,18 +46,18 @@ export default function CartDrawer({ onOpenCheckout }) {
       />
 
       <div className="fixed inset-y-0 right-0 max-w-full flex pl-10">
-        <div className="w-screen max-w-md bg-[#070a14] border-l border-[#f5b700]/35 shadow-2xl flex flex-col justify-between">
+        <div className="w-screen max-w-md bg-[#0a0a0c] border-l border-white/10 shadow-2xl flex flex-col justify-between">
           {/* Top Header */}
-          <div className="p-6 border-b border-slate-800 flex items-center justify-between">
+          <div className="p-6 border-b border-white/10 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <ShoppingBag className="w-5 h-5 text-[#f5b700]" />
-              <h2 className="text-base font-bold uppercase tracking-wider text-white font-mono">
-                TREASURE BAG ({totalItemCount})
+              <ShoppingBag className="w-5 h-5 text-[#c8a97e]" />
+              <h2 className="text-base font-bold uppercase tracking-wider text-[#f3efe6] font-mono">
+                SHOPPING BAG ({totalItemCount})
               </h2>
             </div>
             <button
               onClick={() => setIsCartOpen(false)}
-              className="p-2 text-slate-400 hover:text-white rounded-full transition-colors cursor-pointer"
+              className="p-2 text-stone-400 hover:text-white rounded-full transition-colors cursor-pointer"
               aria-label="Close bag"
             >
               <X className="w-5 h-5" />
@@ -65,19 +65,19 @@ export default function CartDrawer({ onOpenCheckout }) {
           </div>
 
           {/* Free Shipping Calculator Banner */}
-          <div className="bg-[#0c1222] px-6 py-3 border-b border-slate-800/80">
+          <div className="bg-[#111115] px-6 py-3 border-b border-white/10">
             <div className="flex items-center justify-between text-[11px] font-mono mb-1.5">
-              <span className="text-slate-300 flex items-center gap-1.5">
-                <Truck className="w-3.5 h-3.5 text-[#f5b700]" />
+              <span className="text-stone-300 flex items-center gap-1.5">
+                <Truck className="w-3.5 h-3.5 text-[#c8a97e]" />
                 {amountUntilFreeShipping === 0
-                  ? 'FREE GRAND LINE EXPRESS SHIPPING UNLOCKED!'
+                  ? 'COMPLIMENTARY EXPRESS SHIPPING UNLOCKED!'
                   : `Add ${formatPrice(amountUntilFreeShipping)} for Free Shipping`}
               </span>
-              <span className="text-[#f5b700] font-bold">{freeShippingProgress}%</span>
+              <span className="text-[#c8a97e] font-bold">{freeShippingProgress}%</span>
             </div>
-            <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+            <div className="w-full h-1.5 bg-white/10 rounded-full overflow-hidden">
               <div
-                className="h-full bg-gradient-to-r from-[#e63946] to-[#f5b700] transition-all duration-500 rounded-full"
+                className="h-full bg-gradient-to-r from-[#c8a97e] to-[#f3efe6] transition-all duration-500 rounded-full"
                 style={{ width: `${freeShippingProgress}%` }}
               />
             </div>

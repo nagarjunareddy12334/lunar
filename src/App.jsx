@@ -11,10 +11,13 @@ import AnnouncementBar from './components/layout/AnnouncementBar';
 import Navbar from './components/layout/Navbar';
 import HeroSection from './components/hero/HeroSection';
 import MarqueeTicker from './components/ui/MarqueeTicker';
-import DropCountdown from './components/hero/DropCountdown';
+import CategoryGrid from './components/products/CategoryGrid';
 import GarmentRack3D from './components/hero/GarmentRack3D';
 import ProductCatalog from './components/products/ProductCatalog';
-
+import ProductDetailPage from './components/products/ProductDetailPage';
+import FabricGuideSection from './components/brand/FabricGuideSection';
+import LookbookBuilder from './components/lookbook/LookbookBuilder';
+import DropCountdown from './components/hero/DropCountdown';
 import BrandStory from './components/brand/BrandStory';
 import CommunityOrbit from './components/brand/CommunityOrbit';
 import Footer from './components/layout/Footer';
@@ -33,85 +36,112 @@ import AdminLogin from './components/admin/AdminLogin';
 import AdminDashboard from './components/admin/AdminDashboard';
 
 function Storefront() {
-  // Modal & Drawer State
+  const [selectedProduct, setSelectedProduct] = useState(null);
   const [quickViewProduct, setQuickViewProduct] = useState(null);
   const [isSizeGuideOpen, setIsSizeGuideOpen] = useState(false);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState('');
+  const [searchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState('all');
 
   const handleNavigate = (sectionId) => {
+    if (selectedProduct) {
+      setSelectedProduct(null);
+      setTimeout(() => {
+        const el = document.getElementById(sectionId);
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }, 60);
+      return;
+    }
     const el = document.getElementById(sectionId);
     if (el) {
       el.scrollIntoView({ behavior: 'smooth' });
     }
   };
 
-  const handleOpenQuickView = (product) => {
-    setQuickViewProduct(product);
-  };
-
-  const handleCloseQuickView = () => {
-    setQuickViewProduct(null);
+  const handleSelectCategoryAndScroll = (categoryId) => {
+    setActiveCategory(categoryId);
+    handleNavigate('catalog');
   };
 
   return (
-    <div className="min-h-screen bg-[#070a14] text-slate-100 flex flex-col font-sans selection:bg-[#f5b700]/35 selection:text-white relative overflow-x-hidden">
-      {/* Grand Line Log Pose Interactive Cursor */}
+    <div className="min-h-screen bg-[#0a0a0c] text-[#f3efe6] flex flex-col font-sans selection:bg-[#c8a97e]/35 selection:text-white relative overflow-x-hidden">
+      {/* Precision Atelier Cursor */}
       <CustomCursor />
 
-      {/* Dynamic Grand Line Haki Sparks & Ocean Starlight Canvas */}
+      {/* Subtle Ambient Atelier Light & Textile Dust Canvas */}
       <CelestialCanvas />
 
-      {/* Top Rotating Anime Drop Ticker */}
+      {/* Top Editorial Announcement Bar */}
       <AnnouncementBar />
 
-      {/* Navigation */}
+      {/* Sticky Atelier Navigation */}
       <Navbar
         onOpenSearch={() => setIsSearchOpen(true)}
         onNavigate={handleNavigate}
         onSelectCategory={setActiveCategory}
+        onGoHome={() => setSelectedProduct(null)}
       />
 
-      {/* Main Content Sections */}
-      <main className="flex-1 relative z-10">
-        {/* 1. Hero with Interactive 3D Anime Streetwear Stage */}
-        <HeroSection
-          onExplore={() => handleNavigate('catalog')}
-          onSelectCategory={setActiveCategory}
-          onOpenLookbook={() => handleNavigate('community')}
+      {/* Main Storefront or Dedicated Product Detail View */}
+      {selectedProduct ? (
+        <ProductDetailPage
+          product={selectedProduct}
+          onBack={() => setSelectedProduct(null)}
+          onSelectProduct={(prod) => setSelectedProduct(prod)}
+          onOpenSizeGuide={() => setIsSizeGuideOpen(true)}
+          onOpenCheckout={() => setIsCheckoutOpen(true)}
+          onQuickView={(prod) => setQuickViewProduct(prod)}
         />
+      ) : (
+        <main className="flex-1 relative z-10">
+          {/* 01 // Hero Exhibition with Interactive 3D Garment Stage */}
+          <HeroSection
+            onExplore={() => handleNavigate('catalog')}
+            onSelectCategory={setActiveCategory}
+            onOpenBuilder={() => handleNavigate('bundle-builder')}
+          />
 
-        {/* Infinite Anime Runway Typography Ticker */}
-        <MarqueeTicker speed={35} />
+          {/* Architectural Runway Ticker */}
+          <MarqueeTicker speed={35} />
 
-        {/* 2. Next Anime Drop Countdown */}
-        <DropCountdown />
+          {/* 02 // Shop by Silhouette & Wash */}
+          <CategoryGrid onSelectCategory={handleSelectCategoryAndScroll} />
 
-        {/* 2.5. 3D Boutique Anime Garment Rack Showcase */}
-        <GarmentRack3D
-          onExplore={() => handleNavigate('catalog')}
-          onQuickView={handleOpenQuickView}
-        />
+          {/* 03 // 3D Boutique Hanging Garment Rail */}
+          <GarmentRack3D
+            onExplore={() => handleNavigate('catalog')}
+            onQuickView={(prod) => setQuickViewProduct(prod)}
+          />
 
-        {/* 3. Product Catalog with Anime Cel-Shaded Cards */}
-        <ProductCatalog
-          searchQuery={searchQuery}
-          activeCategory={activeCategory}
-          onCategoryChange={setActiveCategory}
-          onQuickView={handleOpenQuickView}
-        />
+          {/* 04 // Complete Apparel Catalog */}
+          <ProductCatalog
+            searchQuery={searchQuery}
+            activeCategory={activeCategory}
+            onCategoryChange={setActiveCategory}
+            onQuickView={(prod) => setQuickViewProduct(prod)}
+            onSelectProduct={(prod) => setSelectedProduct(prod)}
+          />
 
-        {/* Infinite Anime Runway Typography Ticker (Reverse Flow) */}
-        <MarqueeTicker reverse speed={40} />
+          {/* 05 // Interactive GSM Textile Weight & Collar Engineering */}
+          <FabricGuideSection onShopWeight={() => handleNavigate('catalog')} />
 
-        {/* 5. Anime Craftsmanship & Lore */}
-        <BrandStory />
+          {/* 06 // Custom 2-Piece Rotation Studio (Save 15%) */}
+          <LookbookBuilder />
 
-        {/* 6. Community Cosplay & Streetwear Lookbook */}
-        <CommunityOrbit />
-      </main>
+          {/* 07 // Upcoming Limited Capsule Release */}
+          <DropCountdown />
+
+          {/* Reverse Runway Ticker */}
+          <MarqueeTicker reverse speed={40} />
+
+          {/* 08 // Atelier Craftsmanship & Click-to-Reveal Editorial */}
+          <BrandStory />
+
+          {/* 09 // Community Lookbook & Client Feedback */}
+          <CommunityOrbit />
+        </main>
+      )}
 
       {/* Footer */}
       <Footer
@@ -120,12 +150,13 @@ function Storefront() {
         onOpenSizeGuide={() => setIsSizeGuideOpen(true)}
       />
 
-      {/* Modals and Drawers */}
+      {/* Modals & Drawers */}
       <ProductQuickView
         product={quickViewProduct}
         isOpen={Boolean(quickViewProduct)}
-        onClose={handleCloseQuickView}
+        onClose={() => setQuickViewProduct(null)}
         onOpenSizeGuide={() => setIsSizeGuideOpen(true)}
+        onSelectProduct={(prod) => setSelectedProduct(prod)}
       />
 
       <SizeGuideModal
@@ -133,13 +164,9 @@ function Storefront() {
         onClose={() => setIsSizeGuideOpen(false)}
       />
 
-      <CartDrawer
-        onOpenCheckout={() => setIsCheckoutOpen(true)}
-      />
+      <CartDrawer onOpenCheckout={() => setIsCheckoutOpen(true)} />
 
-      <WishlistDrawer
-        onQuickView={handleOpenQuickView}
-      />
+      <WishlistDrawer onQuickView={(prod) => setQuickViewProduct(prod)} />
 
       <CheckoutModal
         isOpen={isCheckoutOpen}
@@ -151,9 +178,7 @@ function Storefront() {
       <SearchModal
         isOpen={isSearchOpen}
         onClose={() => setIsSearchOpen(false)}
-        onSelectProduct={(product) => {
-          handleOpenQuickView(product);
-        }}
+        onSelectProduct={(prod) => setSelectedProduct(prod)}
       />
     </div>
   );

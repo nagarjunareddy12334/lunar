@@ -31,9 +31,9 @@ export default function TiltCard({
       `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(${scale}, ${scale}, ${scale})`;
 
     if (glareRef.current) {
-      glareRef.current.style.opacity = '0.28';
+      glareRef.current.style.opacity = '0.24';
       glareRef.current.style.background =
-        `radial-gradient(circle at ${xPct * 100}% ${yPct * 100}%, rgba(245, 183, 0, 0.35) 0%, rgba(230, 57, 70, 0.2) 35%, transparent 70%)`;
+        `radial-gradient(circle at ${xPct * 100}% ${yPct * 100}%, rgba(243, 239, 230, 0.35) 0%, rgba(200, 169, 126, 0.16) 35%, transparent 70%)`;
     }
   }, [maxTilt, scale]);
 

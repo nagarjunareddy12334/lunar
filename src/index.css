@@ -1,33 +1,31 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Outfit", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-display: "Chakra Petch", "Space Grotesk", "Noto Sans JP", sans-serif;
-  --font-pirate: "Pirata One", "Chakra Petch", serif;
-  --font-body: "Plus Jakarta Sans", "Noto Sans JP", sans-serif;
-  --font-jp: "Noto Sans JP", sans-serif;
+  --font-sans: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Space Grotesk", "Outfit", sans-serif;
+  --font-serif-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --color-lunar-950: #04060d;
-  --color-lunar-900: #070a14;
-  --color-lunar-850: #0c1222;
-  --color-lunar-800: #131c33;
-  --color-lunar-700: #1e2947;
-  --color-lunar-600: #2f3f69;
-  --color-lunar-400: #7c8db5;
-  --color-lunar-300: #a5b4d4;
-  --color-lunar-200: #d1dcf0;
-  --color-lunar-100: #ebf1fc;
-  --color-lunar-50: #f8fafc;
+  --color-lunar-950: #060608;
+  --color-lunar-900: #0a0a0c;
+  --color-lunar-850: #111115;
+  --color-lunar-800: #18181d;
+  --color-lunar-700: #25252d;
+  --color-lunar-600: #363642;
+  --color-lunar-400: #8c8982;
+  --color-lunar-300: #b5b0a6;
+  --color-lunar-200: #dcd7cc;
+  --color-lunar-100: #ebe6dc;
+  --color-lunar-50: #f3efe6;
 
-  --color-lunar-gold: #f5b700;
-  --color-lunar-gold-light: #ffd60a;
-  --color-lunar-chrome: #e2e8f0;
-  --color-lunar-glow: rgba(245, 183, 0, 0.22);
-  --color-pirate-crimson: #e63946;
-  --color-pirate-gold: #f5b700;
-  --color-grandline-cyan: #00b4d8;
-  --color-devil-violet: #9333ea;
-  --color-bounty-parchment: #f4e4c1;
+  --color-lunar-gold: #c8a97e;
+  --color-lunar-gold-light: #e2caa6;
+  --color-atelier-clay: #b96b4b;
+  --color-atelier-sage: #7f9183;
+  --color-atelier-bone: #f3efe6;
+  --color-lunar-chrome: #e5e0d5;
+  --color-lunar-glow: rgba(200, 169, 126, 0.16);
 }
 
 /* Custom Base Styles */
@@ -52,166 +50,122 @@ h6 {
   font-family: var(--font-display);
 }
 
+.font-editorial {
+  font-family: var(--font-serif-editorial);
+}
+
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #070a14;
+  background: #0a0a0c;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #e63946, #f5b700);
+  background: #2e2c29;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #00b4d8;
+  background: #c8a97e;
 }
 
-/* Glassmorphism & Wanted Poster Cel Helpers */
+/* Architectural Glassmorphism & Atelier Surfaces */
 .glass-panel {
-  background: rgba(12, 18, 34, 0.8);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(245, 183, 0, 0.2);
+  background: rgba(17, 17, 21, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(243, 239, 230, 0.08);
 }
 
 .glass-panel-light {
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(243, 239, 230, 0.03);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(0, 180, 216, 0.25);
+  border: 1px solid rgba(200, 169, 126, 0.22);
 }
 
 .glass-nav {
-  background: rgba(7, 10, 20, 0.9);
+  background: rgba(10, 10, 12, 0.88);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(245, 183, 0, 0.2);
+  border-bottom: 1px solid rgba(243, 239, 230, 0.07);
 }
 
-/* Manga Halftone & Wanted Bounty Panels */
-.manga-halftone {
-  background-image: radial-gradient(rgba(245, 183, 0, 0.14) 1px, transparent 1px),
-    radial-gradient(rgba(230, 57, 70, 0.12) 1px, transparent 1px);
-  background-size: 16px 16px;
-  background-position: 0 0, 8px 8px;
+/* Subtle Architectural Grid & Editorial Framing */
+.atelier-grid {
+  background-image: linear-gradient(to right, rgba(243, 239, 230, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 239, 230, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
 }
 
-.anime-speedlines {
-  background-image: repeating-linear-gradient(
-    -15deg,
-    rgba(245, 183, 0, 0.025) 0px,
-    rgba(245, 183, 0, 0.025) 1px,
-    transparent 1px,
-    transparent 18px
-  );
+.atelier-card {
+  background: linear-gradient(180deg, rgba(22, 22, 27, 0.92) 0%, rgba(13, 13, 16, 0.98) 100%);
+  border: 1px solid rgba(243, 239, 230, 0.09);
+  box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.7);
 }
 
-.manga-panel {
-  border: 1.5px solid rgba(245, 183, 0, 0.4);
-  box-shadow: 5px 5px 0px rgba(230, 57, 70, 0.35), 0 20px 45px rgba(0, 0, 0, 0.65);
+.atelier-card-accent {
+  background: linear-gradient(180deg, rgba(24, 23, 27, 0.94) 0%, rgba(12, 12, 15, 0.98) 100%);
+  border: 1px solid rgba(200, 169, 126, 0.28);
+  box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.75);
 }
 
-.manga-panel-cyan {
-  border: 1.5px solid rgba(0, 180, 216, 0.4);
-  box-shadow: 5px 5px 0px rgba(245, 183, 0, 0.3), 0 20px 45px rgba(0, 0, 0, 0.65);
-}
-
-/* One Piece Glow Accents */
+/* Warm Atelier Glows */
 .lunar-glow {
-  box-shadow: 0 0 50px -10px rgba(0, 180, 216, 0.25);
+  box-shadow: 0 0 50px -12px rgba(200, 169, 126, 0.22);
 }
 
 .gold-glow {
-  box-shadow: 0 0 35px -8px rgba(245, 183, 0, 0.35);
+  box-shadow: 0 0 35px -8px rgba(200, 169, 126, 0.28);
 }
 
 .text-gradient-silver {
-  background: linear-gradient(135deg, #ffffff 0%, #bae6fd 50%, #00b4d8 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #dcd7cc 50%, #9b968c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-gold {
-  background: linear-gradient(135deg, #fff3b0 0%, #f5b700 50%, #e63946 100%);
+  background: linear-gradient(135deg, #f3efe6 0%, #c8a97e 55%, #9f7e53 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 /* Kinetic Shimmer Sweep */
-.shimmer-text {
+.shimmer-text,
+.shimmer-atelier {
   background: linear-gradient(
-    110deg,
-    #ffffff 20%,
-    #f5b700 35%,
+    112deg,
+    #f3efe6 15%,
+    #c8a97e 38%,
     #ffffff 50%,
-    #e63946 65%,
-    #ffffff 80%
+    #c8a97e 65%,
+    #f3efe6 85%
   );
-  background-size: 200% auto;
+  background-size: 220% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: textShimmer 5s linear infinite;
+  animation: textShimmer 7s linear infinite;
 }
 
-/* Vibrant One Piece Bounty Shimmer */
-.shimmer-funky,
-.shimmer-anime,
-.shimmer-onepiece {
-  background: linear-gradient(
-    115deg,
-    #ffffff 0%,
-    #f5b700 28%,
-    #e63946 56%,
-    #38bdf8 82%,
-    #ffffff 100%
-  );
-  background-size: 250% auto;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: textShimmer 4s ease-in-out infinite alternate;
-}
-
-.funk-badge {
+.atelier-tag {
   display: inline-flex;
   align-items: center;
-  font-family: var(--font-display);
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   border-radius: 9999px;
-  box-shadow: 3px 3px 0px rgba(245, 183, 0, 0.7);
-  transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.funk-badge:hover {
-  transform: translateY(-2px) rotate(-1.5deg) scale(1.04);
-}
-
-.funk-sticker {
-  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.85), 0 8px 20px -4px rgba(245, 183, 0, 0.3);
-}
-
-.funk-sticker:hover {
-  transform: scale(1.08) rotate(0deg) !important;
-  box-shadow: 4px 4px 0px #f5b700, 0 12px 30px -4px rgba(230, 57, 70, 0.45);
-}
-
-.funk-glow-lime {
-  box-shadow: 0 0 25px -4px rgba(245, 183, 0, 0.5);
-}
-
-.funk-glow-pink {
-  box-shadow: 0 0 25px -4px rgba(230, 57, 70, 0.5);
-}
-
-.funk-glow-cyan {
-  box-shadow: 0 0 25px -4px rgba(0, 180, 216, 0.5);
+.atelier-tag:hover {
+  transform: translateY(-1px);
+  border-color: rgba(200, 169, 126, 0.5);
 }
 
 /* Keyframe Animations */
